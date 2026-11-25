@@ -1,0 +1,23 @@
+{
+  "id": "gh-1135847870",
+  "title": "google-labs-code/stitch-skills — A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
+  "source": "github_trending",
+  "source_url": "https://github.com/google-labs-code/stitch-skills",
+  "summary": "面向 Stitch MCP 的 Agent Skills 库，遵循开放标准，兼容 Antigravity、Gemini CLI、Claude Code、Cursor 等编码 Agent。",
+  "content": "## 概述\n\n`stitch-skills` 是 Google Labs 出品的 Agent Skills 库，专为配合 Stitch MCP 服务器使用而设计。每个技能都遵循 Agent Skills 开放标准，从而可与多种主流编码 Agent 兼容。\n\n## 亮点\n\n- **遵循开放标准**：以 Agent Skills 开放标准组织技能，使同一份技能具备跨 Agent 复用能力，而不是绑定单一厂商的私有格式。\n- **对接 MCP 生态**：设计上与 Stitch MCP 服务器配合，走 MCP 工具生态路线，可复用既有的工具接入方式。\n- **多 Agent 兼容**：明确列出兼容 Antigravity、Gemini CLI、Claude Code、Cursor 等编码 Agent，采用时不必为每个 Agent 重写技能。\n- **标准示范意义**：由 Google Labs 出品，对「技能如何标准化组织」这一方向具有示范作用，可作为自建技能库的结构参考。\n\n## 评分与理由\n\n质量评分 7/10。理由：技能库 + 开放标准 + 多 Agent 兼容，直接服务于编码 Agent 的能力扩展，实用性强；但内容强绑定 Stitch MCP 场景，脱离该服务器后通用性受限，因此未达 8 分以上。\n\n## 适用场景与建议\n\n适合已在用 Stitch MCP 服务器、并希望把能力扩展到多个编码 Agent 的团队。若只是想学习技能标准化写法，也可参考其目录与描述结构；接入前建议确认目标 Agent 对 Agent Skills 标准的支持程度，避免出现「声明兼容但实际行为差异」的落差。",
+  "tags": [
+    "mcp",
+    "agent",
+    "coding-agent",
+    "tooling",
+    "open-source"
+  ],
+  "status": "analyzed",
+  "author": "google-labs-code",
+  "score": 12847,
+  "source_item_id": "1135847870",
+  "collected_at": "2026-11-25T20:17:01+08:00",
+  "analyzed_at": "2026-11-25T20:39:52+08:00",
+  "model": "deepseek-chat",
+  "prompt_version": "v1"
+}

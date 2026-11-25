@@ -1,0 +1,21 @@
+{
+  "id": "gh-1356077516",
+  "title": "kajisho5/ffmpeg-skill — Local video editor for coding agents: 42 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.",
+  "source": "github_trending",
+  "source_url": "https://github.com/kajisho5/ffmpeg-skill",
+  "summary": "面向编码 Agent 的本地视频编辑器：42 个 FFmpeg 工具、机器可读契约与 MCP 服务器，支持剪辑、字幕、重构图与响度处理，无需云端与密钥。",
+  "content": "## 概述\n\n`ffmpeg-skill` 把 FFmpeg 的视频处理能力包装成编码 Agent 可稳定调用的技能：42 个工具配一份机器可读契约，并提供 MCP 服务器，可接入 Claude Code、Cursor、Codex 等编码 Agent。全程本地运行。\n\n## 亮点\n\n- **机器可读契约**：42 个 FFmpeg 能力以机器可读的契约暴露，Agent 按契约调用而非自由拼命令行，显著降低参数错误与意外行为。\n- **内置 MCP 服务器**：直接以 MCP 形式提供，可接入 Claude Code、Cursor、Codex 等主流编码 Agent，接入路径标准。\n- **覆盖真实视频生产环节**：包括剪辑、字幕、画面重构图（reframe）、响度归一（loudness）以及各平台导出，都是实际交付中绕不开的步骤。\n- **本地免密钥**：不依赖云服务与 API Key，隐私数据不出本机，也免去密钥管理与调用成本。\n\n## 评分与理由\n\n质量评分 7/10。理由：机器可读契约 + MCP 是 Agent 工具化的关键设计，视频处理场景具体且可立即使用，本地免密钥进一步降低接入门槛；但它面向垂直媒体场景，受众相对有限，故未到 8 分以上。\n\n## 适用场景与建议\n\n适合需要让 Agent 自动完成短视频剪辑、加字幕、竖屏重构与批量导出的团队，尤其是对素材隐私敏感、不希望上传云端的场景。建议对生成命令做前置校验与 dry-run，并对耗时的长视频任务设置超时与产物检查，避免静默失败。",
+  "tags": [
+    "mcp",
+    "tooling",
+    "coding-agent"
+  ],
+  "status": "analyzed",
+  "author": "kajisho5",
+  "score": 10920,
+  "source_item_id": "1356077516",
+  "collected_at": "2026-11-25T20:17:01+08:00",
+  "analyzed_at": "2026-11-25T20:39:52+08:00",
+  "model": "deepseek-chat",
+  "prompt_version": "v1"
+}

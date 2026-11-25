@@ -1,0 +1,56 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://ai-knowledge-base.local/schema/raw.schema.json",
+  "title": "RawRecord",
+  "description": "单条原始采集记录。knowledge/raw/YYYY-MM-DD_<source>.jsonl 每行一条，只追加（byte-append），从不覆盖或删除。每次上榜都会追加一条快照，去重发生在分析阶段对照 knowledge/articles/。",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "source",
+    "source_item_id",
+    "title",
+    "source_url",
+    "collected_at",
+    "run_id"
+  ],
+  "properties": {
+    "source": {
+      "type": "string",
+      "enum": ["github_trending", "hacker_news"]
+    },
+    "source_item_id": {
+      "type": "string",
+      "pattern": "^[0-9]+$",
+      "description": "来源侧稳定数字 ID（HN item id / GitHub repo id），去重主键。"
+    },
+    "title": {
+      "type": "string",
+      "minLength": 1
+    },
+    "source_url": {
+      "type": "string",
+      "format": "uri",
+      "pattern": "^https?://"
+    },
+    "author": {
+      "type": "string"
+    },
+    "score": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "collected_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "run_id": {
+      "type": "string",
+      "minLength": 1,
+      "description": "产生该记录的一次流水线运行标识，用于追溯与断点续跑对账。"
+    },
+    "raw": {
+      "type": "object",
+      "description": "来源原始字段快照，结构随来源而定。"
+    }
+  }
+}

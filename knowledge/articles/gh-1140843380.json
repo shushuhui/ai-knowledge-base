@@ -1,0 +1,21 @@
+{
+  "id": "gh-1140843380",
+  "title": "mvanhorn/last30days-skill — AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary",
+  "source": "github_trending",
+  "source_url": "https://github.com/mvanhorn/last30days-skill",
+  "summary": "AI Agent 技能：跨 Reddit、X、YouTube、HN、Polymarket 与网页调研任意话题，再综合成有据可依的摘要。",
+  "content": "## 概述\n\n`last30days-skill` 是一个面向 AI Agent 的「技能」，用途是围绕任意话题做跨平台调研，并在收集完成后综合成一份有据可依（grounded）的摘要。它的定位不是又一个搜索工具，而是把「多源取证 + 归纳成文」这一整套调研流程封装成 Agent 可直接调用的能力。\n\n## 亮点\n\n- **六类信息源聚合**：覆盖 Reddit、X、YouTube、HN、Polymarket 与通用网页。既有社交舆情，也包含 Polymarket 这类预测市场数据，使摘要能同时反映「大家在说什么」与「市场在押注什么」。\n- **面向 Agent 的技能形态**：以 skill 形式交付，可直接挂载到编码类或研究类 Agent 上使用，不需要单独搭一套调研管道。\n- **强调 grounded 输出**：产出的是有依据的综合摘要，而不是简单罗列链接清单，降低了 Agent 生成空泛结论的风险。\n- **需求已被验证**：热度约 7.4 万星，说明多源调研类 Agent 技能存在较强实际需求，而非小众实验。\n\n## 评分与理由\n\n质量评分 8/10。理由：多源调研加综合摘要正是 Agent 的高频实用场景，技能可即插即用，落地成本低；但本质上仍是对既有信息源与调研流程的技能化封装，而非范式级突破，因此未给到 9–10 分。\n\n## 适用场景与建议\n\n适合需要快速产出「话题全景」的场景，例如技术选型前的社区口碑扫描、新产品发布后的舆情与市场反应汇总。建议接入时明确信源权重与时间窗口，并对摘要中的关键结论保留可回溯的引用，避免多源混合后难以核查。",
+  "tags": [
+    "agent",
+    "tooling",
+    "orchestration"
+  ],
+  "status": "analyzed",
+  "author": "mvanhorn",
+  "score": 74725,
+  "source_item_id": "1140843380",
+  "collected_at": "2026-11-25T20:17:01+08:00",
+  "analyzed_at": "2026-11-25T20:39:52+08:00",
+  "model": "deepseek-chat",
+  "prompt_version": "v1"
+}

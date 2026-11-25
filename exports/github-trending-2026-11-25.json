@@ -1,0 +1,92 @@
+[
+  {
+    "owner_repo": "anthropics/skills",
+    "title": "anthropics/skills — Public repository for Agent Skills",
+    "url": "https://github.com/anthropics/skills",
+    "source": "github_trending",
+    "popularity": 200240,
+    "repo_id": "1061953414",
+    "summary": "Anthropic 官方的 Agent Skills 公开仓库，提供可复用的智能体技能资源。"
+  },
+  {
+    "owner_repo": "mvanhorn/last30days-skill",
+    "title": "mvanhorn/last30days-skill — AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary",
+    "url": "https://github.com/mvanhorn/last30days-skill",
+    "source": "github_trending",
+    "popularity": 74719,
+    "repo_id": "1140843380",
+    "summary": "一个 AI Agent 技能，可跨 Reddit、X、YouTube、Hacker News、Polymarket 和网络检索任意主题，并综合生成有据可依的摘要。"
+  },
+  {
+    "owner_repo": "jingyaogong/minimind",
+    "title": "jingyaogong/minimind — 🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
+    "url": "https://github.com/jingyaogong/minimind",
+    "source": "github_trending",
+    "popularity": 70713,
+    "repo_id": "834369920",
+    "summary": "大模型训练教程项目，演示如何在两小时内从零训练一个 64M 参数的大语言模型。"
+  },
+  {
+    "owner_repo": "alibaba/open-code-review",
+    "title": "alibaba/open-code-review — Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
+    "url": "https://github.com/alibaba/open-code-review",
+    "source": "github_trending",
+    "popularity": 56229,
+    "repo_id": "1241960226",
+    "summary": "阿里巴巴开源的代码审查工具，融合确定性流水线与 LLM Agent，提供行级评论、多语言规则集，兼容 OpenAI 与 Anthropic 接口。"
+  },
+  {
+    "owner_repo": "elementalsouls/Claude-BugHunter",
+    "title": "elementalsouls/Claude-BugHunter — A Claude Code skill bundle for bug hunting and external red-team work - 84 skills, 15 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
+    "url": "https://github.com/elementalsouls/Claude-BugHunter",
+    "source": "github_trending",
+    "popularity": 22228,
+    "repo_id": "1229774092",
+    "summary": "面向漏洞挖掘与外部红队工作的 Claude Code 技能包，含 84 个技能、15 个斜杠命令、681 个披露报告模式，覆盖 24 类核心漏洞及企业身份与基础设施攻击矩阵。"
+  },
+  {
+    "owner_repo": "ag-ui-protocol/ag-ui",
+    "title": "ag-ui-protocol/ag-ui — AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.",
+    "url": "https://github.com/ag-ui-protocol/ag-ui",
+    "source": "github_trending",
+    "popularity": 21668,
+    "repo_id": "979392131",
+    "summary": "AG-UI 是一个智能体与用户交互协议，用于将 Agent 接入前端应用。"
+  },
+  {
+    "owner_repo": "zhouxiaoka/autoclip",
+    "title": "zhouxiaoka/autoclip — AutoClip｜一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。Open-source AI video clipping & content repurposing.",
+    "url": "https://github.com/zhouxiaoka/autoclip",
+    "source": "github_trending",
+    "popularity": 15880,
+    "repo_id": "1015815983",
+    "summary": "开源 AI 视频剪辑桌面工具，可将播客、访谈、课程等长视频一键剪成短视频，生成字幕、封面与发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。"
+  },
+  {
+    "owner_repo": "backnotprop/plannotator",
+    "title": "backnotprop/plannotator — The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click.",
+    "url": "https://github.com/backnotprop/plannotator",
+    "source": "github_trending",
+    "popularity": 15003,
+    "repo_id": "1123956658",
+    "summary": "面向智能体协作的工作空间，支持规划、决策、标注、代码审查与团队共享，并可一键将反馈发送给智能体。"
+  },
+  {
+    "owner_repo": "google-labs-code/stitch-skills",
+    "title": "google-labs-code/stitch-skills — A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
+    "url": "https://github.com/google-labs-code/stitch-skills",
+    "source": "github_trending",
+    "popularity": 12846,
+    "repo_id": "1135847870",
+    "summary": "配合 Stitch MCP 服务器使用的 Agent Skills 库，遵循 Agent Skills 开放标准，兼容 Antigravity、Gemini CLI、Claude Code、Cursor 等编码智能体。"
+  },
+  {
+    "owner_repo": "kajisho5/ffmpeg-skill",
+    "title": "kajisho5/ffmpeg-skill — Local video editor for coding agents: 42 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.",
+    "url": "https://github.com/kajisho5/ffmpeg-skill",
+    "source": "github_trending",
+    "popularity": 10919,
+    "repo_id": "1356077516",
+    "summary": "面向编码智能体的本地视频编辑技能：集成 42 个 FFmpeg 工具与 MCP 服务器，支持剪辑、字幕、重构图、响度与多平台导出，无需云端和 API 密钥。"
+  }
+]

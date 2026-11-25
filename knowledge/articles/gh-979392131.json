@@ -1,0 +1,22 @@
+{
+  "id": "gh-979392131",
+  "title": "ag-ui-protocol/ag-ui — AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.",
+  "source": "github_trending",
+  "source_url": "https://github.com/ag-ui-protocol/ag-ui",
+  "summary": "AG-UI 是 Agent 与用户交互协议，旨在把 Agent 能力接入前端应用。",
+  "content": "## 概述\n\nAG-UI（Agent-User Interaction Protocol）是一个专门定义「Agent 与用户如何交互」的协议，目标是让 Agent 能力能够被带入前端应用。它试图补齐 Agent 与前端之间缺失的标准接口层。\n\n## 亮点\n\n- **填补协议空白**：当前各类协议更多关注 Agent 与工具、Agent 与模型之间的通信，而 Agent 与用户界面之间的交互缺少统一约定，AG-UI 正是针对这一空白。\n- **统一前端接入方式**：目标是让前端应用以统一方式接入 Agent 能力，降低逐个 Agent、逐个框架单独适配的成本。\n- **具备生态扩散潜力**：协议层的标准化一旦被多方采用，可跨框架、跨产品复用，价值会随采用者增多而放大。\n- **痛点真实**：热度约 2.2 万星，说明「Agent 如何接入前端」确属当前共性痛点，而非假设需求。\n\n## 评分与理由\n\n质量评分 8/10。理由：协议标准化能显著降低 Agent 接入前端的集成成本，具备生态扩散性，属于结构性价值；但它仍处于协议生态的建设阶段，尚未成为行业级事实标准，采用前景依赖社区与厂商跟进，故未给 9–10 分。\n\n## 适用场景与建议\n\n适合正在构建 Agent 产品前端、或希望让自家 Agent 被多个前端集成的团队。建议先评估其规范覆盖的交互形态（流式输出、人工确认、状态同步等）是否满足业务需要；由于协议价值取决于生态，早期采用应保留抽象层，避免与单一实现深度绑定。",
+  "tags": [
+    "agent",
+    "framework",
+    "tooling",
+    "open-source"
+  ],
+  "status": "analyzed",
+  "author": "ag-ui-protocol",
+  "score": 21669,
+  "source_item_id": "979392131",
+  "collected_at": "2026-11-25T20:17:01+08:00",
+  "analyzed_at": "2026-11-25T20:39:52+08:00",
+  "model": "deepseek-chat",
+  "prompt_version": "v1"
+}

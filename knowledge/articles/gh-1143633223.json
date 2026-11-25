@@ -1,0 +1,21 @@
+{
+  "id": "gh-1143633223",
+  "title": "GoogleChrome/modern-web-guidance-src — Keep your coding agent up to date with the latest web best practices",
+  "source": "github_trending",
+  "source_url": "https://github.com/GoogleChrome/modern-web-guidance-src",
+  "summary": "Google Chrome 团队维护的资料源，帮助编码 Agent 持续跟进最新的 Web 开发最佳实践。",
+  "content": "## 概述\n\n`modern-web-guidance-src` 由 GoogleChrome 团队维护，用途是让编码 Agent 保持对最新 Web 开发最佳实践的掌握。它直指一个真实且普遍的问题：Agent 的训练数据存在滞后，容易给出过时的前端写法。\n\n## 亮点\n\n- **来源权威**：由 GoogleChrome 团队维护，内容可信度较高，比社区整理的二手资料更适合作知识注入来源。\n- **瞄准知识陈旧痛点**：编码 Agent 常因训练数据滞后而推荐已废弃的 API 或过时模式，该资料源专门用于缓解这一问题。\n- **可直接作为上下文素材**：可作为 Agent 知识注入或提示上下文的素材源，在不重新训练模型的前提下改善输出质量。\n- **对前端输出有直接改进**：对前端类编码 Agent 而言，遵循最新最佳实践能直接减少返工与兼容性问题。\n\n## 评分与理由\n\n质量评分 6/10。理由：解决编码 Agent 知识过时问题具有实际意义，且来源权威；但仓库描述极简，缺少具体形态与使用方式说明（是文档集、规则集还是可注入的结构化数据均不明确），当前信息量更接近背景参考，故给 6 分。\n\n## 适用场景与建议\n\n适合维护前端编码 Agent、需要定期更新其知识上下文的团队。建议先确认资料的组织形态与更新节奏，再设计注入策略；若为长篇文档，宜按主题切片后检索注入，避免一次性塞入上下文导致注意力稀释。",
+  "tags": [
+    "coding-agent",
+    "prompt-engineering",
+    "tooling"
+  ],
+  "status": "analyzed",
+  "author": "GoogleChrome",
+  "score": 10943,
+  "source_item_id": "1143633223",
+  "collected_at": "2026-11-25T20:17:01+08:00",
+  "analyzed_at": "2026-11-25T20:39:52+08:00",
+  "model": "deepseek-chat",
+  "prompt_version": "v1"
+}
