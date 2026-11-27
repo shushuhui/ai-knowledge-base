@@ -1,0 +1,78 @@
+name: Daily Collect
+
+on:
+  schedule:
+    # UTC 08:00 = Asia/Shanghai 16:00
+    - cron: "0 8 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daily-collect
+  cancel-in-progress: false
+
+jobs:
+  collect:
+    name: Collect, validate and commit
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: pyproject.toml
+
+      - name: Install dependencies
+        run: pip install -e .
+
+      - name: Run collection pipeline
+        env:
+          LLM_PROVIDER: ${{ vars.LLM_PROVIDER || secrets.LLM_PROVIDER || 'deepseek' }}
+          DEEPSEEK_API_KEY: ${{ secrets.DEEPSEEK_API_KEY }}
+          QWEN_API_KEY: ${{ secrets.QWEN_API_KEY }}
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python pipeline/pipeline.py --sources github,rss --limit 20 --verbose
+
+      - name: Validate new articles
+        shell: bash
+        run: |
+          mapfile -t ARTICLE_FILES < <(git ls-files --others --exclude-standard -- 'knowledge/articles/*.json')
+          if [ "${#ARTICLE_FILES[@]}" -eq 0 ]; then
+            echo "没有新增文章，跳过校验"
+            exit 0
+          fi
+          printf '待校验文件:\n%s\n' "${ARTICLE_FILES[@]}"
+          # 契约校验必须通过
+          python hooks/validate_json.py "${ARTICLE_FILES[@]}"
+          # 质量评分为提示项，C 级不阻断提交
+          if ! python hooks/check_quality.py "${ARTICLE_FILES[@]}"; then
+            echo "::warning::质量评分存在 C 级条目，请人工复核"
+          fi
+
+      - name: Commit and push new data
+        shell: bash
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+
+          git add knowledge/
+
+          if git diff --cached --quiet; then
+            echo "没有新数据，跳过提交"
+            exit 0
+          fi
+
+          ARTICLE_COUNT=$(git diff --cached --name-only --diff-filter=A -- 'knowledge/articles/*.json' | wc -l | tr -d ' ')
+          DATE=$(TZ=Asia/Shanghai date +%F)
+
+          git commit -m "chore(data): collect ${ARTICLE_COUNT} new articles (${DATE})"
+          git push origin "HEAD:${GITHUB_REF_NAME}"
