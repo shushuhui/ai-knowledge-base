@@ -461,6 +461,23 @@ def get_provider(name: str | None = None) -> LLMProvider:
     )
 
 
+def create_provider(name: str | None = None) -> LLMProvider:
+    """按环境变量创建 LLM 提供商。
+
+    这是 :func:`get_provider` 的公开别名，便于流水线以统一命名调用。
+
+    Args:
+        name: 提供商名称，可选 ``deepseek`` / ``qwen`` / ``openai``。
+
+    Returns:
+        初始化完成的提供商实例。
+
+    Raises:
+        LLMConfigurationError: 提供商未知或 API Key 缺失。
+    """
+    return get_provider(name)
+
+
 def chat_with_retry(
     provider: LLMProvider,
     messages: Sequence[Mapping[str, str]],
