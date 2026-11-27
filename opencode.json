@@ -1,0 +1,10 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "mcp": {
+    "knowledge": {
+      "type": "local",
+      "command": ["D:/ai-knowledge-base/.venv/Scripts/python.exe", "mcp_knowledge_server.py"],
+      "enabled": true
+    }
+  }
+}
