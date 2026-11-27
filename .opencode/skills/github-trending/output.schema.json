@@ -1,0 +1,39 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://ai-knowledge-base.local/schema/github-trending-output.schema.json",
+  "title": "GitHubTrendingOutput",
+  "description": "github-trending skill 的 stdout 输出：Trending Top 50 中 topics 命中 ai/llm/agent/ml 的仓库数组。失败时输出空数组。",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": ["name", "url", "stars", "topics", "description"],
+    "properties": {
+      "name": {
+        "type": "string",
+        "pattern": "^[^/\\s]+/[^/\\s]+$",
+        "description": "仓库全名 owner/repo。"
+      },
+      "url": {
+        "type": "string",
+        "format": "uri",
+        "pattern": "^https://github\\.com/",
+        "description": "仓库地址。"
+      },
+      "stars": {
+        "type": "integer",
+        "minimum": 0,
+        "description": "star 数。"
+      },
+      "topics": {
+        "type": "array",
+        "items": { "type": "string", "minLength": 1 },
+        "description": "仓库 topics（小写、去重）。"
+      },
+      "description": {
+        "type": "string",
+        "description": "仓库描述原文。"
+      }
+    }
+  }
+}
