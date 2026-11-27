@@ -1,0 +1,21 @@
+{
+  "id": "gh-1469305410",
+  "title": "TekihiXac52/unfiltered-ai-chat — Local, private, unfiltered AI chat. Runs on your machine — nothing phones home. | llm local uncensored privacy chat | Portable x64 prebuilt for Windows",
+  "source": "github_trending",
+  "source_url": "https://github.com/TekihiXac52/unfiltered-ai-chat",
+  "summary": "该项目是一个用 C++ 编写的本地私密 AI 聊天工具，主打在用户机器上离线运行、不向外部回传数据，并提供 Windows x64 便携预编译版本，属于本地 LLM 聊天应用。",
+  "content": "## 概述\n\n`TekihiXac52/unfiltered-ai-chat` 是一个托管在 GitHub 上的开源项目，定位为“本地、私密、无过滤”的 AI 聊天工具。根据仓库简介，它完全运行在用户自己的机器上，强调“nothing phones home”（不向外部服务器回传数据），并提供面向 Windows 的 x64 便携预编译版本。项目使用 C++ 编写，Topics 涵盖 chat、llm、local、privacy、portable、prebuilt、uncensored 等关键词，当前热度为 66。\n\n从给定信息看，该项目的核心卖点是隐私与本地化：用户无需依赖云端 API，聊天内容留在本机；同时“portable + prebuilt”降低了部署门槛，用户下载即可运行，不必自行编译。\n\n## 技术亮点\n\n1. **本地化隐私架构**：简介明确宣称运行于本机且不回传数据，契合对数据主权敏感的本地 LLM 使用场景。\n2. **便携式预编译分发**：提供 Windows x64 预构建版本，省去 C++ 编译环境配置，便于快速试用。\n3. **C++ 实现**：以 C++ 作为主要语言，通常有利于在本地环境中追求较低运行时开销与原生性能。\n\n## 质量评分与理由\n\n**评分：5/10**\n\n理由：项目主题（本地私密 LLM 聊天）具有明确需求，且提供预编译便携版本，降低了使用门槛；但给定信息仅为仓库简介与标签，缺少对模型接入方式、推理后端、界面形态、许可证、代码规模与测试情况的说明，无法验证“unfiltered”“privacy”等宣称的实际实现程度。热度 66 也表明社区关注度有限。因此按现有信息只能给出中等评分，需进一步查看仓库代码与文档才能做出更准确判断。\n\n## 适用人群\n\n适合关注本地 LLM 部署、数据隐私、便携式桌面工具的用户作为候选项目进一步考察。",
+  "tags": [
+    "llm",
+    "open-source",
+    "tooling"
+  ],
+  "status": "analyzed",
+  "source_item_id": "1469305410",
+  "collected_at": "2026-11-27T22:08:41+08:00",
+  "analyzed_at": "2026-11-27T22:10:02+08:00",
+  "model": "deepseek-flash",
+  "prompt_version": "pipeline-v1",
+  "author": "TekihiXac52",
+  "score": 66
+}

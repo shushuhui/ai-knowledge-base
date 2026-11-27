@@ -1,0 +1,20 @@
+{
+  "id": "gh-1468516329",
+  "title": "remoniaperfumes9-eng/coregold-usdt-vcc-apple-ecosystem-apple-pay-checkout — Practical guide for Apple ecosystem users on turning USDT into a US-issued virtual card inside Apple Wallet for smooth Face ID checkouts across iOS AI apps, App Store purchases, and Safari.",
+  "source": "github_trending",
+  "source_url": "https://github.com/remoniaperfumes9-eng/coregold-usdt-vcc-apple-ecosystem-apple-pay-checkout",
+  "summary": "该内容为一份面向苹果生态用户的实用指南，介绍如何将USDT转换为美国发行的虚拟卡并加入Apple Wallet，以便在iOS AI应用、App Store购买和Safari中通过Face ID完成结账",
+  "content": "## 概述\n\n该内容来自 GitHub Trending，标题为“remoniaperfumes9-eng/coregold-usdt-vcc-apple-ecosystem-apple-pay-checkout”，作者为 remoniaperfumes9-eng，热度 67。简介说明这是一份面向苹果生态用户的实用指南，主题是将 USDT 转换为美国发行的虚拟卡（virtual card），并加入 Apple Wallet，从而在 iOS AI 应用、App Store 购买和 Safari 场景中通过 Face ID 顺畅完成结账。Topics 包括 ai、applepay、coregold、ios、usd。\n\n## 技术亮点\n\n1. **跨生态支付路径整合**：内容聚焦 USDT 到美国虚拟卡的转换，并将其接入 Apple Wallet，覆盖 iOS AI 应用、App Store 与 Safari 三类结账场景，强调 Face ID 验证的顺畅体验。\n2. **面向苹果用户的实操导向**：标题与简介均定位为“practical guide”，面向 Apple 生态用户，而非开发者框架或代码库，属于操作指引类内容。\n3. **支付与加密资产结合**：涉及 USDT、虚拟卡与 Apple Pay 的组合使用，Topics 中的 coregold、applepay、usd 反映了这一支付链路的关键要素。\n\n## 质量评分与理由\n\n从技术知识库角度看，该内容属于支付操作指南，而非可复用的技术框架、数据集或评测基准。给定信息中未包含代码、架构说明、性能数据或可验证的技术细节，难以评估其技术深度与可靠性。标题与简介重复度高，Topics 较为宽泛，且涉及加密资产与虚拟卡支付，存在合规与安全方面的不确定性。因此质量评分偏低，建议仅作为主题线索参考，不宜作为核心技术资料收录。\n\n## 质量评分\n\n**5/10**",
+  "tags": [
+    "tooling",
+    "safety"
+  ],
+  "status": "analyzed",
+  "source_item_id": "1468516329",
+  "collected_at": "2026-11-27T22:08:41+08:00",
+  "analyzed_at": "2026-11-27T22:09:52+08:00",
+  "model": "deepseek-flash",
+  "prompt_version": "pipeline-v1",
+  "author": "remoniaperfumes9-eng",
+  "score": 67
+}

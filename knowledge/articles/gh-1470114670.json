@@ -1,0 +1,21 @@
+{
+  "id": "gh-1470114670",
+  "title": "Lukcla3889/postman-agent — Postman Agent for Windows 10/11. Runs API requests and collections on your local machine, letting you send calls to localhost, inspect responses and debug endpoints without leaving the desktop.",
+  "source": "github_trending",
+  "source_url": "https://github.com/Lukcla3889/postman-agent",
+  "summary": "该仓库介绍一款面向 Windows 10/11 的 Postman Agent 桌面工具，可在本地运行 API 请求与集合，支持访问 localhost、查看响应并调试端点。",
+  "content": "## 概述\n\n该内容来自 GitHub Trending，项目名为 `Lukcla3889/postman-agent`，定位为 Windows 10/11 上的 Postman Agent。根据简介，它在本机运行 API 请求和集合，使用户能够向 localhost 发送调用、检查响应并调试端点，无需离开桌面环境。仓库热度为 345，Topics 包含 agent、agent-tools、agent-skill 等标签。\n\n## 技术亮点\n\n1. **本地化 API 调试**：强调在本地机器上执行请求与集合，可直接访问 localhost，适合调试本地开发中的服务端点。\n2. **桌面端集成体验**：以 Windows 桌面应用形态提供能力，减少在浏览器与本地环境之间切换的成本。\n3. **面向 Agent 的标签定位**：Topics 中出现 agent-tools、agent-skills 等词，表明项目试图将 API 调用能力包装为可供代理使用的工具形态。\n\n## 质量评分与理由\n\n现有信息仅为仓库标题、简介与标签，缺少代码结构、安装方式、功能演示、测试与文档等可验证细节，无法评估其实现完整性与可靠性。简介描述清晰，但技术深度与工程证据不足，因此给予中等偏下评分。\n\n## 补充说明\n\n以上分析严格基于给定字段，未对未展示的功能作推断。\n\n## 质量评分\n\n5/10 — 仅有标题、简介和标签等元信息，缺少代码、文档与测试等可验证细节，难以评估实现质量。",
+  "tags": [
+    "agent",
+    "tooling",
+    "framework"
+  ],
+  "status": "analyzed",
+  "source_item_id": "1470114670",
+  "collected_at": "2026-11-27T22:08:41+08:00",
+  "analyzed_at": "2026-11-27T22:09:09+08:00",
+  "model": "deepseek-flash",
+  "prompt_version": "pipeline-v1",
+  "author": "Lukcla3889",
+  "score": 345
+}

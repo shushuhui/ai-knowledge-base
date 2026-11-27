@@ -1,0 +1,21 @@
+{
+  "id": "hn-50652807",
+  "title": "KORA: Determining whether LLM inference is necessary before invoking it",
+  "source": "hacker_news",
+  "source_url": "https://arxiv.org/abs/2610.35869",
+  "summary": "KORA 提出在调用 LLM 推理前先判断是否必要，以减少不必要的推理开销；来源为 Hacker News 链接的 arXiv 论文，热度低、无评论，缺少实验与实现细节。",
+  "content": "## 概述\n\n本文档分析 Hacker News 上的一条技术条目：标题为“KORA: Determining whether LLM inference is necessary before invoking it”，指向 arXiv 论文（https://arxiv.org/abs/2610.35869），由用户 hkalbert71 提交。该条目热度为 2 分，评论数为 0，简介仅包含文章与评论链接，未提供摘要、方法、实验数据或代码仓库信息。\n\n从标题可推断，KORA 关注的核心问题是：在真正调用 LLM 推理之前，先判断本次请求是否确实需要 LLM 参与，从而避免不必要的推理成本。这一思路属于推理效率与调用编排方向，但给定信息中没有任何关于判定机制、阈值设定、准确率或延迟收益的具体描述。\n\n## 技术亮点\n\n1. **推理前置判定**：标题明确指向“invoking it 之前”做必要性判断，体现以调用决策为切入点降低 LLM 推理开销的思路。\n2. **成本与效率导向**：若判定有效，可减少无效推理请求，对高并发场景的算力与延迟有潜在价值；但给定信息未给出量化证据。\n3. **与编排/工具调用场景相关**：该问题常见于 agent 或工具编排中“是否调用模型”的路由决策，但原文未说明是否面向此类场景。\n\n## 质量评分与理由\n\n质量评分：4/10。\n\n理由：条目仅有标题与链接，缺少摘要、方法细节、实验数据和可复现材料；Hacker News 热度仅 2 分且无评论，社区验证信号弱。标题提出的问题具有实际意义，方向与推理效率相关，但基于给定信息无法评估其技术严谨性与效果，因此给予偏低分数。\n\n## 局限说明\n\n本分析严格基于给定信息，未对 arXiv 论文正文做任何推断或补充；文中“可推断”内容仅为标题字面含义，不代表已验证的功能或数据。",
+  "tags": [
+    "llm",
+    "inference",
+    "evaluation"
+  ],
+  "status": "analyzed",
+  "source_item_id": "50652807",
+  "collected_at": "2026-11-27T22:08:41+08:00",
+  "analyzed_at": "2026-11-27T22:11:26+08:00",
+  "model": "deepseek-flash",
+  "prompt_version": "pipeline-v1",
+  "author": "hkalbert71",
+  "score": 2
+}

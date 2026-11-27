@@ -1,0 +1,23 @@
+{
+  "id": "gh-1471422729",
+  "title": "alesha-pro/llm.asm — Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies.",
+  "source": "github_trending",
+  "source_url": "https://github.com/alesha-pro/llm.asm",
+  "summary": "该项目用纯 x86-64 NASM 汇编实现 Qwen3-0.6B 推理、裸机可启动 OS 和 Mini-GPT 训练器，零 C、零 libc、零依赖，以极小体积展示底层 LLM 推理与训练。",
+  "content": "## 概述\n\n`alesha-pro/llm.asm` 是一个以 100% 纯 x86-64 NASM 汇编实现的项目，包含三部分：Qwen3-0.6B 推理（12 KB）、裸机可启动操作系统（22 KB），以及从零实现的 Mini-GPT 训练器（32 KB，带实时盲文 TUI）。项目强调零 C、零 libc、零依赖，Topics 涵盖 assembly、avx2、bare-metal、llm、nasm、osdev、qwen、transformer 等，语言为 Assembly。\n\n## 技术亮点\n\n1. **极致体积的 LLM 推理**：在 12 KB 规模内实现 Qwen3-0.6B 推理，结合 AVX2 指令集与汇编级优化，体现对 transformer 推理路径的底层控制能力。\n2. **裸机可启动 OS**：22 KB 的 bare-metal 可启动系统，不依赖宿主操作系统与 libc，展示 osdev 与底层运行时构建能力。\n3. **从零 Mini-GPT 训练器与盲文 TUI**：32 KB 的训练器配合实时 Braille TUI，在无依赖环境下完成训练流程与终端可视化，属于少见的汇编级机器学习工具实践。\n\n## 质量评分与理由\n\n该项目技术难度高、边界清晰，以汇编实现 LLM 推理、裸机 OS 与训练器，工程完成度与展示性突出；但作为个人项目，缺少可验证的基准数据、完整文档与生态集成说明，通用性与可维护性有限。综合评估为 7 分。\n\n## 适用场景\n\n适合学习底层推理实现、汇编优化、裸机编程与极简 ML 工具链的研究者参考。\n\n## 质量评分\n\n7/10 — 以纯汇编实现 LLM 推理、裸机 OS 与 Mini-GPT 训练器，技术难度与完成度高，但缺少基准数据和完整文档，通用性有限。",
+  "tags": [
+    "llm",
+    "inference",
+    "training",
+    "open-source",
+    "tooling"
+  ],
+  "status": "analyzed",
+  "source_item_id": "1471422729",
+  "collected_at": "2026-11-27T22:08:41+08:00",
+  "analyzed_at": "2026-11-27T22:09:00+08:00",
+  "model": "deepseek-flash",
+  "prompt_version": "pipeline-v1",
+  "author": "alesha-pro",
+  "score": 1876
+}

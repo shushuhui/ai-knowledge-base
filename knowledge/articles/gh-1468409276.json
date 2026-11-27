@@ -1,0 +1,19 @@
+{
+  "id": "gh-1468409276",
+  "title": "visitantexbox64-byte/coregold-usdt-vcc-november-terms-churn-selection-guide — 最近虚拟卡行业数据审计曝光 11 月单月就有 23 次条款与福利变动，不少玩家刚充完钱就发现卡段受限或规则变脸——聊聊老玩家挑稳定 VCC 平台的实战经验。",
+  "source": "github_trending",
+  "source_url": "https://github.com/visitantexbox64-byte/coregold-usdt-vcc-november-terms-churn-selection-guide",
+  "summary": "该内容为GitHub上的虚拟卡（VCC）平台选择经验分享，涉及条款变动、卡段受限等使用风险，与AI技术无关。",
+  "content": "## 概述\n\n该内容来自 GitHub Trending，标题为《coregold-usdt-vcc-november-terms-churn-selection-guide》，作者 visitantexbox64-byte。简介称虚拟卡行业数据审计显示 11 月单月出现 23 次条款与福利变动，部分用户充值后遭遇卡段受限或规则变更，文章据此分享挑选稳定 VCC 平台的实战经验。Topics 包含 ai、applepay、coregold、googlepay、vcc。\n\n## 技术亮点\n\n1. **主题与 AI 技术无关**：内容核心是虚拟卡（VCC）平台的选择与条款变动风险，未涉及模型、训练、推理、Agent 等任何 AI 技术要素，Topics 中的 ai 标签缺乏正文支撑。\n2. **缺乏可验证的技术信息**：文中提及的“23 次条款变动”等数据未给出审计来源、统计口径或原始数据，无法作为技术事实核验。\n3. **内容性质偏向经验分享**：整体属于金融工具使用经验类帖子，不具备技术文档、开源项目或工程实践的结构与深度。\n\n## 质量评分与理由\n\n质量评分：2/10。理由：该内容与 AI 技术知识库的主题范围不匹配，缺少可验证的数据来源与技术细节，Topics 中的 ai 标签与正文内容脱节；作为技术资料参考价值很低，仅可作为“非技术内容混入技术趋势榜”的观察样本。\n\n## 结论\n\n不建议将其纳入 AI 技术知识库；如需保留，应标注为无关内容或噪声样本，并提示 Topics 标签存在误导性。",
+  "tags": [
+    "tooling"
+  ],
+  "status": "analyzed",
+  "source_item_id": "1468409276",
+  "collected_at": "2026-11-27T22:08:41+08:00",
+  "analyzed_at": "2026-11-27T22:09:41+08:00",
+  "model": "deepseek-flash",
+  "prompt_version": "pipeline-v1",
+  "author": "visitantexbox64-byte",
+  "score": 73
+}

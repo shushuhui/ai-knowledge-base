@@ -1,0 +1,22 @@
+{
+  "id": "gh-1467710114",
+  "title": "7wdn/7paws — Windows 与 macOS 的 3D 桌面小猫桌宠：响应全局键鼠、敲键追光标、摸猫呼噜；支持照片取色或 AI（内置 MCP）定制专属猫咪，闲置后睡觉。",
+  "source": "github_trending",
+  "source_url": "https://github.com/7wdn/7paws",
+  "summary": "7paws 是 Windows 与 macOS 的 3D 桌面小猫桌宠，响应全局键鼠、敲键追光标、摸猫呼噜，支持照片取色或内置 MCP 的 AI 定制猫咪，闲置后睡觉。",
+  "content": "## 概述\n\n7paws 是一个面向 Windows 与 macOS 的 3D 桌面小猫桌宠项目，使用 Rust 语言开发，技术栈涉及 Tauri、Three.js 与 TypeScript。根据简介，它能够响应全局键鼠事件，在用户敲键时追逐光标，被抚摸时发出呼噜声，并在闲置后进入睡眠状态。项目还提供定制能力：既可通过照片取色，也可借助内置 MCP 的 AI 方式生成专属猫咪外观。\n\n## 技术亮点\n\n1. **全局键鼠响应与行为联动**：桌宠并非静态贴图，而是对全局键盘与鼠标输入作出反应，例如敲键时追逐光标、抚摸时呼噜、闲置后睡觉，形成一套基于输入状态的行为反馈机制。\n\n2. **照片取色与 AI 定制双路径**：用户可用照片提取配色，或通过内置 MCP 的 AI 能力定制猫咪外观，降低了 3D 桌宠的个性化门槛。\n\n3. **跨平台与 Rust/Tauri 技术栈**：项目同时支持 Windows 与 macOS，结合 Tauri 与 Three.js 实现 3D 渲染与桌面集成，Topics 中标注了 rust、tauri、threejs、typescript 等技术关键词。\n\n## 质量评分与理由\n\n质量评分：6/10。\n\n理由：项目定位清晰，功能描述具体，涵盖全局输入响应、行为反馈、照片取色与 MCP 定制等可感知特性，技术栈信息完整，且同时覆盖 Windows 与 macOS 两个平台。但给定信息仅为项目简介与 Topics，缺少实现细节、性能数据、测试情况与文档完整度的说明，热度为 152，社区验证程度有限，因此评分处于中等水平。\n\n## 适用场景\n\n适合希望为桌面增加轻量互动元素的用户，以及对 Tauri、Three.js 桌面 3D 应用和 MCP 集成感兴趣的开发者参考。",
+  "tags": [
+    "mcp",
+    "tooling",
+    "open-source",
+    "multimodal"
+  ],
+  "status": "analyzed",
+  "source_item_id": "1467710114",
+  "collected_at": "2026-11-27T22:08:41+08:00",
+  "analyzed_at": "2026-11-27T22:09:19+08:00",
+  "model": "deepseek-flash",
+  "prompt_version": "pipeline-v1",
+  "author": "7wdn",
+  "score": 152
+}

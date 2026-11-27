@@ -1,0 +1,23 @@
+{
+  "id": "gh-1469172784",
+  "title": "duzhenxun/pop-agent — PopAgent local web UI for your coding agents: watch the reasoning stream, cut in with a correction mid-turn, manage models and tools. Works with pi, Codex, Claude Code, OpenCode and DSH. Sessions stay the engine's own files — no database, no account.",
+  "source": "github_trending",
+  "source_url": "https://github.com/duzhenxun/pop-agent",
+  "summary": "PopAgent 是面向编码智能体的本地 Web UI，可实时查看推理流、在回合中途插入纠正，并管理模型与工具；兼容 pi、Codex、Claude Code、OpenCode 和 DSH，会话沿用引",
+  "content": "## 概述\n\nPopAgent（仓库 duzhenxun/pop-agent）是一个用 TypeScript 编写的本地 Web UI，定位为编码智能体的统一前端。它支持 pi、Codex、Claude Code、OpenCode 与 DSH 等多种编码智能体引擎，让用户在一个界面中观察智能体的推理流、在回合进行中插入纠正，并集中管理模型与工具。项目强调本地优先：会话数据保留在各引擎自身的文件中，不引入数据库，也不需要账号体系。\n\n## 技术亮点\n\n1. **推理流可视化与中途干预**：界面实时展示智能体的推理流，并允许用户在回合尚未结束时直接插入纠正指令，而不是等整轮结束后再重新发起，这缩短了纠错反馈回路。\n\n2. **多引擎兼容的统一前端**：同时适配 pi、Codex、Claude Code、OpenCode 和 DSH，用户无需为不同编码智能体切换各自的原生界面，降低了多工具并用的操作成本。\n\n3. **本地优先、无状态存储**：会话直接落在各引擎自己的文件里，不设数据库、不要求注册账号，减少了数据外流与额外运维负担，符合 local-first 的设计取向。\n\n## 质量评分与理由\n\n**评分：7/10**\n\n该项目切中了编码智能体使用中的一个真实痛点——推理过程不可见、纠错只能整轮重来，并以本地优先、多引擎兼容的方式给出较完整的方案，TypeScript 实现也便于前端扩展。但依据现有信息，仓库热度为 149，尚属早期项目；缺少基准测试、性能数据或与同类工具的对比，多引擎兼容的深度与稳定性也未经独立验证。因此评为 7 分：方向明确、设计合理，但成熟度与可验证性仍有提升空间。",
+  "tags": [
+    "coding-agent",
+    "agent",
+    "tooling",
+    "open-source",
+    "llm"
+  ],
+  "status": "analyzed",
+  "source_item_id": "1469172784",
+  "collected_at": "2026-11-27T22:08:41+08:00",
+  "analyzed_at": "2026-11-27T22:09:24+08:00",
+  "model": "deepseek-flash",
+  "prompt_version": "pipeline-v1",
+  "author": "duzhenxun",
+  "score": 149
+}

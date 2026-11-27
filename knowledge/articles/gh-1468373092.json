@@ -1,0 +1,20 @@
+{
+  "id": "gh-1468373092",
+  "title": "mbzuai-oryx/LoopedWSP — Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning",
+  "source": "github_trending",
+  "source_url": "https://github.com/mbzuai-oryx/LoopedWSP",
+  "summary": "LoopedWSP 提出循环权重空间编程：由 LLM 编写 Transformer 权重，在无需训练的情况下完成长程算法推理，并在迷宫、数独等任务上验证。",
+  "content": "## 概述\n\nLoopedWSP（Looped Weight-Space Programming）来自 MBZUAI ORYX 团队，是一个 Python 实现的研究项目。其核心思路是让 LLM 直接“编写”Transformer 的权重，而不是通过梯度训练获得参数；再结合循环（looped）结构，使模型能够执行需要多步迭代的长程算法推理。项目主题涵盖算法推理、可解释性、机制可解释性、循环 Transformer、迷宫（maze-hard）与数独等任务，并强调“no-training”（无需训练）。\n\n## 技术亮点\n\n1. **权重空间编程**：把 LLM 作为权重生成器，将算法逻辑直接编码进 Transformer 参数中，绕开传统训练流程，为“无训练推理”提供了一条新路径。\n\n2. **循环 Transformer 结构**：通过循环复用同一组权重来模拟迭代计算，使模型能够处理需要多步推理的算法任务，如迷宫求解与数独，这与长程算法推理的目标相契合。\n\n3. **机制可解释性导向**：项目标签包含 interpretability 与 mechanistic-interpretability，说明其关注权重与循环结构如何对应算法步骤，为理解 LLM 生成权重的内部机制提供了实验平台。\n\n## 质量评分与理由\n\n该项目定位清晰，主题聚焦于“LLM 编写权重 + 循环结构 + 算法推理”，并给出迷宫、数独等具体任务作为验证场景，具备一定的研究新颖性与可解释性价值。代码为 Python，来源为 GitHub Trending，热度 126，属于早期关注度。由于给定信息未包含实验规模、基准对比数据或完整文档，无法评估其性能优势与可复现性，因此评分偏中等偏上。\n\n**质量评分：7/10**",
+  "tags": [
+    "llm",
+    "reasoning"
+  ],
+  "status": "analyzed",
+  "source_item_id": "1468373092",
+  "collected_at": "2026-11-27T22:08:41+08:00",
+  "analyzed_at": "2026-11-27T22:09:29+08:00",
+  "model": "deepseek-flash",
+  "prompt_version": "pipeline-v1",
+  "author": "mbzuai-oryx",
+  "score": 126
+}
