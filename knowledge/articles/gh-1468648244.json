@@ -1,0 +1,19 @@
+{
+  "id": "gh-1468648244",
+  "title": "hossebmarup-wq/coregold-usdt-vcc-24-7-cross-border-dollar-checkout-guide — On November 20, 2026, DBS and J.P. Morgan launched 24/7 cross-border tokenized USD settlement for institutions—here is how indie builders, cross-border sellers, and creators run their own 24/7 dollar payment pipeline using USDT (TRC20), US VCCs, and Apple Pay / Google Pay.",
+  "source": "github_trending",
+  "source_url": "https://github.com/hossebmarup-wq/coregold-usdt-vcc-24-7-cross-border-dollar-checkout-guide",
+  "summary": "该仓库介绍个人与跨境卖家如何用USDT（TRC20）、美国虚拟信用卡及Apple Pay/Google Pay搭建7×24美元支付流程，并提及DBS与摩根大通的机构级代币化美元结算。",
+  "content": "## 概述\n\n该仓库来自 GitHub Trending，标题为“coregold-usdt-vcc-24-7-cross-border-dollar-checkout-guide”，内容围绕跨境美元支付展开。简介称，2026 年 11 月 20 日 DBS 与 J.P. Morgan 面向机构推出 7×24 跨境代币化美元结算，仓库则面向独立开发者、跨境卖家和创作者，说明如何用 USDT（TRC20）、美国虚拟信用卡（VCC）以及 Apple Pay / Google Pay 搭建自己的全天候美元支付管道。仓库 Topics 包含 ai、api、chatgpt、coregold、ustd、vcc。\n\n## 技术亮点\n\n1. **支付通道组合**：将 USDT（TRC20）的链上转账、美国 VCC 的卡支付能力与 Apple Pay / Google Pay 的移动端结账结合，形成面向个人和小团队的跨境收款与付款流程。\n2. **全天候结算叙事**：以机构级 7×24 代币化美元结算为背景，对比说明个人侧如何实现类似的不间断美元支付体验。\n3. **面向非机构用户**：目标读者明确为独立开发者、跨境卖家和创作者，强调可自行搭建的支付管道，而非依赖传统银行营业时间。\n\n## 质量评分与理由\n\n从给定信息看，该仓库更接近支付操作指南而非 AI 技术项目，Topics 中的 ai、chatgpt 等标签与正文主题关联较弱。内容涉及 USDT、VCC 等支付工具，但给定信息未提供代码、架构细节、测试数据或安全合规说明，无法验证其技术深度与可靠性。标题与简介信息量有限，热度为 70，属于中等关注度。综合判断，其作为技术知识库条目的严谨性和可复用性一般，评分 4 分。\n\n## 标签说明\n\n受控词表中没有支付、加密货币或金融相关标签，最接近的是 tooling（工具/操作流程）与 llm（因 Topics 含 ai、chatgpt，但正文未体现 LLM 技术内容）。为避免误导，仅选择 tooling 作为主要标签。\n\n## 质量评分\n\n4/10 — 内容为跨境支付操作指南，缺乏代码、架构与验证信息，且Topics中的AI标签与正文关联薄弱。",
+  "tags": [
+    "tooling"
+  ],
+  "status": "analyzed",
+  "source_item_id": "1468648244",
+  "collected_at": "2026-11-29T00:29:37+08:00",
+  "analyzed_at": "2026-11-29T00:31:02+08:00",
+  "model": "deepseek-flash",
+  "prompt_version": "pipeline-v1",
+  "author": "hossebmarup-wq",
+  "score": 70
+}

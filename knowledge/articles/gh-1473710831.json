@@ -1,0 +1,21 @@
+{
+  "id": "gh-1473710831",
+  "title": "Birubhai1964/interview-copilot — Interview Copilot: EdTech Platform Connecting Learning to Your Dream Career",
+  "source": "github_trending",
+  "source_url": "https://github.com/Birubhai1964/interview-copilot",
+  "summary": "该仓库标题为 Interview Copilot，自称连接学习与理想职业的 EdTech 平台，但简介仅一句口号，Topics 混杂 agentic-ai 与 cheat-engine 等无关标签，语",
+  "content": "## 概述\n\n该内容来自 GitHub Trending，仓库名为 `Birubhai1964/interview-copilot`，标题宣称是“Interview Copilot: EdTech Platform Connecting Learning to Your Dream Career”，热度约 211。仓库语言标注为 HTML，简介与标题基本重复，未提供架构说明、功能清单或使用文档。\n\n## 技术亮点\n\n1. **主题标签与定位不一致**：Topics 同时包含 `agentic-ai`、`ai-agents`、`assistant` 等 AI 相关标签，以及 `cheat-engine-desktop`、`cheat-engine-forza-horizon-6`、`cheat-engine-windows` 等与游戏修改器相关的标签，难以判断项目真实方向。\n2. **信息密度低**：除标题与一句口号外，没有可核实的模型、数据集、评测或部署信息，无法评估其 AI 能力。\n3. **技术栈线索有限**：语言为 HTML，可能以静态页面为主，但缺少代码结构、依赖或运行说明，无法确认是否包含后端或 agent 逻辑。\n\n## 质量评分与理由\n\n质量评分 3/10。理由：项目仅有标题式描述，Topics 混杂且与 EdTech 定位矛盾，缺少文档、代码说明与可验证的技术内容，难以作为技术知识库的有效条目。若后续补充架构、功能演示与评测数据，可重新评估。\n\n## 建议\n\n建议作者明确项目定位，清理无关标签，补充 README 中的功能说明、技术栈、运行方式与示例，以便读者判断其真实价值。",
+  "tags": [
+    "agent",
+    "llm",
+    "tooling"
+  ],
+  "status": "analyzed",
+  "source_item_id": "1473710831",
+  "collected_at": "2026-11-29T00:29:37+08:00",
+  "analyzed_at": "2026-11-29T00:30:09+08:00",
+  "model": "deepseek-flash",
+  "prompt_version": "pipeline-v1",
+  "author": "Birubhai1964",
+  "score": 211
+}

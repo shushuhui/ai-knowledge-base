@@ -1,0 +1,22 @@
+{
+  "id": "hn-50674381",
+  "title": "Llm.asm – Pure x86-64 Assembly for LLM Inference and Training",
+  "source": "hacker_news",
+  "source_url": "https://github.com/alesha-pro/llm.asm",
+  "summary": "介绍一个用纯 x86-64 汇编实现 LLM 推理与训练的 GitHub 项目，来自 Hacker News，热度较低，仅 6 分、1 条评论，内容信息有限。",
+  "content": "## 概述\n\n该内容来自 Hacker News，标题为「Llm.asm – Pure x86-64 Assembly for LLM Inference and Training」，指向 GitHub 仓库 alesha-pro/llm.asm，作者 codetiger。从标题看，项目主张以纯 x86-64 汇编语言实现大语言模型的推理与训练。Hacker News 页面显示热度为 6 分、1 条评论，讨论度很低。\n\n## 技术亮点\n\n1. **极底层实现路径**：以纯 x86-64 汇编而非 C/C++ 或 CUDA 等常见栈实现 LLM 推理与训练，属于少见的技术探索方向，理论上可追求对寄存器、指令与内存布局的极致控制。\n2. **推理与训练并重**：标题同时覆盖 inference 与 training 两个环节，若属实，则意味着项目试图在汇编层面打通前向与反向计算，而非仅做单点推理演示。\n3. **开源可复现**：以 GitHub 仓库形式公开，便于社区审阅与复现。\n\n## 质量评分与理由\n\n**评分：4/10**\n\n理由：给定信息仅包含标题、仓库链接与极少的社区互动数据（6 分、1 条评论），缺少对实现范围、支持的模型规模、性能数据、正确性验证与文档完整度的任何说明。标题所述「纯汇编实现 LLM 训练」技术门槛极高，但现有材料不足以判断其完成度与可用性。因此只能确认其选题新颖、来源可追溯，无法对工程质量和实际效果作出更高评价。建议后续补充仓库 README、基准测试结果与代码规模等信息后再行评估。",
+  "tags": [
+    "llm",
+    "inference",
+    "training",
+    "open-source"
+  ],
+  "status": "analyzed",
+  "source_item_id": "50674381",
+  "collected_at": "2026-11-29T00:29:37+08:00",
+  "analyzed_at": "2026-11-29T00:31:43+08:00",
+  "model": "deepseek-flash",
+  "prompt_version": "pipeline-v1",
+  "author": "codetiger",
+  "score": 6
+}

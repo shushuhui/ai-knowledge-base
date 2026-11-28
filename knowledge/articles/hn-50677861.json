@@ -1,0 +1,22 @@
+{
+  "id": "hn-50677861",
+  "title": "Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run",
+  "source": "hacker_news",
+  "source_url": "https://github.com/RiccardoSottini/AffrescoUI",
+  "summary": "介绍 AffrescoUI 项目：用 Clojure 构建可在运行时由人或 AI 重新编程的原生应用，探讨超越 Emacs 的可编程界面理念。",
+  "content": "## 概述\n\n本文来自 Hacker News，标题为《Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run》，指向 GitHub 项目 AffrescoUI（作者 RiccardoSottini）。帖子获得 29 分、25 条评论，属于中等热度的技术讨论。\n\n项目核心主张是：借鉴 Emacs 的“运行时可扩展”理念，让原生应用在运行过程中被用户或 AI 用 Clojure 重新编程，而非仅停留在编辑器层面。标题以反问形式提出，暗示可编程性应扩展到更广泛的原生应用形态。\n\n## 技术亮点\n\n1. **运行时重编程**：应用运行期间即可注入或修改 Clojure 代码，改变行为而无需重启，延续 Lisp 系“活系统”传统。\n2. **面向 AI 的可编程接口**：标题明确将 AI 列为编程主体，意味着应用需提供结构化、可被模型理解与操作的扩展点。\n3. **原生应用形态**：区别于 Web 或插件式扩展，强调原生应用层面的可编程性，涉及 UI 与运行时架构设计。\n\n## 质量评分与理由\n\n现有信息仅为标题、链接与热度数据，缺少 README 细节、架构说明与实测数据，无法验证其实现深度与可用性。作为 HN 讨论帖，具备一定话题价值，但技术内容密度有限，故评为中等偏下。\n\n**评分：5/10**",
+  "tags": [
+    "llm",
+    "tooling",
+    "open-source",
+    "framework"
+  ],
+  "status": "analyzed",
+  "source_item_id": "50677861",
+  "collected_at": "2026-11-29T00:29:37+08:00",
+  "analyzed_at": "2026-11-29T00:31:22+08:00",
+  "model": "deepseek-flash",
+  "prompt_version": "pipeline-v1",
+  "author": "RiccardoSottini",
+  "score": 29
+}

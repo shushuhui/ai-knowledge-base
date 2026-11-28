@@ -1,0 +1,22 @@
+{
+  "id": "hn-50674729",
+  "title": "Show HN: Riffsheet – your coding agent breaks down a short video shot by shot",
+  "source": "hacker_news",
+  "source_url": "https://github.com/riffkit/riffsheet",
+  "summary": "Riffsheet 是一个 Show HN 项目，让编码智能体对短视频进行逐镜头拆解分析，项目托管于 GitHub，HN 热度仅 4 分且无评论。",
+  "content": "## 概述\n\nRiffsheet 是作者 owen8372 在 Hacker News 的 Show HN 板块发布的一个开源项目，仓库地址为 github.com/riffkit/riffsheet。根据标题描述，该工具的核心用途是让编码智能体（coding agent）对一段短视频进行逐镜头（shot by shot）的拆解分析。\n\n需要说明的是，给定信息仅包含标题、仓库链接、作者与热度数据，未提供 README 细节、技术栈、实现方式或使用示例，因此以下分析严格限定在可确认的信息范围内。\n\n## 技术亮点\n\n1. **智能体与视频分析的结合**：项目将 coding agent 的能力从代码任务延伸到视频内容的结构化拆解，属于 agent 应用场景的一种探索。\n2. **逐镜头粒度**：标题明确强调 shot by shot，意味着输出可能是按镜头切分的时间轴描述，而非整段视频的笼统概括。\n3. **开源形态**：以 GitHub 仓库形式发布，便于社区查看与复用。\n\n## 质量评分与理由\n\n当前可获取的信息非常有限：HN 热度仅 4 分、评论数为 0，说明社区关注度低，缺乏外部验证与讨论反馈；同时缺少技术文档、演示效果与实现细节，无法评估其准确性、性能与工程完备度。因此综合评分偏低，仅能确认项目存在且方向明确。\n\n## 局限\n\n由于未提供仓库内容，无法判断其是否依赖特定模型、是否支持多模态输入、输出格式如何，以及实际拆解质量。建议后续补充 README 与示例输出后再做深入评估。\n\n## 质量评分\n\n3/10 — 仅有标题与链接，HN 热度 4 分且零评论，缺少技术细节与社区验证。",
+  "tags": [
+    "agent",
+    "multimodal",
+    "open-source",
+    "tooling"
+  ],
+  "status": "analyzed",
+  "source_item_id": "50674729",
+  "collected_at": "2026-11-29T00:29:37+08:00",
+  "analyzed_at": "2026-11-29T00:32:04+08:00",
+  "model": "deepseek-flash",
+  "prompt_version": "pipeline-v1",
+  "author": "owen8372",
+  "score": 4
+}
