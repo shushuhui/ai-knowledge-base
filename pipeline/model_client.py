@@ -102,6 +102,13 @@ _MODEL_PRICING: dict[str, ModelPrice] = {
     "gpt-3.5-turbo": ModelPrice(0.50, 1.50),
 }
 
+_CNY_PRICE_PER_MILLION: dict[str, tuple[float, float]] = {
+    "deepseek": (1.0, 2.0),
+    "qwen": (4.0, 12.0),
+    "openai": (150.0, 600.0),
+}
+"""各提供商人民币单价（输入 / 输出，元 / 百万 Token）。"""
+
 
 @dataclass(frozen=True)
 class ProviderConfig:
@@ -210,6 +217,121 @@ class LLMResponse:
     usage: Usage
     model: str
     provider: str
+
+    def __getitem__(self, key: str) -> Any:
+        """支持字典式读取，便于 ``response["content"]`` 这类写法。
+
+        Args:
+            key: 字段名，如 ``content`` / ``usage`` / ``model`` / ``provider``。
+
+        Returns:
+            对应字段值。
+
+        Raises:
+            KeyError: 字段不存在。
+        """
+        try:
+            return getattr(self, key)
+        except AttributeError as exc:
+            raise KeyError(key) from exc
+
+
+@dataclass
+class _ProviderCost:
+    """单个提供商的累计用量与成本。
+
+    Attributes:
+        calls: 成功调用次数。
+        prompt_tokens: 累计输入 Token 数。
+        completion_tokens: 累计输出 Token 数。
+        cost_cny: 累计估算成本，单位元。
+    """
+
+    calls: int = 0
+    prompt_tokens: int = 0
+    completion_tokens: int = 0
+    cost_cny: float = 0.0
+
+
+class CostTracker:
+    """统计各提供商 LLM 调用的 Token 用量与人民币成本。
+
+    成本按 :data:`_CNY_PRICE_PER_MILLION` 中的单价计算，单位为元。
+    未知提供商的 Token 仍会累计，但成本按 0 处理并记录警告。
+    """
+
+    def __init__(self) -> None:
+        """初始化空的成本记录表。"""
+        self._records: dict[str, _ProviderCost] = {}
+
+    def record(self, usage: Usage, provider: str) -> float:
+        """记录一次成功 API 调用的用量并累计成本。
+
+        Args:
+            usage: 本次调用的 Token 用量。
+            provider: 提供商名称，如 ``deepseek`` / ``qwen`` / ``openai``。
+
+        Returns:
+            本次调用估算成本（元）；提供商无价格配置时为 ``0.0``。
+        """
+        entry = self._records.setdefault(provider, _ProviderCost())
+        entry.calls += 1
+        entry.prompt_tokens += usage.prompt_tokens
+        entry.completion_tokens += usage.completion_tokens
+        price = _CNY_PRICE_PER_MILLION.get(provider)
+        if price is None:
+            logger.warning("提供商 %s 无价格配置，成本按 0 处理", provider)
+            return 0.0
+        input_price, output_price = price
+        cost = usage.prompt_tokens / _PRICING_TOKEN_UNIT * input_price
+        cost += usage.completion_tokens / _PRICING_TOKEN_UNIT * output_price
+        entry.cost_cny += cost
+        return cost
+
+    def estimated_cost(self, provider: str | None = None) -> float:
+        """返回累计估算成本。
+
+        Args:
+            provider: 指定提供商；为 ``None`` 时返回全部提供商合计。
+
+        Returns:
+            估算成本，单位元。
+        """
+        if provider is None:
+            return sum(entry.cost_cny for entry in self._records.values())
+        entry = self._records.get(provider)
+        return entry.cost_cny if entry is not None else 0.0
+
+    def report(self, provider: str | None = None) -> None:
+        """将成本报告输出到日志。
+
+        Args:
+            provider: 指定提供商；为 ``None`` 时输出全部提供商及合计。
+        """
+        if not self._records:
+            logger.info("成本报告：暂无 LLM 调用记录")
+            return
+        targets = [provider] if provider is not None else sorted(self._records)
+        for name in targets:
+            entry = self._records.get(name)
+            if entry is None:
+                logger.info("成本报告 provider=%s：无调用记录", name)
+                continue
+            logger.info(
+                "成本报告 provider=%s 调用=%d 输入token=%d 输出token=%d "
+                "估算成本=%.6f 元",
+                name,
+                entry.calls,
+                entry.prompt_tokens,
+                entry.completion_tokens,
+                entry.cost_cny,
+            )
+        if provider is None and len(targets) > 1:
+            logger.info("成本报告 合计=%.6f 元", self.estimated_cost())
+
+
+tracker = CostTracker()
+"""全局成本追踪器，流水线结束时可调用 :meth:`CostTracker.report` 汇总。"""
 
 
 class LLMProvider(ABC):
@@ -382,12 +504,14 @@ class OpenAICompatibleProvider(LLMProvider):
             if isinstance(response_model, str) and response_model
             else target_model
         )
-        return LLMResponse(
+        response = LLMResponse(
             content=content,
             usage=Usage.from_payload(usage_payload),
             model=resolved_model,
             provider=self._name,
         )
+        tracker.record(response.usage, self._name)
+        return response
 
 
 def _first_env(names: Sequence[str]) -> str | None:
@@ -655,6 +779,37 @@ def quick_chat(
         temperature=temperature,
         max_tokens=max_tokens,
     )
+
+
+def chat(
+    prompt: str,
+    system: str | None = None,
+    provider: LLMProvider | None = None,
+    max_retries: int = DEFAULT_MAX_RETRIES,
+) -> LLMResponse:
+    """用单条用户消息发起一次对话。
+
+    这是面向脚本与交互的便捷入口，成功调用后用量由底层
+    :class:`OpenAICompatibleProvider` 自动写入全局 :data:`tracker`。
+
+    Args:
+        prompt: 用户输入。
+        system: 可选的 system 提示词。
+        provider: 已构造的提供商；为 ``None`` 时按环境变量自动创建。
+        max_retries: 首次尝试失败后的最大重试次数。
+
+    Returns:
+        统一的调用结果，可用 ``result.content`` 或 ``result["content"]`` 读取。
+
+    Raises:
+        LLMError: 配置缺失或调用失败。
+    """
+    active_provider = provider or get_provider()
+    messages: list[dict[str, str]] = []
+    if system:
+        messages.append({"role": "system", "content": system})
+    messages.append({"role": "user", "content": prompt})
+    return chat_with_retry(active_provider, messages, max_retries=max_retries)
 
 
 def _main() -> int:
