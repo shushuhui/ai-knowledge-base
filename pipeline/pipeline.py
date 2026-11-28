@@ -1180,6 +1180,7 @@ def run_pipeline(
     limit: int,
     dry_run: bool,
     config: Mapping[str, Any],
+    provider_name: str | None = None,
 ) -> int:
     """执行完整四步流水线。
 
@@ -1188,6 +1189,8 @@ def run_pipeline(
         limit: 每个来源最多采集条数。
         dry_run: 是否只采集并展示，不写文件、不调用 LLM。
         config: ``config.toml`` 解析结果。
+        provider_name: 指定 LLM 提供商（``deepseek`` / ``qwen`` / ``openai``）；
+            为 ``None`` 时按环境变量决定。
 
     Returns:
         进程退出码：0 成功，1 失败。
@@ -1196,17 +1199,18 @@ def run_pipeline(
     run_id = f"{datetime.now(_TZ).strftime('%Y%m%dT%H%M%S')}-{uuid.uuid4().hex[:8]}"
     collected_at = _now_iso()
     logger.info(
-        "流水线启动 run_id=%s sources=%s limit=%d dry_run=%s",
+        "流水线启动 run_id=%s sources=%s limit=%d dry_run=%s provider=%s",
         run_id,
         ",".join(sources),
         limit,
         dry_run,
+        provider_name or "auto",
     )
 
     provider: LLMProvider | None = None
     if not dry_run:
         try:
-            provider = create_provider()
+            provider = create_provider(provider_name)
         except LLMConfigurationError as exc:
             logger.error("无法创建 LLM 提供商：%s", exc)
             return 1
@@ -1264,7 +1268,7 @@ def run_pipeline(
         len(articles),
         saved,
     )
-    tracker.report()
+    tracker.report(provider.name if provider is not None else None)
     return 0
 
 
@@ -1359,6 +1363,12 @@ def main(argv: list[str] | None = None) -> int:
         help=f"每个来源最多采集条数（默认 {_DEFAULT_LIMIT}）",
     )
     parser.add_argument(
+        "--provider",
+        choices=("deepseek", "qwen", "openai"),
+        default=None,
+        help="LLM 提供商（默认按 LLM_PROVIDER 环境变量，缺省 deepseek）",
+    )
+    parser.add_argument(
         "--dry-run",
         action="store_true",
         help="只采集并展示，不写文件、不调用 LLM",
@@ -1373,7 +1383,9 @@ def main(argv: list[str] | None = None) -> int:
 
     try:
         config = _load_config()
-        return run_pipeline(args.sources, args.limit, args.dry_run, config)
+        return run_pipeline(
+            args.sources, args.limit, args.dry_run, config, args.provider
+        )
     except PipelineError as exc:
         logger.error("流水线失败：%s", exc)
         return 1
