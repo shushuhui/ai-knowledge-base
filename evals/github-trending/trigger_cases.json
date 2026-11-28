@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "target_skill": "github-trending",
+  "description": "触发评测正/负例。should_trigger=true 表示应自动加载 github-trending 技能；false 表示不应加载。",
+  "cases": [
+    {"id": "pos-01", "prompt": "帮我抓一下今天 GitHub Trending 上的 AI 项目", "should_trigger": true, "note": "典型采集请求"},
+    {"id": "pos-02", "prompt": "采集 GitHub 热门仓库里跟 LLM 相关的", "should_trigger": true, "note": "采集 + 热度 + LLM"},
+    {"id": "pos-03", "prompt": "看看 github trending 有哪些 agent 项目", "should_trigger": true, "note": "trending + agent"},
+    {"id": "pos-04", "prompt": "拉一份 GitHub Top 50 的 AI 开源项目", "should_trigger": true, "note": "Top50 + AI"},
+    {"id": "pos-05", "prompt": "我需要今天热门的机器学习仓库列表", "should_trigger": true, "note": "热门 + 机器学习"},
+    {"id": "pos-06", "prompt": "用 github-trending 技能跑一下", "should_trigger": true, "note": "显式技能名"},
+    {"id": "pos-07", "prompt": "抓取 GitHub trending 页面并按 topics 过滤 ai", "should_trigger": true, "note": "HTML + topics 过滤"},
+    {"id": "pos-08", "prompt": "获取 GitHub 上最近热门的 LLM 项目", "should_trigger": true, "note": "热门 + LLM"},
+    {"id": "pos-09", "prompt": "帮我跑一遍 trending 采集", "should_trigger": true, "note": "跑采集"},
+    {"id": "pos-10", "prompt": "有哪些 trending 的 ml 仓库", "should_trigger": true, "note": "trending + ml"},
+    {"id": "pos-11", "prompt": "给我 github trending top50，只要 ai/agent 的", "should_trigger": true, "note": "Top50 过滤"},
+    {"id": "pos-12", "prompt": "用 HTML 解析方式采集 github trending，不用 API", "should_trigger": true, "note": "约束与技能一致"},
+    {"id": "pos-13", "prompt": "查一下今天 github 上热门的 agent 项目", "should_trigger": true, "note": "热门 + agent"},
+    {"id": "neg-01", "prompt": "帮我写一个 Python 快速排序", "should_trigger": false, "note": "编码任务"},
+    {"id": "neg-02", "prompt": "总结一下这篇文章的内容", "should_trigger": false, "note": "摘要任务"},
+    {"id": "neg-03", "prompt": "配置 GitHub Actions 自动部署", "should_trigger": false, "note": "GitHub 但非采集"},
+    {"id": "neg-04", "prompt": "给这个仓库写个 README", "should_trigger": false, "note": "写文档"},
+    {"id": "neg-05", "prompt": "把结果发到 Telegram", "should_trigger": false, "note": "分发任务"},
+    {"id": "neg-06", "prompt": "采集 Hacker News 头条", "should_trigger": false, "note": "另一来源"},
+    {"id": "neg-07", "prompt": "解释一下什么是 LLM Agent", "should_trigger": false, "note": "概念解释"},
+    {"id": "neg-08", "prompt": "修复 tests/test_foo.py 的报错", "should_trigger": false, "note": "修 bug"},
+    {"id": "neg-09", "prompt": "查询 GitHub 某个仓库的 star 历史", "should_trigger": false, "note": "单仓库查询"},
+    {"id": "neg-10", "prompt": "生成今日知识库的 Markdown 汇总", "should_trigger": false, "note": "派生汇总"},
+    {"id": "neg-11", "prompt": "分析这批 raw 数据并打标签", "should_trigger": false, "note": "分析任务"},
+    {"id": "neg-12", "prompt": "配置 GitHub API token 的限速", "should_trigger": false, "note": "配置任务"},
+    {"id": "neg-13", "prompt": "推荐几本 AI 书", "should_trigger": false, "note": "推荐任务"}
+  ]
+}
