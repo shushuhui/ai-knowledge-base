@@ -1,0 +1,21 @@
+{
+  "id": "hn-50673521",
+  "title": "Woman evicted after landlord's AI assistant told her she could delay rent",
+  "source": "hacker_news",
+  "source_url": "https://drmahfouz.substack.com/p/woman-evicted-after-landlords-ai",
+  "summary": "文章讲述一名租客因房东的AI助手告知可延迟交租而被驱逐，讨论AI助手在租赁场景中的责任与风险。",
+  "content": "## 概述\n\n本文来自 Hacker News 推荐，标题为《Woman evicted after landlord's AI assistant told her she could delay rent》，作者 Tiwariparth6165，热度仅 4 分、暂无评论。文章围绕一起真实纠纷展开：租客依据房东部署的 AI 助手给出的答复延迟缴纳房租，最终却遭到驱逐。事件的核心问题在于，AI 助手在租赁沟通中给出的口头或文字承诺是否具有约束力，以及责任应由谁承担。\n\n## 技术亮点\n\n1. **AI 助手的授权边界问题**：房东的 AI 助手被用于与租客沟通，但其答复是否代表房东的真实意图、是否具备法律效力，文中案例暴露出自动化代理在真实业务场景中的授权模糊性。\n2. **自动化决策的责任归属**：当 AI 输出误导性信息并造成实际损失（驱逐）时，责任在房东、AI 供应商还是模型本身，是值得关注的治理议题。\n3. **高风险场景中的 AI 部署风险**：住房租赁涉及法律与民生，将对话式 AI 直接用于此类沟通而缺乏人工复核与免责提示，可能带来严重后果。\n\n## 质量评分与理由\n\n内容属于新闻事件报道，聚焦单一案例，缺乏系统性的技术分析或数据支撑，热度与讨论度均较低（4 分、0 评论）。其价值在于提示 AI 助手在真实业务中的责任与合规风险，但深度有限，适合作为案例参考而非技术研究材料。\n\n**质量评分：5/10**",
+  "tags": [
+    "agent",
+    "safety",
+    "llm"
+  ],
+  "status": "analyzed",
+  "source_item_id": "50673521",
+  "collected_at": "2026-11-28T09:52:03+08:00",
+  "analyzed_at": "2026-11-28T09:53:03+08:00",
+  "model": "deepseek-flash",
+  "prompt_version": "pipeline-v1",
+  "author": "Tiwariparth6165",
+  "score": 4
+}

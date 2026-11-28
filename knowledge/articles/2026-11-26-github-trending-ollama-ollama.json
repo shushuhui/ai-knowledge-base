@@ -1,0 +1,17 @@
+{
+  "id": "gh-658928958",
+  "title": "ollama/ollama — 一条命令在本地拉取并运行 Kimi、DeepSeek、Qwen、Gemma 等开源模型的工具",
+  "source": "github_trending",
+  "source_url": "https://github.com/ollama/ollama",
+  "summary": "一条命令在本地拉取并运行 Kimi、DeepSeek、Qwen、Gemma 等开源模型的工具。",
+  "content": "## 概述\n\nOllama 是本地运行大模型的工具，一条命令即可完成模型拉取与推理，覆盖 Kimi、DeepSeek、Qwen、Gemma 等主流开源模型族。它常被用来做私有化部署与本地开发验证。\n\n## 亮点\n\n- **上手成本极低**：单条命令完成模型拉取与本地推理。\n- **接口兼容**：提供 OpenAI 兼容接口，便于把云端调用替换为本地实现。\n- **模型覆盖面广**：覆盖 Llama、Qwen、DeepSeek、Gemma 等主流开源模型族。\n\n## 评分与理由\n\nGitHub 热度 188188 stars，分析质量评分 8/10。它是本地推理的事实标准之一，生态覆盖广，可直接用来落地私有化部署；但项目本身迭代稳健，并非突破性进展。\n\n## 适用场景与建议\n\n适合需要本地推理、数据不出内网的私有化部署，也适合把云端 API 调用替换为本地实现做成本对比。建议先用 OpenAI 兼容接口做小流量迁移验证，再逐步扩大模型与并发范围。",
+  "tags": ["inference", "llm", "open-source", "tooling"],
+  "status": "analyzed",
+  "author": "ollama",
+  "score": 188188,
+  "source_item_id": "658928958",
+  "collected_at": "2026-11-26T20:06:57+08:00",
+  "analyzed_at": "2026-11-26T20:40:52+08:00",
+  "model": "deepseek-chat",
+  "prompt_version": "v1"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "gh-1024554267",
+  "title": "NousResearch/hermes-agent — 可自我改进的开源 Agent，具备技能自建、跨会话记忆与多平台消息网关",
+  "source": "github_trending",
+  "source_url": "https://github.com/NousResearch/hermes-agent",
+  "summary": "可自我改进的开源 Agent，具备技能自建、跨会话记忆与多平台消息网关。",
+  "content": "## 概述\n\nHermes Agent 是 Nous Research 推出的开源 Agent，定位为「随使用不断成长」的常驻助手，具备技能自建、跨会话记忆与多平台消息网关，并兼容 Claude、Codex、OpenAI 等编码生态。\n\n## 亮点\n\n- **学习闭环**：复杂任务完成后自动创建技能，并在后续使用中自我改进；以 FTS5 检索历史会话，形成跨会话记忆。\n- **统一消息网关**：单一网关进程接入 Telegram、Discord、Slack、WhatsApp、Signal 与 CLI。\n- **多终端后端**：提供 local、Docker、SSH、Modal、Daytona、Vercel Sandbox 六种终端后端。\n\n## 评分与理由\n\nGitHub 热度 266248 stars，分析质量评分 8/10。「自我改进 + 跨端常驻」方向明确、工程完整，但自我改进的实际增益缺少独立评测，因此不列入 9–10 分档。\n\n## 适用场景与建议\n\n适合需要长期常驻、跨多个聊天渠道接活的个人与小团队，也适合希望在沙箱与远程后端之间灵活切换执行环境的场景。建议在试用期重点验证自我生成的技能质量与记忆检索准确度，再决定是否作为主力助手。",
+  "tags": ["agent", "orchestration", "tooling", "mcp"],
+  "status": "analyzed",
+  "author": "NousResearch",
+  "score": 266248,
+  "source_item_id": "1024554267",
+  "collected_at": "2026-11-26T20:06:57+08:00",
+  "analyzed_at": "2026-11-26T20:40:52+08:00",
+  "model": "deepseek-chat",
+  "prompt_version": "v1"
+}

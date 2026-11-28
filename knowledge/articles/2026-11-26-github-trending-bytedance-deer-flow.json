@@ -1,0 +1,17 @@
+{
+  "id": "gh-979115477",
+  "title": "bytedance/deer-flow — 字节开源的长程 SuperAgent 运行时，用沙箱、记忆与子 Agent 处理数分钟到数小时任务",
+  "source": "github_trending",
+  "source_url": "https://github.com/bytedance/deer-flow",
+  "summary": "字节开源的长程 SuperAgent 运行时，用沙箱、记忆与子 Agent 处理数分钟到数小时任务。",
+  "content": "## 概述\n\ndeer-flow 是字节开源的长程 SuperAgent 运行时（harness），借助沙箱、记忆、工具与子 Agent 处理从数分钟到数小时的任务，并可自托管部署。\n\n## 亮点\n\n- **2.0 完全重写**：基于 LangGraph/LangChain，内置文件系统、记忆、技能与沙箱执行。\n- **编排与集成**：支持子 Agent 编排、MCP、定时任务，以及飞书、Slack、Telegram 等 IM 渠道。\n- **安全边界明确**：官方明示运行时可执行命令并读写文件，需在受信环境部署，且默认关闭工具审批。\n\n## 评分与理由\n\nGitHub 热度 85844 stars，分析质量评分 8/10。工程完整、可自托管，且有明确的安全边界文档；但同类框架众多，尚未证明独特优势。\n\n## 适用场景与建议\n\n适合需要长程任务执行、子 Agent 编排与 IM 渠道接入的自托管场景。由于运行时具备命令执行与文件读写能力，建议仅在受信环境部署，并显式开启工具审批与权限约束。",
+  "tags": ["agent", "orchestration", "framework", "mcp"],
+  "status": "analyzed",
+  "author": "bytedance",
+  "score": 85844,
+  "source_item_id": "979115477",
+  "collected_at": "2026-11-26T20:06:57+08:00",
+  "analyzed_at": "2026-11-26T20:40:52+08:00",
+  "model": "deepseek-chat",
+  "prompt_version": "v1"
+}

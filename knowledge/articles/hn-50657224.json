@@ -1,0 +1,21 @@
+{
+  "id": "hn-50657224",
+  "title": "Show HN: BenchSaaS – 30 LLM configs across 8,850 live ERP/CRM runs",
+  "source": "hacker_news",
+  "source_url": "https://www.nocoly.com/landing/benchsaas/",
+  "summary": "BenchSaaS 在 8,850 次真实 ERP/CRM 运行中评测 30 种 LLM 配置，属面向企业业务场景的基准测试展示。",
+  "content": "## 概述\n\nBenchSaaS 是作者 philren 在 Hacker News 的 Show HN 板块发布的项目，标题为“30 LLM configs across 8,850 live ERP/CRM runs”。从标题与简介可确认的核心事实是：该项目围绕 30 种 LLM 配置，在 8,850 次真实（live）ERP/CRM 运行上开展评测，并以 SaaS 形式呈现。内容来源为 hacker_news，热度仅 1 分、0 条评论，说明目前社区关注度很低，尚缺乏外部讨论与验证。简介仅包含文章与评论链接，未提供方法细节、指标定义或结果数据。\n\n## 技术亮点\n\n1. **真实业务系统评测**：不同于常见合成问答基准，该项目强调在 ERP/CRM 的“live runs”中进行测试，评测对象贴近企业实际业务流程，具备场景真实性上的潜在价值。\n\n2. **多配置横向对比**：覆盖 30 种 LLM 配置，规模上支持对模型或参数组合进行横向比较，便于观察不同配置在同类业务任务上的差异。\n\n3. **SaaS 化基准服务**：以 BenchSaaS 命名并采用落地页形式发布，暗示将基准评测作为可复用服务提供，而非一次性论文式实验。\n\n## 质量评分与理由\n\n可获取信息仅有标题、链接与热度，缺少评测方法、任务定义、评分标准、成本与可复现性说明，也没有社区讨论佐证。标题中的运行次数与配置数量属于有意义的规模信号，但无法据此判断基准设计的严谨性与结论可靠性。综合信息完整度与可验证性，给予中等偏下评分。\n\n## 结论\n\n该项目方向（真实企业系统上的 LLM 评测）值得关注，但在获得方法文档与结果数据前，不宜将其视为成熟基准。\n\n## 质量评分\n\n5/10 — 标题给出 30 种配置与 8,850 次真实 ERP/CRM 运行的规模信息，但缺少方法、指标与结果细节，且 HN 热度仅 1 分、无评论，可验证信息有限。",
+  "tags": [
+    "benchmark",
+    "evaluation",
+    "llm"
+  ],
+  "status": "analyzed",
+  "source_item_id": "50657224",
+  "collected_at": "2026-11-27T20:45:57+08:00",
+  "analyzed_at": "2026-11-27T20:49:26+08:00",
+  "model": "deepseek-flash",
+  "prompt_version": "pipeline-v1",
+  "author": "philren",
+  "score": 1
+}

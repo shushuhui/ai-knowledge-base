@@ -68,24 +68,53 @@ uv run python -m src.schema.validate knowledge/raw --kind raw
 
 ```text
 ai-knowledge-base/
-├── AGENTS.md                  # 本文件：编码 Agent 操作规范
+├── AGENTS.md                  # 本文件：编码 Agent 操作规范（项目宪法 / Memory）
 ├── docs/design.md             # 系统设计
 ├── config.toml                # 非敏感运行时配置
 ├── .env.example               # 环境变量模板（.env 被忽略）
-├── pyproject.toml
-├── schema/
+├── pyproject.toml             # 依赖 / 构建 / 测试配置（uv + hatchling）
+├── uv.lock                    # 依赖锁文件
+├── .opencode/                 # OpenCode 开发 Copilot 层（非 LangGraph 运行时编排者）
+│   ├── agents/                # 角色 + 权限：谁 / 能碰什么（硬边界）
+│   │   ├── collector.md       # 采集 Agent：read/grep/glob/webfetch，edit✗ bash✗
+│   │   ├── analyzer.md        # 分析 Agent：read/grep/glob/webfetch，edit✗ bash✗
+│   │   └── organizer.md       # 整理 Agent：read/grep/glob/write/edit，webfetch✗ bash✗
+│   └── skills/                # 可复用流程：怎么做（软流程，按需加载）
+│       ├── github-trending/SKILL.md   # 采集技能：HTML 解析 Top 50 → stdout JSON
+│       └── tech-summary/SKILL.md      # 分析技能：4 步 → 分析批次
+├── schema/                    # 数据契约（真相）
 │   ├── article.schema.json    # 知识条目契约
 │   └── raw.schema.json        # 原始记录契约（JSONL 单行）
+├── specs/                     # 设计细化（issue / 契约 / PRD / 规范）
+│   ├── project-vision.md      # 愿景、范围、成功标准、设计原则
+│   ├── coding-standards.md    # 编码规范（AGENTS §4 展开）
+│   ├── agents-collaboration.md # 三 Agent 协作契约（角色 / 写权 / 门禁）
+│   ├── github-trending-skill.md # 采集技能规格（输入输出 / 验收 / 偏差）
+│   ├── agents-prd.md
+│   ├── issues/
+│   └── schemas/
 ├── src/
 │   ├── __init__.py
 │   └── schema/validate.py     # Schema + 业务规则校验
-├── knowledge/
-│   ├── raw/YYYY-MM-DD_<source>.jsonl   # 只追加原始快照
-│   ├── articles/<id>.json              # 结构化知识条目
-│   ├── tags.yaml                       # 受控标签词表
-│   └── index.sqlite                    # 可重建索引（git 忽略）
+├── knowledge/                 # 数据与真相源
+│   ├── raw/                   # 只追加原始快照（流水线 byte-append）
+│   │   └── YYYY-MM-DD_<source>.jsonl
+│   ├── analysis/              # 分析批次派生（tech-summary-YYYY-MM-DD.json）
+│   ├── articles/<id>.json     # 结构化知识条目（唯一真相源）
+│   ├── tags.yaml              # 受控标签词表
+│   └── index.sqlite           # 可重建索引（git 忽略，按需生成）
+├── evals/                     # 技能触发评测（正/负例 + 指标）
+│   └── github-trending/       # 触发正确率：trigger_cases.json + evaluate_trigger.py
+├── exports/                   # 人读派生汇总（Markdown，非真相源）
 └── tests/
 ```
+
+说明：
+
+- **`.opencode/` 仅用于开发期 Copilot**：agents 定角色与权限、skills 定步骤与产出；真实编排由 LangGraph 承担，二者不可越权。
+- **raw 规范形态**为 `YYYY-MM-DD_<source>.jsonl`（只追加）。开发期手工采集可能落为 `github-trending-YYYY-MM-DD.json` 快照，**进流水线前应回流为规范 JSONL**。
+- **articles 真相源文件名必须 = `<id>.json`**（`gh-<repo_id>` / `hn-<item_id>`）。工具另存的其它命名（如 slug 名）仅供阅读，不作为流水线输入。
+- **`analysis/`、`exports/` 均为派生物**，可随时由 `raw/` 与 `articles/` 重建，不构成真相源。
 
 ## 6. 数据契约
 

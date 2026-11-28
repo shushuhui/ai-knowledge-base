@@ -1,0 +1,17 @@
+{
+  "id": "gh-909213664",
+  "title": "TauricResearch/TradingAgents — 多智能体金融研究框架，由多个 LLM Agent 分工完成投研分析",
+  "source": "github_trending",
+  "source_url": "https://github.com/TauricResearch/TradingAgents",
+  "summary": "多智能体金融研究框架，由多个 LLM Agent 分工完成投研分析。",
+  "content": "## 概述\n\nTradingAgents 是一个多智能体金融研究框架，用多个 LLM Agent 分工协作完成投研分析。它只做研究，不执行交易，强调分析过程中的来源可追溯。\n\n## 亮点\n\n- **专职子 Agent 分工**：主 Agent 规划研究，按需调度股票研究、宏观、量化与风险四个专职子 Agent。\n- **可追溯引用**：每个数字标注来源并附编号引用列表。\n- **研究而非交易**：明确只做研究、不执行交易，降低误用风险。\n- **开源且有论文支撑**：对应论文 arXiv:2412.20138，采用 Apache-2.0 许可。\n\n## 评分与理由\n\nGitHub 热度 123817 stars，分析质量评分 6/10。有论文支撑且架构清晰，但面向金融垂直场景、可迁移性弱，属于「值得了解」档。\n\n## 适用场景与建议\n\n适合研究多 Agent 分工与可追溯引用的团队，以及金融投研场景下的分析与教学。建议把它当作架构参考而非生产投研工具；若用于实际决策，仍需人工复核其引用与结论。",
+  "tags": ["agent", "llm", "orchestration", "reasoning"],
+  "status": "analyzed",
+  "author": "TauricResearch",
+  "score": 123817,
+  "source_item_id": "909213664",
+  "collected_at": "2026-11-26T20:06:57+08:00",
+  "analyzed_at": "2026-11-26T20:40:52+08:00",
+  "model": "deepseek-chat",
+  "prompt_version": "v1"
+}

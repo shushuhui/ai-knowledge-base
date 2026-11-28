@@ -1,0 +1,17 @@
+{
+  "id": "gh-1209966933",
+  "title": "morluto/rea — 为 Agent 提供 MCP 接口，逆向分析应用与原生二进制并给出证据",
+  "source": "github_trending",
+  "source_url": "https://github.com/morluto/rea",
+  "summary": "为 Agent 提供 MCP 接口，逆向分析应用与原生二进制并给出证据。",
+  "content": "## 概述\n\nrea 是一个用 AI Agent 做软件逆向分析的项目，可从应用行为深入到原生二进制层面，适用于安全研究与逆向工程。它以 MCP 服务的形式对外提供能力，并配套 CLI，使分析流程可以嵌入 Agent 工作流。\n\n## 亮点\n\n- **接入方式统一**：以 MCP 服务接入任意支持本地 MCP 的 Agent，CLI 复用同一套工作流。\n- **覆盖面广**：覆盖原生二进制、JS/Electron、.NET、Android、固件与网站；深度反编译时可调用 Hopper、Ghidra、IDA。\n- **本地执行、证据优先**：分析在本地执行，结论附带证据与局限说明，不默认上传目标应用。\n\n## 评分与理由\n\nGitHub 热度 479143 stars，分析质量评分 8/10。能力新颖且可落地（MCP + 证据化本地逆向），但适用面集中在安全与逆向工程，生态影响不及平台级项目；在「9–10 分最多 2 个」的约束下，与 openclaw、superpowers 比较后定为 8 分。\n\n## 适用场景与建议\n\n适合安全研究、逆向工程、固件与移动应用分析等需要可复核证据链的场景。建议先在已支持本地 MCP 的 Agent 中试点，涉及敏感目标时保持本地部署，并按最小权限挂载反编译工具链。",
+  "tags": ["agent", "mcp", "tooling"],
+  "status": "analyzed",
+  "author": "morluto",
+  "score": 479143,
+  "source_item_id": "1209966933",
+  "collected_at": "2026-11-26T20:06:57+08:00",
+  "analyzed_at": "2026-11-26T20:40:52+08:00",
+  "model": "deepseek-chat",
+  "prompt_version": "v1"
+}

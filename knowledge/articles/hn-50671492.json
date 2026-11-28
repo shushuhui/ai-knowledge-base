@@ -1,0 +1,19 @@
+{
+  "id": "hn-50671492",
+  "title": "Is Lisp Still Relevant in the New Age of AI? [video]",
+  "source": "hacker_news",
+  "source_url": "https://www.youtube.com/watch?v=9CNr8xsDUng",
+  "summary": "Hacker News 上一条低热度视频讨论帖，标题探讨 Lisp 在 AI 新时代是否仍有相关性，但仅有标题和链接，无实质技术内容可供分析。",
+  "content": "## 概述\n\n该条目来自 Hacker News，标题为《Is Lisp Still Relevant in the New Age of AI? [video]》，指向一个 YouTube 视频链接，作者为 so-cal-schemer。帖子热度仅为 3 分、2 条评论，简介中只包含文章 URL 与评论 URL，没有任何正文摘要、技术论点或视频内容说明。因此，本条目的可分析信息极为有限，无法判断视频具体讨论了 Lisp 的哪些特性、与 AI 的哪些场景相关，也无法核实其论据与结论。\n\n## 技术亮点\n\n1. **选题方向**：标题将 Lisp 这一历史悠久的编程语言与当前 AI 热潮联系起来，属于语言生态与 AI 工程交叉的讨论话题，具备一定的话题性。\n2. **社区讨论入口**：条目附带了 Hacker News 评论链接，可作为社区观点交流的入口，但当前评论数量仅 2 条，讨论规模很小。\n3. **信息缺口明显**：由于缺少视频内容摘要与文字材料，无法提炼具体技术亮点，上述两点仅基于标题与元数据推断。\n\n## 质量评分与理由\n\n质量评分：2/10。\n\n理由：该条目仅有标题、外链和极少的元数据，没有可验证的技术内容、数据或论证过程；热度低、评论少，无法支撑深入分析。作为技术知识条目，其信息密度和可分析性都很低，仅能作为话题线索记录，不具备实质参考价值。若后续补充视频要点或社区讨论摘要，可重新评估。\n\n## 结论\n\n建议将该条目视为待补充的线索而非完整技术资料；在缺乏正文内容的情况下，不宜对其技术观点作出任何实质性判断。",
+  "tags": [
+    "llm"
+  ],
+  "status": "analyzed",
+  "source_item_id": "50671492",
+  "collected_at": "2026-11-28T09:52:03+08:00",
+  "analyzed_at": "2026-11-28T09:53:31+08:00",
+  "model": "deepseek-flash",
+  "prompt_version": "pipeline-v1",
+  "author": "so-cal-schemer",
+  "score": 3
+}

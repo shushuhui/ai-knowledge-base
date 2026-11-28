@@ -1,0 +1,17 @@
+{
+  "id": "gh-1129940957",
+  "title": "headroomlabs-ai/headroom — 在工具输出、日志与 RAG 片段进入 LLM 前压缩，减少输入 token",
+  "source": "github_trending",
+  "source_url": "https://github.com/headroomlabs-ai/headroom",
+  "summary": "在工具输出、日志与 RAG 片段进入 LLM 前压缩，减少输入 token。",
+  "content": "## 概述\n\nHeadroom 在工具输出、日志与 RAG 片段进入 LLM 之前做压缩，以减少输入 token 消耗，是一个独立的「压缩层」。它提供库、代理与 MCP server 三种接入形态。\n\n## 亮点\n\n- **收益可量化**：官方基准显示四个 Agent 场景输入 token 降低 21%–57%，重复 JSON 与日志行可超过 90%。\n- **压缩可逆**：原文本地缓存，模型可按需通过 CCR 取回，避免压缩造成信息丢失。\n- **多种接入方式**：提供 Python/TS 库、代理、MCP server，以及 headroom wrap 包装多种编码 Agent。\n\n## 评分与理由\n\nGitHub 热度 80906 stars，分析质量评分 8/10。收益可量化、接入成本低，对 Agent 成本与上下文问题直接有效；但散文类内容收益有限，且结论依赖自报基准，未达格局级。\n\n## 适用场景与建议\n\n适合工具输出与日志密集、上下文成本敏感的编码 Agent 场景，也适合 RAG 片段冗余度高的管线。建议先用自有数据复现基准，并重点关注可逆取回（CCR）在关键信息上的可靠性。",
+  "tags": ["agent", "inference", "tooling", "mcp"],
+  "status": "analyzed",
+  "author": "headroomlabs-ai",
+  "score": 80906,
+  "source_item_id": "1129940957",
+  "collected_at": "2026-11-26T20:06:57+08:00",
+  "analyzed_at": "2026-11-26T20:40:52+08:00",
+  "model": "deepseek-chat",
+  "prompt_version": "v1"
+}

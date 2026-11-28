@@ -1,0 +1,22 @@
+{
+  "id": "hn-50664781",
+  "title": "Muxlio: Durable workflow orchestration for AI agents and tools",
+  "source": "hacker_news",
+  "source_url": "https://muxlio.github.io/muxlio/",
+  "summary": "Muxlio 是面向 AI agent 与工具的持久化工作流编排项目，在 Hacker News 发布，热度较低，无评论，仅有标题和简介，缺少技术细节。",
+  "content": "## 概述\n\nMuxlio 是一个面向 AI agent 与工具调用的持久化工作流编排（durable workflow orchestration）项目，来源为 Hacker News，作者 frostymux，项目主页为 muxlio.github.io/muxlio/。该条目在 Hacker News 上获得 5 分、0 条评论，热度较低。给定信息仅包含标题与简介，未提供架构设计、持久化机制、API 或基准数据等细节，因此以下分析仅基于标题所表达的功能定位。\n\n## 技术亮点\n\n1. **持久化工作流编排**：标题强调 durable workflow orchestration，指向在 agent 与工具调用链路中提供可恢复、可追踪的执行编排能力，这是 agent 系统从演示走向生产的关键环节。\n2. **面向 agent 与工具的统一编排**：定位同时覆盖 AI agent 与工具，暗示其试图统一多步骤 agent 流程与外部工具调用的调度。\n3. **开源发布形态**：以 GitHub Pages 项目页形式发布，具备开源项目特征，但给定信息未确认许可证与代码仓库细节。\n\n## 质量评分与理由\n\n质量评分：4/10。理由：项目主题切中 agent 编排的实际需求，但给定信息仅有标题与简介，缺少技术文档、实现细节、基准或社区讨论（0 评论、5 分），无法验证其持久化机制与可靠性，信息完整度不足以支撑更高评价。\n\n## 结论\n\nMuxlio 值得作为 agent 编排方向的候选项目关注，但在获得更多技术细节前不宜作为生产选型依据。",
+  "tags": [
+    "agent",
+    "orchestration",
+    "tooling",
+    "open-source"
+  ],
+  "status": "analyzed",
+  "source_item_id": "50664781",
+  "collected_at": "2026-11-27T20:34:08+08:00",
+  "analyzed_at": "2026-11-27T20:35:39+08:00",
+  "model": "deepseek-flash",
+  "prompt_version": "pipeline-v1",
+  "author": "frostymux",
+  "score": 5
+}

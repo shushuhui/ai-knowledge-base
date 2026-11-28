@@ -1,0 +1,20 @@
+{
+  "id": "gh-676672661",
+  "title": "langchain-ai/langgraph — Build resilient language agents as graphs",
+  "source": "github_trending",
+  "source_url": "https://github.com/langchain-ai/langgraph",
+  "summary": "LangGraph：用图结构编排有状态、可持久化、支持人机协同与断点续跑的 LLM Agent 工作流。",
+  "content": "## 概述\n\nLangGraph 是 LangChain 团队开源的低层编排框架，核心思路是把基于 LLM 的 Agent 工作流建模为「图」：节点代表计算步骤（调用模型、调用工具、路由判断等），边代表步骤之间的流转。相比链式调用，图结构允许循环、分支与并行，因而更适合需要反复推理与工具调用的 Agent 场景。\n\n## 亮点\n\n- **有状态执行**：以共享状态对象在节点间传递数据，天然支持多步累积上下文。\n- **持久化与断点续跑**：内置 checkpointer 机制，可保存每个步骤的状态，支持中断后恢复与时间旅行调试。\n- **人机协同（human-in-the-loop）**：可在任意节点暂停等待人工审批或修改，再把状态继续推进。\n- **可控的底层抽象**：不强制特定 Agent 范式，开发者自行定义状态、节点与路由逻辑，便于实现监督者、群体协作等复杂拓扑。\n- **生态兼容**：与 LangChain 组件及 LangSmith 可观测性工具集成，也可独立使用。\n\n## 评分与理由\n\n质量评分 8/10。理由：图式编排配合持久化 checkpoint 与人工介入，覆盖了生产级 Agent 的关键需求，抽象层次适中、可控性强；但概念模型有一定学习成本，且强依赖开发者自行设计状态与路由，简单场景下显得偏重。\n\n## 适用场景与建议\n\n适合需要多步推理、循环工具调用、人工审批或长流程可恢复的 Agent 系统，例如研究助手、代码修复流水线与多 Agent 协作。建议先用小图验证状态设计与路由边界，再逐步引入 checkpoint 与人工节点，避免一开始就把拓扑做得过于复杂。",
+  "tags": [
+    "framework",
+    "orchestration",
+    "agent"
+  ],
+  "status": "analyzed",
+  "author": "langchain-ai",
+  "source_item_id": "676672661",
+  "collected_at": "2026-11-27T10:00:00+08:00",
+  "analyzed_at": "2026-11-27T10:00:00+08:00",
+  "model": "deepseek-chat",
+  "prompt_version": "v1"
+}

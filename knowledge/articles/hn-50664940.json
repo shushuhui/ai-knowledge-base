@@ -1,0 +1,20 @@
+{
+  "id": "hn-50664940",
+  "title": "Why I won’t leave mathematics, despite AI solving centuries-old problems",
+  "source": "hacker_news",
+  "source_url": "https://www.theguardian.com/commentisfree/2026/nov/22/why-i-wont-leave-mathematics-despite-ai-solving-centuries-old-problems",
+  "summary": "一篇《卫报》评论文章，作者讨论在 AI 已能解决数百年数学难题的背景下，为何仍选择留在数学领域，HN 热度较低。",
+  "content": "## 概述\n\n本文是发表于《卫报》评论版的一篇观点文章，标题为《Why I won’t leave mathematics, despite AI solving centuries-old problems》，由 Hacker News 用户 face2sunny 提交。文章围绕一个核心问题展开：当 AI 已经能够解决一些长期悬而未决的数学难题时，数学研究者为何仍应坚持留在这一领域。\n\n需要说明的是，给定信息仅包含标题、来源、URL 和 HN 热度数据（4 分、3 条评论），并未提供文章正文内容。因此以下分析基于标题所传达的主题，不对文中具体论证、案例或数据作任何推断。\n\n## 技术亮点\n\n1. **议题的现实性**：标题直接触及 AI 对基础学科研究价值的冲击这一当下热点，属于 AI 与数学交叉领域的公共讨论。\n2. **视角的稀缺性**：以数学从业者的第一人称立场回应“AI 取代数学家”的叙事，提供了不同于纯技术报道的人文视角。\n3. **社区反馈有限**：HN 上仅 4 分、3 条评论，说明该讨论在技术社区中尚未形成广泛关注，参考价值需谨慎评估。\n\n## 质量评分与理由\n\n由于缺乏正文内容，无法评估论证深度、证据充分性与结论可靠性。标题本身具有讨论价值，但现有信息仅能支撑对主题的概括，不足以判断文章质量。综合信息完整度与可验证性，给予中等偏下评分。\n\n## 结论\n\n该内容适合作为 AI 影响数学研究这一话题的讨论入口，但若需引用其观点，应回到原文核实具体论述。\n\n## 质量评分\n\n5/10 — 仅有标题与热度信息，缺少正文内容，无法验证论证质量，但主题具有讨论价值。",
+  "tags": [
+    "llm",
+    "reasoning"
+  ],
+  "status": "analyzed",
+  "source_item_id": "50664940",
+  "collected_at": "2026-11-27T20:34:08+08:00",
+  "analyzed_at": "2026-11-27T20:35:45+08:00",
+  "model": "deepseek-flash",
+  "prompt_version": "pipeline-v1",
+  "author": "face2sunny",
+  "score": 4
+}

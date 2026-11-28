@@ -1,0 +1,17 @@
+{
+  "id": "gh-614765452",
+  "title": "Significant-Gravitas/AutoGPT — 经典自主 Agent 平台，目标是让人人可免费使用并在其上二次开发",
+  "source": "github_trending",
+  "source_url": "https://github.com/Significant-Gravitas/AutoGPT",
+  "summary": "经典自主 Agent 平台，目标是让人人可免费使用并在其上二次开发。",
+  "content": "## 概述\n\nAutoGPT 是让 AI 自主完成任务的经典 Agent 平台，目标是让所有人可以免费使用，并能在其之上做二次开发。作为早期自主 Agent 的代表，它积累了深厚的社区规模与文档。\n\n## 亮点\n\n- **两种形态并存**：同时提供可视化搭建自主 Agent 的平台，以及经典 AutoGPT Agent。\n- **可自托管**：支持自托管部署，便于把数据与运行环境留在自有基础设施内。\n- **社区与文档积累**：作为早期自主 Agent 代表，社区规模与文档积累深厚。\n\n## 评分与理由\n\nGitHub 热度 188201 stars，分析质量评分 5/10。历史意义大，但当前能力已被新一代 Agent 框架超越，本期也没有实质信息增量，参考价值大于直接使用价值。\n\n## 适用场景与建议\n\n适合作为自主 Agent 概念的历史参照与教学案例，也适合需要可视化搭建自主 Agent 且偏好自托管的入门场景。若追求当前最强能力，建议把 AutoGPT 与新一批 Agent 框架做对比后再决定选型。",
+  "tags": ["agent", "open-source", "framework"],
+  "status": "analyzed",
+  "author": "Significant-Gravitas",
+  "score": 188201,
+  "source_item_id": "614765452",
+  "collected_at": "2026-11-26T20:06:57+08:00",
+  "analyzed_at": "2026-11-26T20:40:52+08:00",
+  "model": "deepseek-chat",
+  "prompt_version": "v1"
+}

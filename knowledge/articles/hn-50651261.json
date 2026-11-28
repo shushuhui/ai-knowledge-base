@@ -1,0 +1,21 @@
+{
+  "id": "hn-50651261",
+  "title": "In which a traveling salesman digs π out of LLM temperature math",
+  "source": "hacker_news",
+  "source_url": "https://www.hexbites.dev/stories/2026-11-25-pi-from-simulated-annealing.html",
+  "summary": "文章以旅行商问题为引，探讨从LLM温度采样数学中推导出π的趣味实验，属于数学与LLM推理机制交叉的探索性内容。",
+  "content": "## 概述\n\n本文来自 Hacker News，标题为《In which a traveling salesman digs π out of LLM temperature math》，作者 kromych。文章将经典组合优化问题——旅行商问题（TSP）与大型语言模型的温度采样数学联系起来，尝试从模拟退火式的温度参数机制中“挖出”圆周率 π。热度极低（1 分、0 评论），说明其传播范围有限，属于个人博客性质的探索文章。\n\n## 技术亮点\n\n1. **跨领域联想**：把 TSP 的模拟退火与 LLM 的 temperature 采样并置，二者都涉及在探索与利用之间做概率性权衡，这种类比具有一定启发性。\n2. **数学趣味性**：从温度相关的概率分布（如 softmax 温度缩放）出发推导 π，属于数学实验式写作，适合作为教学或思维练习素材。\n3. **可复现的叙事**：文章以故事化方式呈现推导过程，便于读者跟随思路验证。\n\n## 质量评分与理由\n\n**评分：5/10**\n\n理由：选题有趣且具跨领域启发性，但缺乏可验证的严谨推导细节与实验数据支撑；来源为低热度个人博客，未经同行讨论或复现验证。作为趣味数学读物尚可，作为技术参考价值有限。\n\n## 适用人群\n\n对 LLM 采样机制、模拟退火与数学趣题感兴趣的读者。",
+  "tags": [
+    "llm",
+    "reasoning",
+    "inference"
+  ],
+  "status": "analyzed",
+  "source_item_id": "50651261",
+  "collected_at": "2026-11-27T20:45:57+08:00",
+  "analyzed_at": "2026-11-27T20:49:13+08:00",
+  "model": "deepseek-flash",
+  "prompt_version": "pipeline-v1",
+  "author": "kromych",
+  "score": 1
+}

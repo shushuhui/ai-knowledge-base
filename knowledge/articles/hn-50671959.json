@@ -1,0 +1,20 @@
+{
+  "id": "hn-50671959",
+  "title": "Hackers in China, N Korea using ARTEX AI tool to break into global tech systems",
+  "source": "hacker_news",
+  "source_url": "https://www.theregister.com/security/2026/11/26/microsoft-hackers-in-china-n-korea-using-artex-ai-tool-to-break-into-global-tech-systems/5312433",
+  "summary": "微软披露中国和朝鲜黑客利用ARTEX AI工具入侵全球技术系统，文章来自The Register，HN热度仅3分且无评论。",
+  "content": "## 概述\n\n本文来自 The Register 的安全报道，经 Hacker News 转载（作者 rbanffy，热度 3 分，0 条评论）。报道称微软指出，位于中国和朝鲜的黑客组织正在使用一款名为 ARTEX 的 AI 工具，对全球技术系统实施入侵。\n\n## 技术亮点\n\n1. **AI 工具武器化**：ARTEX 被描述为攻击者使用的 AI 辅助工具，说明 AI 能力正被整合进攻击链路，而非仅用于防御或开发辅助。\n2. **归因与威胁情报**：报道援引微软的归因结论，将攻击活动指向特定地区的黑客团体，体现大型厂商威胁情报在安全披露中的作用。\n3. **全球性影响面**：目标被描述为“全球技术系统”，暗示攻击范围跨越行业与地域，具有供应链或基础设施层面的潜在风险。\n\n## 质量评分与理由\n\n**评分：4/10**\n\n理由：该条目本质是一则安全新闻的链接聚合，HN 热度仅 3 分、评论数为 0，社区关注度极低；给定信息中仅有标题与简介，缺少 ARTEX 的技术细节、攻击手法、受影响系统清单或微软原始报告链接，无法据此评估技术深度与可复现性。作为安全动态线索有一定价值，但作为技术知识内容信息密度不足。\n\n## 说明\n\n以上分析严格基于给定标题、URL、作者与热度信息，未对 ARTEX 的具体功能、攻击机制或影响范围作任何推断性补充。",
+  "tags": [
+    "safety",
+    "llm"
+  ],
+  "status": "analyzed",
+  "source_item_id": "50671959",
+  "collected_at": "2026-11-28T09:52:03+08:00",
+  "analyzed_at": "2026-11-28T09:53:43+08:00",
+  "model": "deepseek-flash",
+  "prompt_version": "pipeline-v1",
+  "author": "rbanffy",
+  "score": 3
+}

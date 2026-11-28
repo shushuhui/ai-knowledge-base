@@ -1,0 +1,23 @@
+{
+  "id": "hn-50665796",
+  "title": "Show HN: Open-Sourced Code Mode to Cut ~60% of My Rust Agent's Token Burn",
+  "source": "hacker_news",
+  "source_url": "https://github.com/legend-of-alan/ghostmode",
+  "summary": "作者开源 Ghost Mode，将 LLM 的多次工具调用改为生成一段脚本批量执行，以减少 token 消耗；项目用 Rust 实现，MIT 许可，约 20 行代码即可接入现有 agent。",
+  "content": "## 概述\n\nGhost Mode 是作者 legend-of-alan 开源的 Rust 工具，灵感来自 Anthropic 为 Claude Code 推出的实验性 Code Mode。其核心思路是：不再把每次工具调用的结果逐个回传给 LLM，而是让 LLM 写一段短脚本，批量调用已有工具，从而把“跑 30 趟商店买 30 样东西”变成“拿一张清单跑一趟”。作者称该方式可节省约 60% 的 token，并强调这是社区独立研究的量级，而非 Anthropic 宣称的 95%。项目以 MIT 许可发布，定位为传统工具调用 agent 的 drop-in 替代，约 20 行配置即可切换。\n\n## 技术亮点\n\n1. **批量工具调用的 Code Mode 实现**：把逐次工具调用改为脚本化批处理，直接针对 agent 部署中 token 成本最高的工具调用环节。\n2. **Rust 技术栈**：作者认为现有近似开源方案多用 TypeScript 后端、样板代码偏重，因此选择 Rust，以贴合其 AI RPG 引擎 Spookery 的性能需求；文中提到 Pydantic 的 Monty 基于 Rust 框架、Python 后端也由 Rust 构建，但作者明确表示不为其性能数字背书。\n3. **低接入成本与开源许可**：约 20 行 setup 即可把现有 agent 转为 Code Mode agent，MIT 许可便于社区复用。\n\n## 质量评分与理由\n\n内容属于 Show HN 个人项目介绍，信息完整度中等：给出了动机、实现语言、接入方式和许可，并附三条来源链接。但关键性能主张缺乏作者自己的基准测试，60% 的节省数字引自第三方研究，95% 的数字引自 Anthropic 公告，且作者自述“没有亲自 benchmark”。项目热度仅 3 分、4 条评论，社区验证有限。代码实现细节、兼容性范围和实际效果均未在文中展开，因此技术可信度尚可但证据强度不足。\n\n## 评分\n\n6/10",
+  "tags": [
+    "agent",
+    "tooling",
+    "open-source",
+    "llm",
+    "inference"
+  ],
+  "status": "analyzed",
+  "source_item_id": "50665796",
+  "collected_at": "2026-11-28T09:52:03+08:00",
+  "analyzed_at": "2026-11-28T09:53:19+08:00",
+  "model": "deepseek-flash",
+  "prompt_version": "pipeline-v1",
+  "author": "legend-of-alan",
+  "score": 3
+}

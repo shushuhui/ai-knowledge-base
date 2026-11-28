@@ -1,0 +1,127 @@
+{
+  "source": "github_trending",
+  "skill": "github-trending",
+  "collected_at": "2026-11-26T20:06:57+08:00",
+  "items": [
+    {
+      "name": "morluto/rea",
+      "url": "https://github.com/morluto/rea",
+      "summary": "rea 是一个用 AI Agent 逆向分析软件的项目，可从应用行为深入到原生二进制层面，适用于安全研究与逆向工程。",
+      "stars": 479143,
+      "language": "TypeScript",
+      "topics": ["ai", "agent-skills", "claude-code", "mcp", "security"]
+    },
+    {
+      "name": "openclaw/openclaw",
+      "url": "https://github.com/openclaw/openclaw",
+      "summary": "OpenClaw 是跨操作系统与平台的个人 AI 助手，强调真正把任务执行落地，并支持自托管掌控个人数据。",
+      "stars": 395268,
+      "language": "TypeScript",
+      "topics": ["ai", "assistant", "personal", "own-your-data", "openclaw"]
+    },
+    {
+      "name": "obra/superpowers",
+      "url": "https://github.com/obra/superpowers",
+      "summary": "Superpowers 是一套 Agent 技能框架与软件开发方法论，为编码 Agent 提供可复用的技能与可落地的工作流程。",
+      "stars": 327036,
+      "language": "Shell",
+      "topics": ["ai", "skills", "coding", "sdlc", "subagent-driven-development"]
+    },
+    {
+      "name": "affaan-m/ECC",
+      "url": "https://github.com/affaan-m/ECC",
+      "summary": "ECC 是面向 Claude Code、Codex、Cursor 等工具的 Agent 运行框架优化系统，提供技能、记忆、安全与研究优先的开发流程。",
+      "stars": 310992,
+      "language": "JavaScript",
+      "topics": ["ai-agents", "claude-code", "llm", "mcp", "developer-tools"]
+    },
+    {
+      "name": "NousResearch/hermes-agent",
+      "url": "https://github.com/NousResearch/hermes-agent",
+      "summary": "Hermes Agent 是 Nous Research 推出的可随使用不断成长的 Agent，兼容 Claude、Codex、OpenAI 等编码生态。",
+      "stars": 266248,
+      "language": "Python",
+      "topics": ["ai", "ai-agent", "ai-agents", "llm", "claude"]
+    },
+    {
+      "name": "firecrawl/firecrawl",
+      "url": "https://github.com/firecrawl/firecrawl",
+      "summary": "Firecrawl 为 Agent 提供网页搜索与抓取的知识基础设施，通过单一 API 接入 550 多个数据源。",
+      "stars": 210523,
+      "language": "TypeScript",
+      "topics": ["ai", "ai-agents", "ai-scraping", "web-scraping", "llm"]
+    },
+    {
+      "name": "DietrichGebert/ponytail",
+      "url": "https://github.com/DietrichGebert/ponytail",
+      "summary": "Ponytail 让编码 Agent 按最省事的资深工程师思路行事，倾向少写代码、遵循 YAGNI 原则。",
+      "stars": 199082,
+      "language": "JavaScript",
+      "topics": ["agent-skills", "ai-agents", "claude-code", "llm", "prompt-engineering"]
+    },
+    {
+      "name": "Significant-Gravitas/AutoGPT",
+      "url": "https://github.com/Significant-Gravitas/AutoGPT",
+      "summary": "AutoGPT 是让 AI 自主完成任务的经典 Agent 平台，目标是让所有人可免费使用并在其上二次开发。",
+      "stars": 188201,
+      "language": "Python",
+      "topics": ["agentic-ai", "agents", "ai", "autonomous-agents", "llm"]
+    },
+    {
+      "name": "ollama/ollama",
+      "url": "https://github.com/ollama/ollama",
+      "summary": "Ollama 是本地运行 Kimi、DeepSeek、Qwen、Gemma 等大模型的工具，一条命令即可启动推理。",
+      "stars": 188188,
+      "language": "Go",
+      "topics": ["llm", "llms", "llama", "qwen", "deepseek"]
+    },
+    {
+      "name": "langgenius/dify",
+      "url": "https://github.com/langgenius/dify",
+      "summary": "Dify 是构建 Agentic 工作流与 RAG 流水线的协作平台，支持多种模型与工具，可云端或自托管部署。",
+      "stars": 161938,
+      "language": "Python",
+      "topics": ["agent", "agentic-workflow", "llm", "mcp", "automation"]
+    },
+    {
+      "name": "TauricResearch/TradingAgents",
+      "url": "https://github.com/TauricResearch/TradingAgents",
+      "summary": "TradingAgents 是多智能体金融研究框架，用多个 LLM Agent 分工协作完成交易分析与研究。",
+      "stars": 123817,
+      "language": "TypeScript",
+      "topics": ["agent", "finance", "llm", "multiagent", "trading"]
+    },
+    {
+      "name": "OpenHands/OpenHands",
+      "url": "https://github.com/OpenHands/OpenHands",
+      "summary": "OpenHands 是 AI 驱动的软件开发 Agent 平台，可在沙箱中执行编码、调试与命令行等开发任务。",
+      "stars": 94387,
+      "language": "TypeScript",
+      "topics": ["agent", "llm", "developer-tools", "cli", "artificial-intelligence"]
+    },
+    {
+      "name": "lobehub/lobehub",
+      "url": "https://github.com/lobehub/lobehub",
+      "summary": "LobeHub 把超级 Agent 接入团队日常使用的聊天工具，让 Agent 自主承接任务并随时间持续改进。",
+      "stars": 86174,
+      "language": "TypeScript",
+      "topics": ["agent", "agent-collaboration", "agent-harness", "mcp", "personal-assistant"]
+    },
+    {
+      "name": "bytedance/deer-flow",
+      "url": "https://github.com/bytedance/deer-flow",
+      "summary": "deer-flow 是字节开源的长程 SuperAgent 框架，借助沙箱、记忆、工具与子 Agent 处理数分钟到数小时的任务。",
+      "stars": 85844,
+      "language": "Python",
+      "topics": ["agent", "ai-agents", "llm", "multi-agent", "deep-research"]
+    },
+    {
+      "name": "headroomlabs-ai/headroom",
+      "url": "https://github.com/headroomlabs-ai/headroom",
+      "summary": "Headroom 在工具输出、日志与 RAG 片段进入 LLM 前做压缩，为编码 Agent 减少约 20% 的 token 消耗。",
+      "stars": 80906,
+      "language": "Python",
+      "topics": ["agent", "ai", "compression", "context-engineering", "llm"]
+    }
+  ]
+}

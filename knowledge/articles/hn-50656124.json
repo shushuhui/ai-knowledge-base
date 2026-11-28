@@ -1,0 +1,21 @@
+{
+  "id": "hn-50656124",
+  "title": "BCDD: A small contract language for telling an LLM what a system must do",
+  "source": "hacker_news",
+  "source_url": "https://bcdd.nolisoft.it",
+  "summary": "介绍 BCDD，一种用于向 LLM 描述系统必须做什么的小型契约语言，来自 Hacker News，热度仅 1 分、无评论，内容信息有限。",
+  "content": "## 概述\n\n本文介绍 BCDD（来源：hacker_news，作者 PaoloGe），定位为一种“小型契约语言”，用于告诉 LLM 一个系统必须做什么。其核心思路是将系统行为约束以契约形式显式表达，供 LLM 理解与遵循。当前条目热度为 1 分、评论数为 0，除标题与简介外缺乏实现细节、示例与评测数据。\n\n## 技术亮点\n\n1. **契约式约束表达**：以专门的小型语言描述系统“必须做什么”，而非依赖自然语言长提示，有望提升需求表达的精确性与可检查性。\n2. **面向 LLM 的规格接口**：将系统规格作为 LLM 的输入契约，思路接近以结构化规格约束模型行为，可与提示工程、工具调用等实践结合。\n3. **轻量定位**：强调“small”，暗示语法简洁、学习成本低，适合在工程流程中快速引入。\n\n## 质量评分与理由\n\n现有信息仅为标题与简介，缺少语法定义、示例、实现方式与任何评测结果，无法验证其有效性、可扩展性与与现有工具链的兼容性。作为技术线索具有一定启发性，但证据不足以支撑高评价。\n\n**评分：4/10**",
+  "tags": [
+    "llm",
+    "prompt-engineering",
+    "tooling"
+  ],
+  "status": "analyzed",
+  "source_item_id": "50656124",
+  "collected_at": "2026-11-27T20:45:57+08:00",
+  "analyzed_at": "2026-11-27T20:49:21+08:00",
+  "model": "deepseek-flash",
+  "prompt_version": "pipeline-v1",
+  "author": "PaoloGe",
+  "score": 1
+}

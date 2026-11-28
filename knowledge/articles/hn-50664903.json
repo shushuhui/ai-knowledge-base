@@ -1,0 +1,21 @@
+{
+  "id": "hn-50664903",
+  "title": "How AI coding tools are changing software engineering",
+  "source": "hacker_news",
+  "source_url": "https://www.cnbc.com/2026/11/20/ai-coding-tools-software-engineers.html",
+  "summary": "CNBC 文章讨论 AI 编程工具如何改变软件工程，涉及工程师工作方式与行业影响；Hacker News 热度仅 3 分、0 条评论，缺少技术细节。",
+  "content": "## 概述\n\n本文来自 Hacker News 的链接分享，指向 CNBC 于 2026 年 11 月 20 日发布的文章《How AI coding tools are changing software engineering》。从标题与来源看，内容属于科技媒体对 AI 编程工具行业影响的报道，主题是这类工具如何改变软件工程实践与工程师角色。\n\n需要说明的是，给定信息仅包含标题、URL、作者（madihaa）、热度（3 分）与评论数（0），没有正文摘要或具体技术细节。因此以下分析只能基于标题层面的主题判断，无法核实文中引用的数据、案例或结论。\n\n## 技术亮点\n\n1. **主题相关性**：聚焦 AI 编程工具对软件工程流程的影响，属于 coding-agent 与 tooling 方向的行业观察，适合作为了解业界动态的入口。\n2. **媒体视角**：CNBC 作为财经媒体，可能侧重生产力、就业与商业影响，而非模型或基准测试等技术细节。\n3. **社区信号弱**：Hacker News 仅 3 分、0 条评论，说明该链接在技术社区中未形成讨论，参考价值有限。\n\n## 质量评分与理由\n\n质量评分：4/10。理由：主题与 AI 编程工具相关，具备一定行业关注价值；但给定信息只有标题和链接，缺少可验证的技术内容、数据与结论，且社区热度极低、无讨论，无法支撑深入的技术分析。若需引用，应直接阅读原文并核实其数据来源。\n\n## 使用建议\n\n可将本文作为行业动态线索，而非技术依据；如需评估 AI 编程工具的实际效果，应结合 benchmark、evaluation 类资料与一手工程实践。",
+  "tags": [
+    "coding-agent",
+    "tooling",
+    "llm"
+  ],
+  "status": "analyzed",
+  "source_item_id": "50664903",
+  "collected_at": "2026-11-27T20:34:08+08:00",
+  "analyzed_at": "2026-11-27T20:36:22+08:00",
+  "model": "deepseek-flash",
+  "prompt_version": "pipeline-v1",
+  "author": "madihaa",
+  "score": 3
+}

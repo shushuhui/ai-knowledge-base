@@ -1,0 +1,22 @@
+{
+  "id": "hn-50645565",
+  "title": "Flawrence – LLM-based vulnerability analysis for everyone",
+  "source": "hacker_news",
+  "source_url": "https://github.com/mschwarzl/flawrence",
+  "summary": "Flawrence 是一个基于 LLM 的漏洞分析工具，面向普通用户开放，项目托管于 GitHub，在 Hacker News 上获得 3 分且暂无评论。",
+  "content": "## 概述\n\nFlawrence 是一个基于大语言模型（LLM）的漏洞分析工具，其定位是“面向所有人”（for everyone），即降低漏洞分析的使用门槛。项目以开源形式托管在 GitHub（mschwarzl/flawrence），并在 Hacker News 上被分享。该条目在 HN 上仅获得 3 分、0 条评论，讨论热度很低，因此目前可获取的信息仅限于标题、简介与链接，缺少关于实现细节、模型选型、检测流程与效果评估的公开描述。\n\n## 技术亮点\n\n1. **LLM 驱动的漏洞分析**：从标题看，项目核心思路是利用大语言模型对代码或相关材料进行漏洞识别与分析，属于将 LLM 应用于安全分析场景的尝试。\n2. **面向广泛用户**：标题强调“for everyone”，暗示项目在易用性上做了设计，试图让非安全专家也能使用漏洞分析能力。\n3. **开源可获取**：项目以 GitHub 仓库形式公开，便于社区查看与复用。\n\n## 质量评分与理由\n\n由于当前仅有标题与简介，缺少 README 摘要、技术架构、基准测试结果或实际漏洞检出数据，无法验证其分析准确性、误报率与适用范围。HN 热度仅 3 分且无评论，也说明社区关注度有限。基于现有事实，该内容信息量不足以支撑高评分，故给出中等偏下评分。\n\n## 结论\n\nFlawrence 代表了 LLM 在安全漏洞分析方向的应用探索，但公开信息有限，建议读者直接访问 GitHub 仓库以获取实现细节与使用说明后再做评估。\n\n## 质量评分\n\n5/10 — 仅有标题与简介，缺少技术细节和效果数据，且 HN 热度仅 3 分、无评论，信息不足以支撑更高评分。",
+  "tags": [
+    "llm",
+    "safety",
+    "tooling",
+    "open-source"
+  ],
+  "status": "analyzed",
+  "source_item_id": "50645565",
+  "collected_at": "2026-11-27T20:34:08+08:00",
+  "analyzed_at": "2026-11-27T20:35:53+08:00",
+  "model": "deepseek-flash",
+  "prompt_version": "pipeline-v1",
+  "author": "JesusMcCloud",
+  "score": 3
+}

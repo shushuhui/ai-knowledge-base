@@ -1,0 +1,21 @@
+{
+  "id": "hn-50646555",
+  "title": "Six local-first Python engines for 10M-cell PII, LLM security and SEO",
+  "source": "hacker_news",
+  "source_url": "https://www.sideprojectors.com/user/profile/288750",
+  "summary": "该内容仅为一条Hacker News链接帖，标题提及六种本地优先的Python引擎，涉及千万级单元格PII、LLM安全与SEO，但简介无实质技术细节，热度仅1分且无评论。",
+  "content": "## 概述\n\n该条目来自 Hacker News，标题为《Six local-first Python engines for 10M-cell PII, LLM security and SEO》，作者为 kesslerservices。简介仅包含文章链接与评论链接，热度为 1 分，评论数为 0。除标题外，正文未提供任何可验证的技术细节，例如引擎名称、架构设计、性能数据或实现方式。\n\n## 技术亮点（基于标题的有限信息）\n\n1. **本地优先（local-first）**：标题强调本地优先的 Python 引擎，暗示数据处理可能不依赖云端，适合对数据主权敏感的场景。\n2. **千万级单元格 PII 处理**：标题提到 10M-cell PII，指向大规模个人身份信息数据的处理能力，但具体机制未说明。\n3. **LLM 安全与 SEO 结合**：标题将 LLM 安全与 SEO 并列，可能涉及面向大模型应用的安全检测或内容优化，但缺乏展开描述。\n\n## 质量评分与理由\n\n该内容信息量极低：仅有标题和链接，无摘要、无技术说明、无基准数据，社区反馈也接近于零（1 分、0 评论）。标题中的多个关键词（本地优先、PII、LLM 安全、SEO）跨度较大，但无法从给定信息判断其技术深度或真实性。因此内容不足以支撑深入分析，评分偏低。\n\n## 结论\n\n若需评估该技术，应访问原文链接获取完整内容；当前给定信息仅能确认其主题方向，无法验证任何功能或数据。\n\n## 质量评分\n\n2/10 — 内容仅有标题和链接，无实质技术细节，热度1分且无评论，信息量极低。",
+  "tags": [
+    "llm",
+    "safety",
+    "tooling"
+  ],
+  "status": "analyzed",
+  "source_item_id": "50646555",
+  "collected_at": "2026-11-27T20:45:57+08:00",
+  "analyzed_at": "2026-11-27T20:49:06+08:00",
+  "model": "deepseek-flash",
+  "prompt_version": "pipeline-v1",
+  "author": "kesslerservices",
+  "score": 1
+}

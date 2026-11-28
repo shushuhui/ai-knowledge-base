@@ -1,0 +1,225 @@
+{
+  "source": "tech_summary",
+  "skill": "tech-summary",
+  "analyzed_at": "2026-11-26T20:40:52+08:00",
+  "input_files": [
+    "knowledge/raw/github-trending-2026-11-26.json"
+  ],
+  "total_items": 15,
+  "score_distribution": {
+    "9-10": 2,
+    "7-8": 11,
+    "5-6": 2,
+    "1-4": 0
+  },
+  "items": [
+    {
+      "name": "morluto/rea",
+      "url": "https://github.com/morluto/rea",
+      "summary": "为 Agent 提供 MCP 接口，逆向分析应用与原生二进制并给出证据。",
+      "highlights": [
+        "以 MCP 服务接入任意支持本地 MCP 的 Agent，CLI 复用同一套工作流。",
+        "覆盖原生二进制、JS/Electron、.NET、Android、固件与网站，深度反编译可调用 Hopper、Ghidra、IDA。",
+        "分析在本地执行，结论附带证据与局限说明，不默认上传目标应用。"
+      ],
+      "score": 8,
+      "score_reason": "能力新颖且可落地（MCP + 证据化本地逆向），但适用面集中在安全/逆向工程，生态影响不及平台级项目；受『9–10 分最多 2 个』约束，与 openclaw、superpowers 比较后下调至 8。",
+      "tags": ["agent", "mcp", "tooling"]
+    },
+    {
+      "name": "openclaw/openclaw",
+      "url": "https://github.com/openclaw/openclaw",
+      "summary": "跨平台开源个人 AI 助手，状态与凭证留在本地，网关接入 20+ 聊天渠道。",
+      "highlights": [
+        "单一 Gateway 承载会话、工具、事件与渠道连接，可单机自托管也可多人共享。",
+        "状态、记忆与凭证保存在自有硬件，模型与 Agent 运行时以插件形式可替换。",
+        "官方称支持 Discord、iMessage、Slack、Telegram、WhatsApp 等 20+ 渠道及五大桌面/移动平台。"
+      ],
+      "score": 9,
+      "score_reason": "平台级影响力：39.5 万星、跨端跨渠道的本地优先个人 Agent，且有 501(c)(3) 基金会治理与明确架构论证，具备改变个人 Agent 部署方式的证据。",
+      "tags": ["agent", "orchestration", "open-source", "tooling"]
+    },
+    {
+      "name": "obra/superpowers",
+      "url": "https://github.com/obra/superpowers",
+      "summary": "面向编码 Agent 的技能框架与开发方法论，覆盖从头脑风暴到收尾的完整流程。",
+      "highlights": [
+        "把 brainstorming、写计划、TDD、子 Agent 开发、代码评审、分支收尾固化为可自动触发的技能。",
+        "支持 Claude Code、Codex、Cursor、Gemini CLI、OpenCode、Kimi 等 16+ 编码 Agent 的安装路径。",
+        "采用 subagent-driven-development：每任务派发独立子 Agent，并做规格符合与代码质量两段评审。"
+      ],
+      "score": 9,
+      "score_reason": "32.7 万星，产出的是可复用的完整 SDLC 方法论而非单点功能，并被 Anthropic/OpenAI/xAI 等官方插件市场收录，方法层面影响面广。",
+      "tags": ["coding-agent", "agent", "framework", "orchestration"]
+    },
+    {
+      "name": "affaan-m/ECC",
+      "url": "https://github.com/affaan-m/ECC",
+      "summary": "为编码 Agent 提供技能、记忆、安全扫描与研究工作流的运行框架优化系统。",
+      "highlights": [
+        "内置 72 个 Agent、328 个技能与 99 个命令入口，覆盖规划、评审、构建修复与安全。",
+        "AgentShield 扫描提示词、hooks、MCP 配置、权限与密钥。",
+        "支持 Claude Code、Codex、Qoder 原生插件，并为 Cursor、OpenCode、Gemini 等提供能力受限适配。"
+      ],
+      "score": 7,
+      "score_reason": "组件极全、可立即使用，但体量庞大且各 harness 能力不对等（官方明示非全平台对齐），本质是集成层而非能力跃迁。",
+      "tags": ["coding-agent", "agent", "tooling", "safety"]
+    },
+    {
+      "name": "NousResearch/hermes-agent",
+      "url": "https://github.com/NousResearch/hermes-agent",
+      "summary": "可自我改进的开源 Agent，具备技能自建、跨会话记忆与多平台消息网关。",
+      "highlights": [
+        "学习闭环：复杂任务后自动创建技能并在使用中自我改进，FTS5 检索历史会话。",
+        "单一网关进程接入 Telegram、Discord、Slack、WhatsApp、Signal 与 CLI。",
+        "提供 local、Docker、SSH、Modal、Daytona、Vercel Sandbox 六种终端后端。"
+      ],
+      "score": 8,
+      "score_reason": "『自我改进 + 跨端常驻』方向明确、工程完整，26.6 万星；但自我改进的实际增益缺少独立评测，故不列入 9–10。",
+      "tags": ["agent", "orchestration", "tooling", "mcp"]
+    },
+    {
+      "name": "firecrawl/firecrawl",
+      "url": "https://github.com/firecrawl/firecrawl",
+      "summary": "把网页抓取并转换为 LLM 可用格式的接口，供 Agent 获取实时网页数据。",
+      "highlights": [
+        "将网页转换为 Markdown/结构化数据，可处理 JS 渲染页面。",
+        "提供 scrape、crawl、map、search 等端点，支持自托管部署。",
+        "面向 Agent 与 RAG 场景，用单一接口替代自建抓取管线。"
+      ],
+      "score": 7,
+      "score_reason": "Agent 数据获取的常见基础设施，接入成本低、直接可用；但同类方案多、技术差异有限（快照中『550+ 数据源』说法未在官方 README 核验到，故不计入）。",
+      "tags": ["tooling", "rag", "agent", "open-source"]
+    },
+    {
+      "name": "DietrichGebert/ponytail",
+      "url": "https://github.com/DietrichGebert/ponytail",
+      "summary": "用一条提示让编码 Agent 少写代码、遵循 YAGNI，并提供公开基准数据。",
+      "highlights": [
+        "官方在 Claude Code 上跑 39 个任务基准：代码 -53%、耗时 -41%、成本 -26%、token -45%。",
+        "宣称风险逻辑带测试比例 98%，无该技能时为 68%。",
+        "提供 /ponytail-review 与 /ponytail-audit，先读变更波及的代码再做评审。"
+      ],
+      "score": 7,
+      "score_reason": "有可复现基准与明确收益（降代码量与成本），但本质是提示工程产物，效果强依赖模型与任务分布。",
+      "tags": ["prompt-engineering", "coding-agent", "agent", "benchmark"]
+    },
+    {
+      "name": "langgenius/dify",
+      "url": "https://github.com/langgenius/dify",
+      "summary": "可视化构建 Agent 工作流与 RAG 流水线的协作平台，支持云端与自托管。",
+      "highlights": [
+        "以可视化编排方式搭建 Agentic 工作流与 RAG 管线。",
+        "支持多模型接入与 MCP 等工具扩展。",
+        "提供云端与 Docker 自托管两种部署方式。"
+      ],
+      "score": 7,
+      "score_reason": "成熟度高的 LLMOps 平台，工程可用性强、16.2 万星；但同赛道竞品密集，本期无新范式贡献。",
+      "tags": ["agent", "rag", "orchestration", "framework"]
+    },
+    {
+      "name": "ollama/ollama",
+      "url": "https://github.com/ollama/ollama",
+      "summary": "一条命令在本地拉取并运行 Kimi、DeepSeek、Qwen、Gemma 等开源模型的工具。",
+      "highlights": [
+        "单条命令完成模型拉取与本地推理。",
+        "提供 OpenAI 兼容接口，便于把云端调用替换为本地实现。",
+        "覆盖 Llama、Qwen、DeepSeek、Gemma 等主流开源模型族。"
+      ],
+      "score": 8,
+      "score_reason": "本地推理的事实标准之一，18.8 万星、生态覆盖广，直接可用来落地私有化部署；但项目本身迭代稳健，非突破性进展。",
+      "tags": ["inference", "llm", "open-source", "tooling"]
+    },
+    {
+      "name": "TauricResearch/TradingAgents",
+      "url": "https://github.com/TauricResearch/TradingAgents",
+      "summary": "多智能体金融研究框架，由多个 LLM Agent 分工完成投研分析。",
+      "highlights": [
+        "主 Agent 规划研究，按需调度股票研究、宏观、量化与风险四个专职子 Agent。",
+        "每个数字标注来源并附编号引用列表；只做研究，不执行交易。",
+        "对应论文 arXiv:2412.20138，Apache-2.0 开源。"
+      ],
+      "score": 6,
+      "score_reason": "有论文支撑且架构清晰，但面向金融垂直场景、可迁移性弱，属『值得了解』档。",
+      "tags": ["agent", "llm", "orchestration", "reasoning"]
+    },
+    {
+      "name": "OpenHands/OpenHands",
+      "url": "https://github.com/OpenHands/OpenHands",
+      "summary": "在沙箱中执行编码、调试与命令行的 AI 软件开发 Agent 平台。",
+      "highlights": [
+        "在隔离沙箱内运行代码、调试与终端命令。",
+        "同时提供 CLI 与图形界面两种使用方式。",
+        "长期作为 SWE-bench 等软件工程基准的常用开源基线之一。"
+      ],
+      "score": 7,
+      "score_reason": "软件工程 Agent 的代表性开源平台，沙箱运行时设计实用；但赛道拥挤、本期无新增量，定在『直接有帮助』下限偏上。",
+      "tags": ["coding-agent", "agent", "tooling", "benchmark"]
+    },
+    {
+      "name": "lobehub/lobehub",
+      "url": "https://github.com/lobehub/lobehub",
+      "summary": "把超级 Agent 接入团队常用聊天工具，可并行接活并持续积累经验。",
+      "highlights": [
+        "可将 Agent 接入 Discord、Slack、Telegram、飞书、微信等渠道。",
+        "Agent Team 支持顺序、并行、迭代与辩论多种协作模式。",
+        "提供 Agent、MCP Server 与 SKILL.md 技能市场。"
+      ],
+      "score": 7,
+      "score_reason": "产品完成度高、渠道覆盖广、8.6 万星；但更偏产品化集成，缺少可验证的独有技术突破。",
+      "tags": ["agent", "orchestration", "mcp", "tooling"]
+    },
+    {
+      "name": "bytedance/deer-flow",
+      "url": "https://github.com/bytedance/deer-flow",
+      "summary": "字节开源的长程 SuperAgent 运行时，用沙箱、记忆与子 Agent 处理数分钟到数小时任务。",
+      "highlights": [
+        "2.0 为完全重写，基于 LangGraph/LangChain，内置文件系统、记忆、技能与沙箱执行。",
+        "支持子 Agent 编排、MCP、定时任务及飞书/Slack/Telegram 等 IM 渠道。",
+        "官方明示运行时可执行命令并读写文件，需在受信环境部署且默认关闭工具审批。"
+      ],
+      "score": 8,
+      "score_reason": "工程完整、可自托管的长程 Agent 运行时，8.6 万星且有明确安全边界文档；但同类框架众多，尚未证明独特优势。",
+      "tags": ["agent", "orchestration", "framework", "mcp"]
+    },
+    {
+      "name": "headroomlabs-ai/headroom",
+      "url": "https://github.com/headroomlabs-ai/headroom",
+      "summary": "在工具输出、日志与 RAG 片段进入 LLM 前压缩，减少输入 token。",
+      "highlights": [
+        "官方基准：四个 Agent 场景输入 token 降 21%–57%，重复 JSON 与日志行可超 90%。",
+        "压缩可逆：原文本地缓存，模型可按需通过 CCR 取回。",
+        "提供 Python/TS 库、代理、MCP server，及 headroom wrap 包装多种编码 Agent。"
+      ],
+      "score": 8,
+      "score_reason": "收益可量化、接入成本低，对 Agent 成本与上下文问题直接有效；但散文类收益有限，且依赖自报基准，未达格局级。",
+      "tags": ["agent", "inference", "tooling", "mcp"]
+    },
+    {
+      "name": "Significant-Gravitas/AutoGPT",
+      "url": "https://github.com/Significant-Gravitas/AutoGPT",
+      "summary": "经典自主 Agent 平台，目标是让人人可免费使用并在其上二次开发。",
+      "highlights": [
+        "同时提供可视化搭建自主 Agent 的平台与经典 AutoGPT Agent 两种形态。",
+        "支持自托管部署。",
+        "作为早期自主 Agent 代表，社区规模与文档积累深厚。"
+      ],
+      "score": 5,
+      "score_reason": "历史意义大，但当前能力已被新一代 Agent 框架超越，本期无实质信息增量，参考价值大于直接使用价值。",
+      "tags": ["agent", "open-source", "framework"]
+    }
+  ],
+  "trends": {
+    "common_themes": [
+      "『技能 / harness 层』成为编码 Agent 竞争焦点：superpowers 把 SDLC 固化为技能，ECC 与 ponytail 提供技能+规则包，hermes-agent 更进一步做到运行时自动生成技能。",
+      "上下文与 token 成本被单独工程化：headroom 做前置压缩，deer-flow 以记忆与上下文压缩管理长程任务，ECC 明确提出『优化上下文窗口』作为核心原则。",
+      "本地优先与自托管成为个人 Agent 的默认诉求：openclaw、hermes-agent、dify、lobehub 均把『数据/状态留在自有环境』作为卖点。",
+      "长程与多 Agent 编排走向运行时化：deer-flow 用沙箱+子 Agent，TradingAgents 用专职子 Agent 分工，lobehub 提供 Agent Team 的顺序/并行/辩论模式。"
+    ],
+    "new_concepts": [
+      "agent-harness（运行时外壳）：ECC 自称 harness 性能优化系统、deer-flow 自称 super agent harness、lobehub 使用 agent-harness 标签，反映竞争力正从模型转向包裹模型的运行时。",
+      "技能包作为可分发单元（agent-skills / SKILL.md）：rea、ponytail、superpowers、lobehub 都以独立技能仓库或技能市场形式分发能力。",
+      "可逆压缩（CCR / context compression layer）：headroom 提出在提示入模前压缩、原文本地缓存按需取回，形成独立的『压缩层』概念。"
+    ]
+  }
+}

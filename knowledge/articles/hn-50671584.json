@@ -1,0 +1,21 @@
+{
+  "id": "hn-50671584",
+  "title": "AI Trader Agent show up and trade live publicly everyday, win 8/9 past sessions",
+  "source": "hacker_news",
+  "source_url": "https://henryzhang.substack.com/p/8-green-sessions-out-of-9-all-traded",
+  "summary": "介绍一个公开实时交易的AI交易代理，声称过去9个交易日中8次盈利，文章发布在Substack并获Hacker News少量讨论。",
+  "content": "## 概述\n\n该内容来自 Hacker News，标题为《AI Trader Agent show up and trade live publicly everyday, win 8/9 past sessions》，作者为 henryzhangpku，原文发布在 Substack。文章介绍了一个 AI 交易代理（AI Trader Agent），其特点是每天公开、实时地进行交易，并声称在过去 9 个交易时段中有 8 次取得盈利（即“8 green sessions out of 9”）。Hacker News 上的热度较低，仅 3 分、1 条评论，说明该内容尚未获得广泛社区验证或深入讨论。\n\n## 技术亮点\n\n1. **公开实时交易**：该代理强调“live publicly everyday”，即交易过程对外公开、可实时观察，这在一定程度上提升了可验证性，区别于仅展示回测曲线的常见做法。\n2. **连续多场次结果披露**：作者披露了 9 个交易时段的胜负记录（8 胜 1 负），以连续场次结果作为效果展示方式。\n3. **代理化交易形态**：以 agent 形式自动执行交易决策，属于 LLM/agent 在金融场景的应用探索。\n\n## 质量评分与理由\n\n**评分：4/10**\n\n理由如下：首先，给定信息仅为标题、链接和简介，缺少对代理架构、决策逻辑、模型选择、风控机制、资金规模与回撤等关键细节的描述，无法评估其技术严谨性。其次，“9 场 8 胜”的样本量极小，且未说明统计显著性、是否包含幸存者偏差或选择性披露，短期胜率不足以证明策略有效性。第三，Hacker News 热度仅 3 分、1 条评论，社区关注与验证有限。综合来看，该内容作为应用展示有一定趣味性，但技术信息密度与可信度证据不足，故给予偏低评分。\n\n## 结论\n\n该内容属于 AI agent 在交易场景的公开实验展示，具备一定话题性，但在方法透明度、样本规模和独立验证方面均显不足，建议读者谨慎看待其业绩声明。",
+  "tags": [
+    "agent",
+    "llm",
+    "evaluation"
+  ],
+  "status": "analyzed",
+  "source_item_id": "50671584",
+  "collected_at": "2026-11-28T09:52:03+08:00",
+  "analyzed_at": "2026-11-28T09:53:39+08:00",
+  "model": "deepseek-flash",
+  "prompt_version": "pipeline-v1",
+  "author": "henryzhangpku",
+  "score": 3
+}

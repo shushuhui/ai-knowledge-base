@@ -1,0 +1,21 @@
+{
+  "id": "hn-50671651",
+  "title": "SessionGraph: Visualize all your coding agent sessions in one interactive graph",
+  "source": "hacker_news",
+  "source_url": "https://sessiongraph.ai/",
+  "summary": "SessionGraph 是一款将多个编码代理会话汇总到同一交互式图谱中可视化的工具，来自 Hacker News，热度 26 分、10 条评论，页面仅提供标题与链接，未披露技术实现细节。",
+  "content": "## 概述\n\nSessionGraph 是作者 arvindell 在 Hacker News 上发布的一款工具，定位为“在一个交互式图谱中可视化你所有的编码代理会话”。该条目在 HN 获得 26 分与 10 条评论，属于早期曝光阶段的小众项目。\n\n需要说明的是，给定信息仅包含标题、URL、作者与热度数据，页面正文与评论内容均未提供。因此本分析只能基于标题所传达的产品定位展开，不对其具体功能、数据格式、支持的代理类型或实现方式作任何推断。\n\n## 技术亮点\n\n1. **跨会话聚合视角**：标题强调“all your coding agent sessions”，即把分散在多次运行中的编码代理会话集中呈现，而非单次会话的日志查看。这一方向针对的是多会话并行使用代理时上下文分散的问题。\n2. **图谱化交互呈现**：以“interactive graph”作为主要界面形态，暗示以节点与关系的方式组织会话信息，相比线性日志更利于浏览会话之间的结构关系。\n3. **面向编码代理场景**：明确聚焦 coding agent 这一细分用途，而非通用对话记录管理。\n\n以上亮点均来自标题表述，缺乏文档或演示细节支撑，实际能力有待验证。\n\n## 质量评分与理由\n\n**评分：5/10**\n\n理由：主题切中编码代理使用中的真实痛点，产品定位清晰；但给定信息仅有标题与链接，缺少功能说明、技术架构、数据来源与用户反馈等可核验内容，评论内容也未提供，无法评估其实现质量与实际可用性。作为早期 HN 曝光项目，信息完整度不足是主要扣分项。\n\n## 建议\n\n若需进一步评估，应查阅其官网的实际界面演示、支持的代理与数据格式说明，以及 HN 评论区中的用户实测反馈。",
+  "tags": [
+    "coding-agent",
+    "tooling",
+    "agent"
+  ],
+  "status": "analyzed",
+  "source_item_id": "50671651",
+  "collected_at": "2026-11-28T09:52:03+08:00",
+  "analyzed_at": "2026-11-28T09:52:28+08:00",
+  "model": "deepseek-flash",
+  "prompt_version": "pipeline-v1",
+  "author": "arvindell",
+  "score": 26
+}

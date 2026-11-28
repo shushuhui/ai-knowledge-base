@@ -1,0 +1,17 @@
+{
+  "id": "gh-1136590548",
+  "title": "affaan-m/ECC — 为编码 Agent 提供技能、记忆、安全扫描与研究工作流的运行框架优化系统",
+  "source": "github_trending",
+  "source_url": "https://github.com/affaan-m/ECC",
+  "summary": "为编码 Agent 提供技能、记忆、安全扫描与研究工作流的运行框架优化系统。",
+  "content": "## 概述\n\nECC 是面向 Claude Code、Codex、Cursor 等工具的 Agent 运行框架（harness）优化系统，为编码 Agent 提供技能、记忆、安全扫描与研究优先的开发流程。它的定位是包裹模型的运行时层，而非模型本身。\n\n## 亮点\n\n- **组件齐全**：内置 72 个 Agent、328 个技能与 99 个命令入口，覆盖规划、评审、构建修复与安全。\n- **安全扫描**：AgentShield 扫描提示词、hooks、MCP 配置、权限与密钥。\n- **多 harness 适配**：支持 Claude Code、Codex、Qoder 原生插件，并为 Cursor、OpenCode、Gemini 等提供能力受限的适配。\n- **研究优先**：把研究工作流纳入默认流程。\n\n## 评分与理由\n\nGitHub 热度 310992 stars，分析质量评分 7/10。组件极全、可立即使用，但体量庞大，且各 harness 能力并不对等（官方明示并非全平台对齐），本质是集成层而非能力跃迁。\n\n## 适用场景与建议\n\n适合已经重度使用 Claude Code、Codex 等工具、希望一次性补齐技能库与安全扫描的团队。建议先确认所在 harness 属于原生支持还是受限适配，再按实际能力裁剪组件，避免照搬整套配置带来的维护负担。",
+  "tags": ["coding-agent", "agent", "tooling", "safety"],
+  "status": "analyzed",
+  "author": "affaan-m",
+  "score": 310992,
+  "source_item_id": "1136590548",
+  "collected_at": "2026-11-26T20:06:57+08:00",
+  "analyzed_at": "2026-11-26T20:40:52+08:00",
+  "model": "deepseek-chat",
+  "prompt_version": "v1"
+}

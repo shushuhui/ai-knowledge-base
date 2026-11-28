@@ -1,0 +1,17 @@
+{
+  "id": "gh-643445235",
+  "title": "lobehub/lobehub — 把超级 Agent 接入团队常用聊天工具，可并行接活并持续积累经验",
+  "source": "github_trending",
+  "source_url": "https://github.com/lobehub/lobehub",
+  "summary": "把超级 Agent 接入团队常用聊天工具，可并行接活并持续积累经验。",
+  "content": "## 概述\n\nLobeHub 把超级 Agent 接入团队日常使用的聊天工具，让 Agent 自主承接任务，并随时间持续改进。它同时提供 Agent、MCP Server 与技能市场，便于按需扩展能力。\n\n## 亮点\n\n- **渠道接入广**：可将 Agent 接入 Discord、Slack、Telegram、飞书、微信等渠道。\n- **多种协作模式**：Agent Team 支持顺序、并行、迭代与辩论等协作方式。\n- **能力市场**：提供 Agent、MCP Server 与 SKILL.md 技能市场。\n\n## 评分与理由\n\nGitHub 热度 86174 stars，分析质量评分 7/10。产品完成度高、渠道覆盖广；但更偏产品化集成，缺少可验证的独有技术突破。\n\n## 适用场景与建议\n\n适合希望把 Agent 直接放进团队现有聊天工具、以低迁移成本试用协作模式的团队。建议先用单一渠道与顺序模式验证效果，再逐步尝试并行、辩论等更复杂协作。",
+  "tags": ["agent", "orchestration", "mcp", "tooling"],
+  "status": "analyzed",
+  "author": "lobehub",
+  "score": 86174,
+  "source_item_id": "643445235",
+  "collected_at": "2026-11-26T20:06:57+08:00",
+  "analyzed_at": "2026-11-26T20:40:52+08:00",
+  "model": "deepseek-chat",
+  "prompt_version": "v1"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "gh-1266797999",
+  "title": "DietrichGebert/ponytail — 用一条提示让编码 Agent 少写代码、遵循 YAGNI，并提供公开基准数据",
+  "source": "github_trending",
+  "source_url": "https://github.com/DietrichGebert/ponytail",
+  "summary": "用一条提示让编码 Agent 少写代码、遵循 YAGNI，并提供公开基准数据。",
+  "content": "## 概述\n\nPonytail 让编码 Agent 按「最省事的资深工程师」思路行事，倾向少写代码、遵循 YAGNI 原则，并附带公开基准数据来支撑这一主张。\n\n## 亮点\n\n- **可量化收益**：官方在 Claude Code 上跑 39 个任务的基准，结果为代码量 -53%、耗时 -41%、成本 -26%、token -45%。\n- **测试覆盖提升**：宣称风险逻辑带测试的比例为 98%，无该技能时为 68%。\n- **配套评审命令**：提供 /ponytail-review 与 /ponytail-audit，先读变更波及的代码再做评审。\n\n## 评分与理由\n\nGitHub 热度 199082 stars，分析质量评分 7/10。它提供了可复现的基准与明确收益（降低代码量与成本），但本质是提示工程产物，效果强依赖所用模型与任务分布。\n\n## 适用场景与建议\n\n适合希望抑制编码 Agent「过度产出」、压低 token 与时间成本的团队，也可用于评审前先理解变更影响面的场景。建议在自己的任务集上复跑基准再采纳，避免把单一模型上的收益当作通用结论。",
+  "tags": ["prompt-engineering", "coding-agent", "agent", "benchmark"],
+  "status": "analyzed",
+  "author": "DietrichGebert",
+  "score": 199082,
+  "source_item_id": "1266797999",
+  "collected_at": "2026-11-26T20:06:57+08:00",
+  "analyzed_at": "2026-11-26T20:40:52+08:00",
+  "model": "deepseek-chat",
+  "prompt_version": "v1"
+}
