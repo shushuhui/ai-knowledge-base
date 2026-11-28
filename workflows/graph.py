@@ -1,8 +1,8 @@
 """组装知识库 LangGraph 工作流。
 
-线性流程：``collect`` → ``analyze`` → ``organize`` → ``review``。
-``review`` 之后按 ``review_passed`` 分支：通过则 ``save`` 并结束，
-未通过则回到 ``organize``，携带 ``review_feedback`` 定向修正。
+主流程：``collect`` → ``analyze`` → ``review``。``review`` 之后三路分支：
+通过则 ``organize`` 并保存；未通过且未超限则 ``revise`` 修正后复审；
+超过 ``MAX_REVIEW_ITERATIONS`` 则转 ``human_flag`` 人工介入并结束。
 """
 
 from __future__ import annotations
@@ -22,31 +22,42 @@ for _search_path in (_SCRIPT_DIR, _REPO_ROOT):
 from langgraph.graph import END, StateGraph  # noqa: E402
 from langgraph.graph.state import CompiledStateGraph  # noqa: E402
 
+from workflows.human_flag import human_flag_node  # noqa: E402
 from workflows.nodes import (  # noqa: E402
     analyze_node,
     collect_node,
     organize_node,
-    review_node,
     save_node,
 )
-from workflows.state import KBState  # noqa: E402
+from workflows.reviewer import review_node  # noqa: E402
+from workflows.reviser import revise_node  # noqa: E402
+from workflows.state import MAX_REVIEW_ITERATIONS, KBState  # noqa: E402
 
 logger = logging.getLogger(__name__)
 
 _SAVE = "save"
 _ORGANIZE = "organize"
+_REVISE = "revise"
+_HUMAN_FLAG = "human_flag"
+_RECURSION_LIMIT = 15
 
 
-def _route_after_review(state: KBState) -> str:
-    """根据审核结果选择下一节点。
+def route_after_review(state: KBState) -> str:
+    """根据审核结果与循环次数选择下一节点。
 
     Args:
         state: 当前工作流状态。
 
     Returns:
-        通过时返回 ``"save"``，否则返回 ``"organize"``。
+        通过时返回 ``"organize"``；未通过且 ``iteration`` 小于上限时返回
+        ``"revise"``；达到上限时返回 ``"human_flag"``。
     """
-    return _SAVE if state.get("review_passed") else _ORGANIZE
+    if state.get("review_passed"):
+        return _ORGANIZE
+    iteration = int(state.get("iteration") or 0)
+    if iteration < MAX_REVIEW_ITERATIONS:
+        return _REVISE
+    return _HUMAN_FLAG
 
 
 def build_graph() -> CompiledStateGraph:
@@ -60,18 +71,26 @@ def build_graph() -> CompiledStateGraph:
     graph.add_node("analyze", analyze_node)
     graph.add_node("organize", organize_node)
     graph.add_node("review", review_node)
+    graph.add_node("revise", revise_node)
+    graph.add_node("human_flag", human_flag_node)
     graph.add_node("save", save_node)
 
     graph.set_entry_point("collect")
     graph.add_edge("collect", "analyze")
-    graph.add_edge("analyze", "organize")
-    graph.add_edge("organize", "review")
+    graph.add_edge("analyze", "review")
+    graph.add_edge("revise", "review")
+    graph.add_edge(_ORGANIZE, _SAVE)
     graph.add_conditional_edges(
         "review",
-        _route_after_review,
-        {_SAVE: _SAVE, _ORGANIZE: _ORGANIZE},
+        route_after_review,
+        {
+            _ORGANIZE: _ORGANIZE,
+            _REVISE: _REVISE,
+            _HUMAN_FLAG: _HUMAN_FLAG,
+        },
     )
-    graph.add_edge("save", END)
+    graph.add_edge(_SAVE, END)
+    graph.add_edge("human_flag", END)
     return graph.compile()
 
 
@@ -126,6 +145,13 @@ def _summarize_update(node: str, update: Any) -> str:
         )
     if node == "organize":
         return f"articles={_count(update.get('articles'))}"
+    if node == "revise":
+        return (
+            f"analyses={_count(update.get('analyses'))} "
+            f"total_tokens={_total_tokens(update)}"
+        )
+    if node == "human_flag":
+        return f"needs_human_review={bool(update.get('needs_human_review'))}"
     if node == "review":
         feedback = str(update.get("review_feedback") or "")
         if len(feedback) > 60:
@@ -150,7 +176,7 @@ def _initial_state() -> KBState:
     """构造工作流的空初始状态。
 
     Returns:
-        七个字段齐全的初始状态。
+        所有字段齐全的初始状态。
     """
     return {
         "sources": [],
@@ -158,6 +184,7 @@ def _initial_state() -> KBState:
         "articles": [],
         "review_feedback": "",
         "review_passed": False,
+        "needs_human_review": False,
         "iteration": 0,
         "cost_tracker": {},
     }
@@ -177,7 +204,11 @@ def main() -> int:
     )
     try:
         app = build_graph()
-        for event in app.stream(_initial_state(), stream_mode="updates"):
+        for event in app.stream(
+            _initial_state(),
+            stream_mode="updates",
+            config={"recursion_limit": _RECURSION_LIMIT},
+        ):
             if not isinstance(event, Mapping):
                 continue
             for node, update in event.items():

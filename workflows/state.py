@@ -44,8 +44,10 @@ class KBState(TypedDict):
     # 当前审核循环次数：从 0 开始计数，达到 MAX_REVIEW_ITERATIONS（3）时强制结束。
     iteration: int
 
+    # 是否需要人工复核：审核循环超过上限时置 True，由外部流程转人工处理。
+    needs_human_review: bool
+
     # Token 用量追踪摘要：形如
-    # {"deepseek": {"calls": 3, "prompt_tokens": 1200,
-    #               "completion_tokens": 800, "cost_cny": 0.012},
-    #  "total_cost_cny": 0.012}，对应 pipeline.model_client 的成本统计。
+    # {"calls": 3, "prompt_tokens": 1200, "completion_tokens": 800,
+    #  "total_tokens": 2000}，由 accumulate_usage 逐次累加。
     cost_tracker: dict[str, Any]
