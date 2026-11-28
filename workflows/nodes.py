@@ -944,6 +944,44 @@ def review_node(state: KBState) -> dict[str, Any]:
     }
 
 
+def review_node_test(state: KBState) -> dict[str, Any]:
+    """审核循环测试版：前两轮强制不通过，第三轮强制通过。
+
+    ``iteration`` 表示已完成的审核轮数；本轮结束后加一。当前轮次达到
+    ``_FORCE_PASS_ITERATION``（2）时强制通过，对应总审核上限 3 轮。
+
+    Args:
+        state: 当前工作流状态。
+
+    Returns:
+        ``{"review_passed": bool, "review_feedback": str,
+        "iteration": int, "cost_tracker": {...}}``。
+    """
+    iteration = _as_int(state.get("iteration"))
+    tracker = copy.deepcopy(state.get("cost_tracker") or {})
+    if not isinstance(tracker, dict):
+        tracker = {}
+    feedbacks = (
+        "测试反馈 1：摘要不够具体，请补充关键技术细节。",
+        "测试反馈 2：标签与正文主题不一致，请重新对齐。",
+        "测试反馈 3：模拟第三轮审核，强制通过。",
+    )
+    feedback = feedbacks[min(iteration, len(feedbacks) - 1)]
+    passed = iteration >= _FORCE_PASS_ITERATION
+    logger.info(
+        "[Review] 测试审核 iteration=%d review_passed=%s feedback=%s",
+        iteration,
+        passed,
+        feedback,
+    )
+    return {
+        "review_passed": passed,
+        "review_feedback": feedback,
+        "iteration": iteration + 1,
+        "cost_tracker": tracker,
+    }
+
+
 def _write_json(path: Path, data: Any) -> None:
     """原子写入 JSON 文件。
 
