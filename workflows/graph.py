@@ -1,8 +1,11 @@
-"""组装知识库 LangGraph 工作流。
+"""LangGraph 工作流图 — 第 11 节完整 7 节点版。
 
-主流程：``collect`` → ``analyze`` → ``review``。``review`` 之后三路分支：
-通过则 ``organize`` 并保存；未通过且未超限则 ``revise`` 修正后复审；
-超过 ``MAX_REVIEW_ITERATIONS`` 则转 ``human_flag`` 人工介入并结束。
+    plan → collect → analyze → review ─[pass]→ organize → END
+                                      │
+                                      ├─[fail & iteration < max]→ revise → review
+                                      └─[iteration >= max]→ human_flag → END
+
+``max`` 来自 ``state["plan"]["max_iterations"]``，由 Planner 决定。
 """
 
 from __future__ import annotations
@@ -22,20 +25,17 @@ for _search_path in (_SCRIPT_DIR, _REPO_ROOT):
 from langgraph.graph import END, StateGraph  # noqa: E402
 from langgraph.graph.state import CompiledStateGraph  # noqa: E402
 
+from workflows.collector import collect_node  # noqa: E402
 from workflows.human_flag import human_flag_node  # noqa: E402
-from workflows.nodes import (  # noqa: E402
-    analyze_node,
-    collect_node,
-    organize_node,
-    save_node,
-)
+from workflows.nodes import analyze_node  # noqa: E402
+from workflows.organizer import organize_node  # noqa: E402
+from workflows.planner import planner_node  # noqa: E402
 from workflows.reviewer import review_node  # noqa: E402
 from workflows.reviser import revise_node  # noqa: E402
-from workflows.state import MAX_REVIEW_ITERATIONS, KBState  # noqa: E402
+from workflows.state import KBState  # noqa: E402
 
 logger = logging.getLogger(__name__)
 
-_SAVE = "save"
 _ORGANIZE = "organize"
 _REVISE = "revise"
 _HUMAN_FLAG = "human_flag"
@@ -43,19 +43,25 @@ _RECURSION_LIMIT = 15
 
 
 def route_after_review(state: KBState) -> str:
-    """根据审核结果与循环次数选择下一节点。
+    """根据审核结果与 Planner 设定的上限选择下一节点。
 
     Args:
         state: 当前工作流状态。
 
     Returns:
-        通过时返回 ``"organize"``；未通过且 ``iteration`` 小于上限时返回
-        ``"revise"``；达到上限时返回 ``"human_flag"``。
+        通过时返回 ``"organize"``；未通过且 ``iteration`` 小于
+        ``plan.max_iterations`` 时返回 ``"revise"``；否则返回
+        ``"human_flag"``。
     """
     if state.get("review_passed"):
         return _ORGANIZE
+    plan = state.get("plan") or {}
+    try:
+        max_iterations = int(plan.get("max_iterations", 3))
+    except (AttributeError, TypeError, ValueError):
+        max_iterations = 3
     iteration = int(state.get("iteration") or 0)
-    if iteration < MAX_REVIEW_ITERATIONS:
+    if iteration < max_iterations:
         return _REVISE
     return _HUMAN_FLAG
 
@@ -67,19 +73,20 @@ def build_graph() -> CompiledStateGraph:
         可直接 ``invoke`` / ``stream`` 的编译后状态图。
     """
     graph = StateGraph(KBState)
+    graph.add_node("plan", planner_node)
     graph.add_node("collect", collect_node)
     graph.add_node("analyze", analyze_node)
-    graph.add_node("organize", organize_node)
     graph.add_node("review", review_node)
     graph.add_node("revise", revise_node)
+    graph.add_node("organize", organize_node)
     graph.add_node("human_flag", human_flag_node)
-    graph.add_node("save", save_node)
 
-    graph.set_entry_point("collect")
+    graph.set_entry_point("plan")
+    graph.add_edge("plan", "collect")
     graph.add_edge("collect", "analyze")
     graph.add_edge("analyze", "review")
     graph.add_edge("revise", "review")
-    graph.add_edge(_ORGANIZE, _SAVE)
+    graph.add_edge(_ORGANIZE, END)
     graph.add_conditional_edges(
         "review",
         route_after_review,
@@ -89,9 +96,11 @@ def build_graph() -> CompiledStateGraph:
             _HUMAN_FLAG: _HUMAN_FLAG,
         },
     )
-    graph.add_edge(_SAVE, END)
     graph.add_edge("human_flag", END)
     return graph.compile()
+
+
+app = build_graph()
 
 
 def _count(value: Any) -> int:
@@ -136,6 +145,14 @@ def _summarize_update(node: str, update: Any) -> str:
     """
     if not isinstance(update, Mapping):
         return repr(update)
+    if node == "plan":
+        plan = update.get("plan")
+        if not isinstance(plan, Mapping):
+            return "plan=<invalid>"
+        return (
+            f"per_source_limit={plan.get('per_source_limit')} "
+            f"max_iterations={plan.get('max_iterations')}"
+        )
     if node == "collect":
         return f"sources={_count(update.get('sources'))}"
     if node == "analyze":
@@ -161,14 +178,6 @@ def _summarize_update(node: str, update: Any) -> str:
             f"iteration={update.get('iteration')} "
             f"feedback={feedback!r}"
         )
-    if node == "save":
-        articles = update.get("articles") or []
-        ids = [
-            str(article.get("id"))
-            for article in articles
-            if isinstance(article, Mapping)
-        ][:5]
-        return f"saved={_count(articles)} ids={ids}"
     return f"keys={sorted(update)}"
 
 
@@ -179,6 +188,7 @@ def _initial_state() -> KBState:
         所有字段齐全的初始状态。
     """
     return {
+        "plan": {},
         "sources": [],
         "analyses": [],
         "articles": [],
