@@ -42,6 +42,7 @@ from model_client import (  # noqa: E402
     LLMProvider,
     chat_with_retry,
     create_provider,
+    tracker,
 )
 
 from src.schema.validate import (  # noqa: E402
@@ -1263,6 +1264,7 @@ def run_pipeline(
         len(articles),
         saved,
     )
+    tracker.report()
     return 0
 
 
