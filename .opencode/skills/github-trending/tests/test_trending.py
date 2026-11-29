@@ -19,9 +19,7 @@ from unittest import mock
 import httpx
 from jsonschema.exceptions import ValidationError
 
-_MODULE_PATH = (
-    Path(__file__).resolve().parent.parent / "scripts" / "trending.py"
-)
+_MODULE_PATH = Path(__file__).resolve().parent.parent / "scripts" / "trending.py"
 _SPEC = importlib.util.spec_from_file_location("github_trending", _MODULE_PATH)
 assert _SPEC is not None and _SPEC.loader is not None
 trending = importlib.util.module_from_spec(_SPEC)
@@ -99,9 +97,7 @@ class ParseTrendingTest(unittest.TestCase):
 
 class ParseTopicsTest(unittest.TestCase):
     def test_dedupes_and_lowercases(self) -> None:
-        self.assertEqual(
-            trending.parse_topics(_REPO_HTML), ["ai", "ai-agents"]
-        )
+        self.assertEqual(trending.parse_topics(_REPO_HTML), ["ai", "ai-agents"])
 
     def test_no_topics(self) -> None:
         self.assertEqual(trending.parse_topics("<html></html>"), [])
@@ -165,9 +161,11 @@ class MainTest(unittest.TestCase):
             "description": "",
         }
         buffer = io.StringIO()
-        with mock.patch.object(trending, "build_output", return_value=[item]):
-            with redirect_stdout(buffer):
-                code = trending.main()
+        with (
+            mock.patch.object(trending, "build_output", return_value=[item]),
+            redirect_stdout(buffer),
+        ):
+            code = trending.main()
         self.assertEqual(code, 0)
         self.assertEqual(json.loads(buffer.getvalue()), [item])
 

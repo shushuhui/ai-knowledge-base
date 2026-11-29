@@ -3,7 +3,7 @@
   "mcp": {
     "knowledge": {
       "type": "local",
-      "command": ["D:/ai-knowledge-base/v3-multi-agent/.venv/Scripts/python.exe", "v3-multi-agent/mcp_knowledge_server.py"],
+      "command": ["D:/ai-knowledge-base/.venv/Scripts/python.exe", "v3-multi-agent/mcp_knowledge_server.py"],
       "enabled": true
     }
   }

@@ -41,9 +41,7 @@ _REPO_HREF_RE = re.compile(r'href="/([^/"?#\s]+/[^/"?#\s]+)"')
 _DESCRIPTION_RE = re.compile(
     r'<p\b[^>]*class="[^"]*\bcol-9\b[^"]*"[^>]*>(.*?)</p>', re.DOTALL
 )
-_STARS_RE = re.compile(
-    r'href="/[^"]*/stargazers"[^>]*>(.*?)</a>', re.DOTALL
-)
+_STARS_RE = re.compile(r'href="/[^"]*/stargazers"[^>]*>(.*?)</a>', re.DOTALL)
 _LANGUAGE_RE = re.compile(
     r'<span\b[^>]*itemprop="programmingLanguage"[^>]*>(.*?)</span>', re.DOTALL
 )
@@ -247,9 +245,7 @@ def build_output() -> list[dict[str, Any]]:
         通过 schema 校验的输出数组，或失败时的空数组。
     """
     try:
-        items = asyncio.run(
-            asyncio.wait_for(collect(), timeout=TOTAL_TIMEOUT_SECONDS)
-        )
+        items = asyncio.run(asyncio.wait_for(collect(), timeout=TOTAL_TIMEOUT_SECONDS))
     except Exception as exc:  # noqa: BLE001 - 顶层兜底，保证失败不抛异常
         logger.error("采集失败，返回空数组: %s", exc)
         return []
