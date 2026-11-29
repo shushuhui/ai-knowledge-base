@@ -19,6 +19,11 @@ class KBState(TypedDict):
     并回写精简后的结果，使状态始终可读、可序列化、可断点续跑。
     """
 
+    # Planner 输出的策略摘要：形如
+    # {"per_source_limit": 10, "relevance_threshold": 0.5,
+    #  "max_iterations": 2, "rationale": "..."}，供各节点读取。
+    plan: dict[str, Any]
+
     # 采集到的原始数据摘要：每个元素形如
     # {"source": "github_trending" | "hacker_news", "source_item_id": "123",
     #  "title": "...", "source_url": "https://...", "score": 42}，

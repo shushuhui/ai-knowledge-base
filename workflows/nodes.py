@@ -39,6 +39,7 @@ from src.schema.validate import (  # noqa: E402
     SchemaValidationError,
     validate_article,
 )
+from tests.security import filter_output, sanitize_input  # noqa: E402
 from workflows.model_client import (  # noqa: E402
     LLMError,
     accumulate_usage,
@@ -60,7 +61,8 @@ _HTTP_TIMEOUT_SECONDS = 30.0
 _DEFAULT_TOPICS = ("llm", "ai", "agent", "rag", "machine-learning")
 _DEFAULT_LIMIT = 20
 _DEFAULT_LOOKBACK_DAYS = 7
-_MIN_QUALITY_SCORE = 0.6
+_DEFAULT_PER_SOURCE_LIMIT = 10
+_DEFAULT_RELEVANCE_THRESHOLD = 0.5
 _REVIEW_PASS_THRESHOLD = 0.7
 _FORCE_PASS_ITERATION = 2
 _PROMPT_VERSION = "workflow-v3"
@@ -169,6 +171,58 @@ def _as_int(value: Any) -> int:
         return max(0, int(value))
     except (TypeError, ValueError):
         return 0
+
+
+def _plan_setting(state: KBState, key: str) -> Any:
+    """读取 ``state["plan"]`` 中的单个策略值。
+
+    Args:
+        state: 当前工作流状态。
+        key: 策略键名。
+
+    Returns:
+        策略值；``plan`` 缺失或不是映射时返回 ``None``。
+    """
+    plan = state.get("plan")
+    if not isinstance(plan, Mapping):
+        return None
+    return plan.get(key)
+
+
+def _plan_int(state: KBState, key: str, default: int) -> int:
+    """读取正整数策略值。
+
+    Args:
+        state: 当前工作流状态。
+        key: 策略键名。
+        default: 缺失或非法时的回退值。
+
+    Returns:
+        正整数策略值或回退值。
+    """
+    try:
+        value = int(_plan_setting(state, key))
+    except (TypeError, ValueError):
+        return default
+    return value if value > 0 else default
+
+
+def _plan_float(state: KBState, key: str, default: float) -> float:
+    """读取 0.0-1.0 的浮点策略值。
+
+    Args:
+        state: 当前工作流状态。
+        key: 策略键名。
+        default: 缺失或越界时的回退值。
+
+    Returns:
+        0.0-1.0 的策略值或回退值。
+    """
+    try:
+        value = float(_plan_setting(state, key))
+    except (TypeError, ValueError):
+        return default
+    return value if 0.0 <= value <= 1.0 else default
 
 
 def _coerce_score(value: Any) -> float:
@@ -491,17 +545,55 @@ def _github_candidate(entry: Any, collected_at: str) -> dict[str, Any] | None:
     return candidate
 
 
+def _sanitize_sources(
+    sources: list[dict[str, Any]],
+) -> tuple[list[dict[str, Any]], int]:
+    """对采集结果的文本字段做输入清洗与注入检测。
+
+    只清洗 ``title`` 与 ``description``；命中注入仅记录告警，不丢弃数据，
+    由下游分析阶段继续处理。
+
+    Args:
+        sources: 采集摘要列表。
+
+    Returns:
+        ``(cleaned_sources, total_warnings)``，清洗不修改入参对象。
+    """
+    cleaned_sources: list[dict[str, Any]] = []
+    total_warnings = 0
+    for source in sources:
+        item = dict(source)
+        for field in ("title", "description"):
+            value = item.get(field)
+            if not isinstance(value, str):
+                continue
+            cleaned, warnings = sanitize_input(value)
+            item[field] = cleaned
+            total_warnings += len(warnings)
+            if warnings:
+                logger.warning(
+                    "[Security] %s %s 检出可疑输入：%s",
+                    item.get("source_url", "?"),
+                    field,
+                    warnings,
+                )
+        cleaned_sources.append(item)
+    return cleaned_sources, total_warnings
+
+
 def collect_node(state: KBState) -> dict[str, Any]:
     """采集 GitHub 上近期的 AI 相关仓库。
 
     Args:
-        state: 当前工作流状态，仅用于日志展示。
+        state: 当前工作流状态，读取 ``plan.per_source_limit`` 覆盖采集上限。
 
     Returns:
         ``{"sources": [...]}``，每个元素是精简的仓库摘要，不含完整 API 响应。
     """
     logger.info("[Collect] 开始采集，已有 sources=%d", len(state.get("sources") or []))
-    topics, limit, lookback = _collect_settings()
+    topics, _, lookback = _collect_settings()
+    limit = min(_plan_int(state, "per_source_limit", _DEFAULT_PER_SOURCE_LIMIT), 100)
+    logger.info("[Collect] 策略 per_source_limit=%d", limit)
     cutoff = datetime.now(_TZ) - timedelta(days=lookback)
     since = cutoff.strftime("%Y-%m-%d")
     headers = _github_headers()
@@ -532,8 +624,11 @@ def collect_node(state: KBState) -> dict[str, Any]:
         candidates.values(),
         key=lambda item: (-_as_int(item.get("score")), str(item["source_item_id"])),
     )[:limit]
-    logger.info("[Collect] 采集完成：%d 条", len(ordered))
-    return {"sources": ordered}
+    cleaned, total_warnings = _sanitize_sources(ordered)
+    if total_warnings:
+        logger.warning("[Security] collect 阶段共发现 %d 处可疑输入", total_warnings)
+    logger.info("[Collect] 采集完成：%d 条", len(cleaned))
+    return {"sources": cleaned}
 
 
 def _build_analysis_prompt(item: Mapping[str, Any], vocabulary: set[str]) -> str:
@@ -774,11 +869,46 @@ def _normalize_url(value: Any) -> str:
     return str(value or "").strip().rstrip("/").lower()
 
 
+def _mask_pii_fields(
+    record: Mapping[str, Any],
+) -> tuple[dict[str, Any], int]:
+    """对条目的标题、摘要与正文做 PII 掩码。
+
+    在 :func:`_to_article` 之前调用，确保掩码后的文本仍受摘要 100 字、
+    正文 200 字等契约约束。
+
+    Args:
+        record: 分析摘要（可含 ``title`` / ``summary`` / ``content``）。
+
+    Returns:
+        ``(masked_record, detection_count)``，不修改入参。
+    """
+    masked = dict(record)
+    total_detections = 0
+    for field in ("summary", "content", "title"):
+        value = masked.get(field)
+        if not isinstance(value, str):
+            continue
+        filtered, detections = filter_output(value, mask=True)
+        masked[field] = filtered
+        total_detections += len(detections)
+        if detections:
+            pii_types = sorted({item["type"] for item in detections})
+            logger.warning(
+                "[Security] %s %s 掩码 PII %d 处：%s",
+                masked.get("id", "?"),
+                field,
+                len(detections),
+                pii_types,
+            )
+    return masked, total_detections
+
+
 def organize_node(state: KBState) -> dict[str, Any]:
     """过滤低分条目、按 URL 去重，并按审核反馈定向修正。
 
     Args:
-        state: 当前工作流状态。
+        state: 当前工作流状态，读取 ``plan.relevance_threshold`` 作为过滤门槛。
 
     Returns:
         ``{"articles": [...], "cost_tracker": {...}}``。
@@ -786,11 +916,13 @@ def organize_node(state: KBState) -> dict[str, Any]:
     analyses = state.get("analyses") or []
     feedback = str(state.get("review_feedback") or "").strip()
     iteration = _as_int(state.get("iteration"))
+    threshold = _plan_float(state, "relevance_threshold", _DEFAULT_RELEVANCE_THRESHOLD)
     logger.info(
-        "[Organize] 开始整理 %d 条，iteration=%d，has_feedback=%s",
+        "[Organize] 开始整理 %d 条，iteration=%d，has_feedback=%s，threshold=%.2f",
         len(analyses),
         iteration,
         bool(feedback),
+        threshold,
     )
     tracker = copy.deepcopy(state.get("cost_tracker") or {})
     if not isinstance(tracker, dict):
@@ -798,12 +930,13 @@ def organize_node(state: KBState) -> dict[str, Any]:
     vocabulary = _load_tag_vocabulary()
     articles: list[dict[str, Any]] = []
     seen_urls: set[str] = set()
+    total_pii = 0
 
     for record in analyses:
         if not isinstance(record, Mapping):
             continue
         quality_score = _coerce_score(record.get("quality_score"))
-        if quality_score < _MIN_QUALITY_SCORE:
+        if quality_score < threshold:
             logger.info(
                 "[Organize] 过滤低分条目 %s：%.2f",
                 record.get("id"),
@@ -814,6 +947,8 @@ def organize_node(state: KBState) -> dict[str, Any]:
         current["quality_score"] = quality_score
         if iteration > 0 and feedback:
             current = _revise_with_feedback(current, feedback, vocabulary, tracker)
+        current, detection_count = _mask_pii_fields(current)
+        total_pii += detection_count
         url_key = _normalize_url(current.get("source_url"))
         if not url_key or url_key in seen_urls:
             logger.info("[Organize] 跳过重复 URL：%s", current.get("source_url"))
@@ -826,6 +961,8 @@ def organize_node(state: KBState) -> dict[str, Any]:
         seen_urls.add(url_key)
         articles.append(article)
 
+    if total_pii:
+        logger.warning("[Security] organize 阶段共掩码 %d 处 PII", total_pii)
     logger.info("[Organize] 整理完成：%d 篇", len(articles))
     return {"articles": articles, "cost_tracker": tracker}
 

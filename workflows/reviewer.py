@@ -38,10 +38,8 @@ _DIMENSION_WEIGHTS: dict[str, float] = {
     "originality": 0.15,
     "formatting": 0.15,
 }
-_PASS_THRESHOLD = 7.0
+REVIEWER_PASS_THRESHOLD = 7.0
 _MAX_ANALYSES = 5
-_MAX_REVIEW_ITERATIONS = 3
-_FORCE_PASS_ITERATION = _MAX_REVIEW_ITERATIONS - 1
 _TEMPERATURE = 0.1
 _MAX_CONTENT_CHARS = 1200
 
@@ -89,6 +87,25 @@ def _as_int(value: Any) -> int:
         return max(0, int(value))
     except (TypeError, ValueError):
         return 0
+
+
+def _max_iterations(state: KBState) -> int:
+    """读取 ``plan.max_iterations``，作为审核内部兜底。
+
+    Args:
+        state: 当前工作流状态。
+
+    Returns:
+        正整数上限；缺失或非法时返回 3。
+    """
+    plan = state.get("plan") or {}
+    if not isinstance(plan, Mapping):
+        return 3
+    try:
+        value = int(plan.get("max_iterations", 3))
+    except (TypeError, ValueError):
+        return 3
+    return value if value > 0 else 3
 
 
 def _dimension_score(value: Any) -> float:
@@ -141,6 +158,8 @@ def _plan_text(plan: Any) -> str:
     if isinstance(plan, str):
         return plan.strip() or "未提供"
     if plan is None:
+        return "未提供"
+    if isinstance(plan, Mapping) and not plan:
         return "未提供"
     try:
         return json.dumps(plan, ensure_ascii=False)
@@ -195,19 +214,21 @@ def review_node(state: KBState) -> dict[str, Any]:
         len(analyses),
         len(selected),
     )
-    if iteration >= _FORCE_PASS_ITERATION:
-        logger.warning("[Reviewer] 已达到审核上限 iteration=%d，强制通过", iteration)
+    if not selected:
+        logger.info("[Reviewer] 没有待审核分析，自动通过")
         return {
             "review_passed": True,
             "review_feedback": "",
             "iteration": next_iteration,
             "cost_tracker": tracker,
         }
-    if not selected:
-        logger.info("[Reviewer] 没有待审核分析，自动通过")
+    max_iterations = _max_iterations(state)
+    if iteration >= max_iterations:
+        feedback = f"已达到 {max_iterations} 轮审核上限，转人工复核。"
+        logger.warning("[Reviewer] %s", feedback)
         return {
-            "review_passed": True,
-            "review_feedback": "",
+            "review_passed": False,
+            "review_feedback": feedback,
             "iteration": next_iteration,
             "cost_tracker": tracker,
         }
@@ -240,7 +261,7 @@ def review_node(state: KBState) -> dict[str, Any]:
         for dimension in _DIMENSION_WEIGHTS
     }
     weighted_total = _weighted_total(scores)
-    passed = weighted_total >= _PASS_THRESHOLD
+    passed = weighted_total >= REVIEWER_PASS_THRESHOLD
     feedback = str(payload.get("feedback") or "").strip()
     if not passed and not feedback:
         feedback = "请提升摘要信息密度、技术深度与目标相关性，并统一标签格式。"
