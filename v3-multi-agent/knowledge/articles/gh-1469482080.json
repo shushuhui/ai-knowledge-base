@@ -1,0 +1,22 @@
+{
+  "id": "gh-1469482080",
+  "title": "abundantbeing/sourcebook — SourceBook: source-grounded research notebooks, hybrid retrieval, Claim Ledger, and 8-format interactive Studio for Hermes Desktop.",
+  "source": "github_trending",
+  "source_url": "https://github.com/abundantbeing/sourcebook",
+  "summary": "SourceBook 是 Hermes Desktop 的研究笔记本插件，提供基于来源的研究笔记、混合检索、Claim Ledger 声明账本，以及支持 8 种格式的交互式 Studio，主题涵盖 R",
+  "content": "## 概述\n\nSourceBook（abundantbeing/sourcebook）是一个面向 Hermes Desktop 的研究笔记本项目，以 JavaScript 实现，在 GitHub Trending 上获得约 63 热度。根据仓库简介与 Topics，其核心定位是“source-grounded research notebooks”，即让研究笔记与原始来源保持可追溯的关联，并围绕这一目标提供混合检索（hybrid retrieval）、Claim Ledger（声明账本）以及支持 8 种格式的交互式 Studio。Topics 中的 rag、citations、research-notebook、audio-overview、slide-deck、hermes-plugin 等标签，进一步说明其应用场景覆盖检索增强、引用管理与多形态内容输出。\n\n## 技术亮点\n\n1. **来源可追溯的研究笔记**：项目强调 source-grounded，配合 citations 主题，目标是在笔记中保留对原始来源的引用链路，便于核查与复用。\n\n2. **混合检索与 Claim Ledger**：简介明确提到 hybrid retrieval 与 Claim Ledger，前者指向多路检索策略的组合，后者用于组织与管理研究中的声明性内容，二者共同支撑 RAG 式的研究工作流。\n\n3. **8 格式交互式 Studio**：Studio 支持 8 种格式，结合 audio-overview、slide-deck 等 Topics，表明其可将研究内容转化为音频概览、幻灯片等多种呈现形态，并以 Hermes Desktop 插件形式集成。\n\n## 质量评分与理由\n\n**评分：6/10**\n\n理由：项目概念完整，围绕来源追溯、混合检索与多格式输出形成了较清晰的产品方向，且以插件形式落地于 Hermes Desktop，具备实用潜力。但给定信息仅为仓库简介与 Topics，缺少实现细节、文档、测试与基准数据，无法验证混合检索效果、Claim Ledger 的具体机制及 8 种格式的实际完成度；热度 63 也属中等水平。综合来看，方向有价值但证据有限，给予中等评分。",
+  "tags": [
+    "rag",
+    "tooling",
+    "open-source",
+    "evaluation"
+  ],
+  "status": "analyzed",
+  "source_item_id": "1469482080",
+  "collected_at": "2026-11-30T00:37:58+08:00",
+  "analyzed_at": "2026-11-30T00:39:34+08:00",
+  "model": "deepseek-flash",
+  "prompt_version": "pipeline-v1",
+  "author": "abundantbeing",
+  "score": 63
+}

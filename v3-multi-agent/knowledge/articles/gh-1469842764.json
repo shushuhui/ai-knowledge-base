@@ -1,0 +1,21 @@
+{
+  "id": "gh-1469842764",
+  "title": "jw7967kim-hub/coregold-usdt-vcc-crowdstrike-zscaler-zero-trust-card-isolation-guide — 网络安全巨头 CrowdStrike 刚刚宣布收购 Zscaler 全面整合零信任架构——安全圈都在讲“默认不信任、最小权限隔离”，跨境电商和多账号运营团队怎么用 CoreGold 虚拟卡 搭建防关联、防连坐的零信任支付体系？",
+  "source": "github_trending",
+  "source_url": "https://github.com/jw7967kim-hub/coregold-usdt-vcc-crowdstrike-zscaler-zero-trust-card-isolation-guide",
+  "summary": "该仓库以CrowdStrike收购Zscaler的零信任话题为引，推广CoreGold虚拟卡用于跨境电商多账号的防关联支付隔离，属营销导向内容，缺乏可验证的技术实现与数据。",
+  "content": "## 概述\n\n该内容来自 GitHub Trending，标题声称 CrowdStrike 收购 Zscaler 并整合零信任架构，随后转向推广 CoreGold 虚拟卡，用于跨境电商与多账号运营团队搭建“防关联、防连坐”的支付隔离体系。仓库 Topics 包含 ai、apple、applepay、corgold、vcc 等，与标题中的安全架构主题关联较弱。\n\n## 技术亮点\n\n1. **话题嫁接**：借零信任“默认不信任、最小权限隔离”概念，映射到虚拟卡（VCC）支付场景，形成概念类比。\n2. **场景定位**：面向跨境电商多账号运营，提出以虚拟卡隔离支付身份、降低账号关联风险的思路。\n3. **营销属性明显**：内容核心为推广特定商业产品 CoreGold，而非提供可复现的技术方案或开源代码。\n\n## 质量评分与理由\n\n内容缺乏可验证的技术细节：未提供架构图、实现代码、测试数据或效果评估；标题中的收购信息未给出可核验来源；Topics 与正文主题不一致，存在堆砌关键词嫌疑。整体更接近产品推广文案，技术参考价值有限。\n\n## 质量评分\n\n3/10",
+  "tags": [
+    "safety",
+    "tooling",
+    "llm"
+  ],
+  "status": "analyzed",
+  "source_item_id": "1469842764",
+  "collected_at": "2026-11-30T00:37:58+08:00",
+  "analyzed_at": "2026-11-30T00:39:30+08:00",
+  "model": "deepseek-flash",
+  "prompt_version": "pipeline-v1",
+  "author": "jw7967kim-hub",
+  "score": 65
+}

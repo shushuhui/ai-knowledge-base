@@ -1,0 +1,20 @@
+{
+  "id": "gh-1469834776",
+  "title": "tankfnmb-droid/coregold-usdt-vcc-a16z-embo-robotics-ai-tools-payment-guide — 11 月 23 日 a16z 领投机器人基础模型公司 Embo 1.1 亿美元种子轮，具身智能与空间仿真开发全线提速——聊聊开发者在拉取海外数据集、订阅仿真软件和云开发套件时，如何用 CoreGold 虚拟卡 摆脱跨境支付障碍。",
+  "source": "github_trending",
+  "source_url": "https://github.com/tankfnmb-droid/coregold-usdt-vcc-a16z-embo-robotics-ai-tools-payment-guide",
+  "summary": "该内容以a16z领投Embo 1.1亿美元种子轮为引子，实际推广CoreGold虚拟卡，用于解决开发者拉取海外数据集、订阅仿真软件和云开发套件时的跨境支付问题，并非技术项目。",
+  "content": "## 概述\n\n该仓库标题将 a16z 领投机器人基础模型公司 Embo 1.1 亿美元种子轮这一融资事件，与 CoreGold 虚拟卡（VCC）的跨境支付推广绑定在一起。简介与标题内容基本重复，核心诉求是引导开发者在拉取海外数据集、订阅仿真软件和云开发套件时使用其虚拟卡产品。Topics 为 ai、applepay、coregold、vcc、visa，其中多数与支付相关，而非技术主题。\n\n## 技术亮点\n\n1. **话题包装**：借具身智能与空间仿真融资热点吸引 AI 开发者关注，但正文未提供任何模型、数据集或仿真工具的技术细节。\n2. **场景描述**：提及海外数据集拉取、仿真软件订阅、云开发套件付费三类跨境支付场景，属于支付工具的使用场景说明，不构成技术方案。\n3. **信息缺失**：未给出可复现的代码、架构、基准测试或数据来源，无法作为技术知识库条目使用。\n\n## 质量评分与理由\n\n该内容本质是支付产品的推广文案，与 AI 技术知识库的收录标准不符。标题中的融资信息仅作引流，未展开任何技术分析；仓库无代码、无文档、无评测数据，且涉及金融推广，可信度与可验证性均较低。因此评分较低，不建议作为技术资料引用。\n\n## 结论\n\n该条目不具备技术知识价值，建议在技术知识库中标记为推广内容并排除。\n\n## 质量评分\n\n2/10 — 内容为虚拟卡支付产品推广，借融资新闻引流，无代码、技术细节或可验证数据，不符合技术知识库标准。",
+  "tags": [
+    "llm",
+    "tooling"
+  ],
+  "status": "analyzed",
+  "source_item_id": "1469834776",
+  "collected_at": "2026-11-30T00:37:58+08:00",
+  "analyzed_at": "2026-11-30T00:39:23+08:00",
+  "model": "deepseek-flash",
+  "prompt_version": "pipeline-v1",
+  "author": "tankfnmb-droid",
+  "score": 68
+}

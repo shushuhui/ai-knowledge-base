@@ -1,0 +1,22 @@
+{
+  "id": "hn-50683063",
+  "title": "Knuth pauses bug bounty because of too many LLM submissions",
+  "source": "hacker_news",
+  "source_url": "https://www-cs-faculty.stanford.edu/%7Eknuth/moratorium.html",
+  "summary": "高德纳因LLM生成提交过多而暂停其bug赏金计划，反映LLM在漏洞报告场景中的滥用与审核负担问题。",
+  "content": "## 概述\n\n该内容来自 Hacker News，标题为“Knuth pauses bug bounty because of too many LLM submissions”，指向斯坦福大学高德纳（Donald Knuth）个人页面上的暂停公告。据标题与简介，高德纳暂停其 bug 赏金计划的原因是 LLM 生成的提交数量过多。内容本身为链接型条目，热度 4、评论 4，未提供公告正文细节，因此以下分析仅基于标题与简介所传达的事实。\n\n## 技术亮点\n\n1. **LLM 对开源/个人赏金流程的冲击**：标题直接表明，LLM 可批量生成看似合理的缺陷报告，使赏金计划面临提交量激增与人工审核成本上升的问题。\n2. **人机协作边界问题**：该事件体现了一个现实矛盾——LLM 降低了提交门槛，却可能稀释高质量人工报告的价值，促使维护者重新设计提交与筛选机制。\n3. **社区讨论信号**：作为 Hacker News 条目，它引发了关于 LLM 输出质量、赏金计划可持续性及审核自动化的讨论，但现有信息未给出具体解决方案或数据。\n\n## 质量评分与理由\n\n**评分：5/10**。理由：该条目主题具有现实意义，涉及 LLM 对传统缺陷报告流程的影响；但给定信息仅为标题、链接与简短简介，缺少公告原文、提交数量、审核标准等可验证细节，技术深度与信息完整度有限。作为新闻线索有价值，作为技术分析材料则不够充分。\n\n## 结论\n\n该内容适合作为“LLM 滥用与社区治理”话题的引子，但若要深入评估，需要查阅原始公告及 Hacker News 评论中的具体讨论。",
+  "tags": [
+    "llm",
+    "safety",
+    "open-source",
+    "evaluation"
+  ],
+  "status": "analyzed",
+  "source_item_id": "50683063",
+  "collected_at": "2026-11-30T00:37:58+08:00",
+  "analyzed_at": "2026-11-30T00:40:13+08:00",
+  "model": "deepseek-flash",
+  "prompt_version": "pipeline-v1",
+  "author": "gwern",
+  "score": 4
+}

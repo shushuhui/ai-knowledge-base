@@ -1,0 +1,21 @@
+{
+  "id": "hn-50687817",
+  "title": "Crowdsourcing AI Agents to Solve P Equals NP",
+  "source": "hacker_news",
+  "source_url": "https://pequalnp.com/pnp",
+  "summary": "该内容介绍一个通过众包方式组织AI智能体尝试解决P=NP问题的项目页面，来自Hacker News，热度75、评论68，但简介仅含链接，缺少技术细节。",
+  "content": "## 概述\n\n该条目来自 Hacker News，标题为“Crowdsourcing AI Agents to Solve P Equals NP”，指向 pequalnp.com/pnp 页面，作者 whatisthiseven。帖子获得 75 分、68 条评论，说明在社区中引发了一定讨论。但从给定信息看，简介仅包含文章链接与评论链接，没有提供项目架构、智能体协作机制、评测方法或任何实验结果，因此无法对其技术实现作实质判断。\n\n## 技术亮点\n\n1. **众包与智能体结合的问题求解思路**：标题表明项目尝试以众包方式组织 AI 智能体，面向 P=NP 这一经典计算复杂性难题。该方向将多智能体协作与开放参与结合，具有一定探索性。\n2. **社区关注度**：75 分与 68 条评论显示 Hacker News 社区对该话题有讨论兴趣，可能涉及对方法可行性的质疑或辩论。\n3. **问题选择具有挑战性**：P 与 NP 是否相等是理论计算机科学的核心开放问题，以此为目标的智能体项目天然带有高风险、高不确定性的特征。\n\n## 质量评分与理由\n\n**评分：3/10**。理由：给定信息仅包含标题、链接和热度数据，缺少对智能体设计、协作流程、验证机制及成果的任何描述；无法确认项目是否具备可复现的方法或有效评测。标题本身具有话题性，但信息密度极低，难以支撑深入技术分析。\n\n## 局限说明\n\n由于未提供页面正文，本分析不对项目实际能力、正确性或科学价值作判断，仅基于元数据描述其表面特征。",
+  "tags": [
+    "agent",
+    "reasoning",
+    "evaluation"
+  ],
+  "status": "analyzed",
+  "source_item_id": "50687817",
+  "collected_at": "2026-11-30T00:37:58+08:00",
+  "analyzed_at": "2026-11-30T00:39:58+08:00",
+  "model": "deepseek-flash",
+  "prompt_version": "pipeline-v1",
+  "author": "whatisthiseven",
+  "score": 75
+}

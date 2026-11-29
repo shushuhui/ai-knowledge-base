@@ -1,0 +1,20 @@
+{
+  "id": "hn-50688997",
+  "title": "Can outsourcing companies survive AI?",
+  "source": "hacker_news",
+  "source_url": "https://www.tob.ba/",
+  "summary": "该内容仅为一条 Hacker News 链接帖，标题询问外包公司能否在 AI 时代生存，指向 tob.ba 文章，但未提供正文、数据或论证，热度仅 3 分且无评论，信息量极低。",
+  "content": "## 概述\n\n该条目来自 Hacker News，标题为《Can outsourcing companies survive AI?》（外包公司能否在 AI 时代生存？），作者 vlado6，指向文章地址 https://www.tob.ba/。帖子热度仅 3 分，评论数为 0，除标题与链接外未提供任何正文摘要、数据或论证细节。\n\n## 技术亮点\n\n1. **议题方向具有现实相关性**：标题聚焦 AI 对软件外包与人力外包行业的冲击，属于 LLM 与 coding-agent 普及背景下值得讨论的产业问题。\n2. **信息载体单一**：内容仅为外链，未包含可验证的论点、案例或数据，无法据此评估其分析深度。\n3. **社区反馈缺失**：0 条评论、3 分热度，说明尚未形成有效讨论，缺乏可交叉验证的观点。\n\n## 质量评分与理由\n\n由于给定信息中不存在文章正文，无法判断其论证质量、数据来源与结论可靠性。作为知识库条目，其可引用价值有限：标题提出了有价值的问题，但内容本身未提供任何可分析的技术细节。综合信息完整度、可验证性与讨论热度，评分偏低。\n\n## 结论\n\n该条目适合作为“AI 对 IT 外包行业影响”这一话题的线索记录，但若要形成知识库内容，需补充原文正文、关键论点与数据后再行评估。\n\n## 质量评分\n\n2/10 — 仅有标题和外链，无正文、数据或评论，信息量与可验证性极低。",
+  "tags": [
+    "llm",
+    "coding-agent"
+  ],
+  "status": "analyzed",
+  "source_item_id": "50688997",
+  "collected_at": "2026-11-30T00:37:58+08:00",
+  "analyzed_at": "2026-11-30T00:40:42+08:00",
+  "model": "deepseek-flash",
+  "prompt_version": "pipeline-v1",
+  "author": "vlado6",
+  "score": 3
+}
