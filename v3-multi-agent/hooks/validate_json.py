@@ -315,7 +315,9 @@ def _validate_legacy_entry(entry: dict[str, Any], errors: list[str]) -> None:
 
     tags = entry.get("tags")
     if isinstance(tags, list) and len(tags) < MIN_LEGACY_TAGS:
-        errors.append(f"字段 'tags' 至少需要 {MIN_LEGACY_TAGS} 个标签，实际 {len(tags)} 个")
+        errors.append(
+            f"字段 'tags' 至少需要 {MIN_LEGACY_TAGS} 个标签，实际 {len(tags)} 个"
+        )
 
     score = entry.get("score")
     if score is not None:
@@ -326,8 +328,7 @@ def _validate_legacy_entry(entry: dict[str, Any], errors: list[str]) -> None:
             )
         elif not MIN_LEGACY_SCORE <= score <= MAX_LEGACY_SCORE:
             errors.append(
-                f"字段 'score' 超出范围 {MIN_LEGACY_SCORE}-"
-                f"{MAX_LEGACY_SCORE}: {score}"
+                f"字段 'score' 超出范围 {MIN_LEGACY_SCORE}-{MAX_LEGACY_SCORE}: {score}"
             )
 
     audience = entry.get("audience")
@@ -419,14 +420,18 @@ def _validate_repo_text_fields(entry: dict[str, Any], errors: list[str]) -> None
                 f"实际 {len(content)} 字"
             )
     elif "content" in entry:
-        errors.append(f"字段 'content' 类型错误: 期望 str，实际 {type(content).__name__}")
+        errors.append(
+            f"字段 'content' 类型错误: 期望 str，实际 {type(content).__name__}"
+        )
 
     for field in REPO_TEXT_FIELDS:
         value = entry.get(field)
         if value is None:
             continue
         if not isinstance(value, str):
-            errors.append(f"字段 {field!r} 类型错误: 期望 str，实际 {type(value).__name__}")
+            errors.append(
+                f"字段 {field!r} 类型错误: 期望 str，实际 {type(value).__name__}"
+            )
         elif not value.strip():
             errors.append(f"字段 {field!r} 不能为空")
 
@@ -450,7 +455,9 @@ def _validate_repo_tags(entry: dict[str, Any], errors: list[str]) -> None:
     string_tags: list[str] = []
     for index, tag in enumerate(tags):
         if not isinstance(tag, str):
-            errors.append(f"字段 'tags[{index}]' 类型错误: 期望 str，实际 {type(tag).__name__}")
+            errors.append(
+                f"字段 'tags[{index}]' 类型错误: 期望 str，实际 {type(tag).__name__}"
+            )
             continue
         string_tags.append(tag)
         if TAG_PATTERN.fullmatch(tag) is None:
@@ -478,7 +485,9 @@ def _validate_repo_timestamps(entry: dict[str, Any], errors: list[str]) -> None:
         if value is None:
             continue
         if not isinstance(value, str):
-            errors.append(f"字段 {field!r} 类型错误: 期望 str，实际 {type(value).__name__}")
+            errors.append(
+                f"字段 {field!r} 类型错误: 期望 str，实际 {type(value).__name__}"
+            )
         elif not _is_valid_datetime(value):
             errors.append(f"字段 {field!r} 不是合法的 ISO 8601 时间: {value!r}")
 
@@ -497,7 +506,9 @@ def _validate_repo_channels(
         return
     channels = entry["channels"]
     if not isinstance(channels, list):
-        errors.append(f"字段 'channels' 类型错误: 期望 list，实际 {type(channels).__name__}")
+        errors.append(
+            f"字段 'channels' 类型错误: 期望 list，实际 {type(channels).__name__}"
+        )
         return
     if status == "published" and not channels:
         errors.append("published 条目的 'channels' 不能为空")
@@ -532,8 +543,7 @@ def _validate_repo_deliveries(
     deliveries = entry["deliveries"]
     if not isinstance(deliveries, dict):
         errors.append(
-            "字段 'deliveries' 类型错误: 期望 object，"
-            f"实际 {type(deliveries).__name__}"
+            f"字段 'deliveries' 类型错误: 期望 object，实际 {type(deliveries).__name__}"
         )
         return
 
@@ -555,8 +565,7 @@ def _validate_repo_deliveries(
             errors.append(f"字段 'deliveries.{channel}' 缺少 'status'")
         elif delivery["status"] not in DELIVERY_STATUSES:
             errors.append(
-                f"字段 'deliveries.{channel}.status' 取值非法: "
-                f"{delivery['status']!r}"
+                f"字段 'deliveries.{channel}.status' 取值非法: {delivery['status']!r}"
             )
         for field in ("message_id", "error"):
             value = delivery.get(field)
@@ -586,7 +595,9 @@ def _validate_repo_score(entry: dict[str, Any], errors: list[str]) -> None:
     if score is None:
         return
     if isinstance(score, bool) or not isinstance(score, (int, float)):
-        errors.append(f"字段 'score' 类型错误: 期望非负整数，实际 {type(score).__name__}")
+        errors.append(
+            f"字段 'score' 类型错误: 期望非负整数，实际 {type(score).__name__}"
+        )
     elif not float(score).is_integer():
         errors.append(f"字段 'score' 必须为整数: {score}")
     elif score < 0:
@@ -721,8 +732,7 @@ def validate_file(path: Path, profile: str = "auto") -> tuple[str, list[str]]:
         data = json.loads(text)
     except json.JSONDecodeError as exc:
         return "unknown", [
-            f"{path}: JSON 解析失败: 第 {exc.lineno} 行第 {exc.colno} 列: "
-            f"{exc.msg}"
+            f"{path}: JSON 解析失败: 第 {exc.lineno} 行第 {exc.colno} 列: {exc.msg}"
         ]
 
     resolved, errors = validate_entry(data, profile)

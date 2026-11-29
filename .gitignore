@@ -16,8 +16,8 @@ __pycache__/
 htmlcov/
 
 # 可重建索引（由 knowledge/articles 重建）
-knowledge/index.sqlite
-knowledge/index.sqlite-*
+**/knowledge/index.sqlite
+**/knowledge/index.sqlite-*
 
 # OpenCode
 .opencode/node_modules/

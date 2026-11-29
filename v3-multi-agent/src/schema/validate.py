@@ -12,8 +12,9 @@ import argparse
 import json
 import logging
 import sys
+from collections.abc import Iterable, Mapping
 from pathlib import Path
-from typing import Any, Iterable, Mapping
+from typing import Any
 
 import yaml
 from jsonschema import Draft202012Validator, FormatChecker
@@ -122,7 +123,8 @@ def _business_errors(entry: Mapping[str, Any]) -> list[str]:
         expected_prefix = _ID_PREFIX_BY_SOURCE.get(source)
         if expected_prefix and prefix != expected_prefix:
             messages.append(
-                f"id 前缀 {prefix!r} 与 source {source!r} 不匹配，期望 {expected_prefix!r}"
+                f"id 前缀 {prefix!r} 与 source {source!r} 不匹配，"
+                f"期望 {expected_prefix!r}"
             )
         if suffix != source_item_id:
             messages.append(
@@ -139,11 +141,14 @@ def _business_errors(entry: Mapping[str, Any]) -> list[str]:
         channels = [str(ch) for ch in entry.get("channels", [])]
         deliveries = entry.get("deliveries", {}) or {}
         for channel in channels:
-            delivery = deliveries.get(channel) if isinstance(deliveries, Mapping) else None
+            delivery = (
+                deliveries.get(channel) if isinstance(deliveries, Mapping) else None
+            )
             status = delivery.get("status") if isinstance(delivery, Mapping) else None
             if status != "success":
                 messages.append(
-                    f"published 条目渠道 {channel!r} 的分发状态须为 success，实际 {status!r}"
+                    f"published 条目渠道 {channel!r} 的分发状态须为 success，"
+                    f"实际 {status!r}"
                 )
     return messages
 

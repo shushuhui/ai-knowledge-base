@@ -193,6 +193,7 @@ def revise_node(state: KBState) -> dict[str, Any]:
             prompt,
             system=_REVISE_SYSTEM_PROMPT,
             temperature=_TEMPERATURE,
+            node_name="revise",
         )
     except (LLMError, ValueError, OSError) as exc:
         logger.warning("[Reviser] LLM 修正失败，保留原分析：%s", exc)

@@ -17,6 +17,9 @@ jobs:
   collect:
     name: Collect, validate and commit
     runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: v3-multi-agent
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
@@ -28,7 +31,7 @@ jobs:
         with:
           python-version: "3.12"
           cache: pip
-          cache-dependency-path: pyproject.toml
+          cache-dependency-path: v3-multi-agent/pyproject.toml
 
       - name: Install dependencies
         run: pip install -e .

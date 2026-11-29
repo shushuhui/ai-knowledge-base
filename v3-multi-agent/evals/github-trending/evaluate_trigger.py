@@ -20,9 +20,10 @@ import logging
 import os
 import re
 import sys
+from collections.abc import Callable
 from dataclasses import dataclass
 from pathlib import Path
-from typing import Any, Callable
+from typing import Any
 
 import httpx
 import yaml
@@ -178,9 +179,7 @@ def load_cases(path: Path) -> list[Case]:
             raise ValueError(f"重复 id: {case_id}")
         seen.add(case_id)
         note = raw.get("note", "")
-        cases.append(
-            Case(case_id, prompt.strip(), should_trigger, str(note))
-        )
+        cases.append(Case(case_id, prompt.strip(), should_trigger, str(note)))
     return cases
 
 
@@ -296,11 +295,7 @@ def compute_metrics(predictions: list[Prediction]) -> dict[str, Any]:
     tn = total - tp - fp - fn
     precision = tp / (tp + fp) if tp + fp else 0.0
     recall = tp / (tp + fn) if tp + fn else 0.0
-    f1 = (
-        2 * precision * recall / (precision + recall)
-        if precision + recall
-        else 0.0
-    )
+    f1 = 2 * precision * recall / (precision + recall) if precision + recall else 0.0
     return {
         "total": total,
         "tp": tp,
@@ -398,12 +393,8 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument("--threshold", type=float, default=DEFAULT_THRESHOLD)
     parser.add_argument("--cases", type=Path, default=DEFAULT_CASES)
     parser.add_argument("--skill", type=Path, default=DEFAULT_SKILL)
-    parser.add_argument(
-        "--json", action="store_true", help="仅输出指标 JSON"
-    )
-    parser.add_argument(
-        "--no-gate", action="store_true", help="低于阈值也返回 0"
-    )
+    parser.add_argument("--json", action="store_true", help="仅输出指标 JSON")
+    parser.add_argument("--no-gate", action="store_true", help="低于阈值也返回 0")
     args = parser.parse_args(argv)
 
     logging.basicConfig(
@@ -431,9 +422,7 @@ def main(argv: list[str] | None = None) -> int:
     if args.judge == "heuristic":
         logger.warning("heuristic 仅为离线冒烟代理，不代表真实模型触发率")
     if not args.no_gate and metrics["accuracy"] < args.threshold:
-        logger.error(
-            "accuracy %.3f 低于阈值 %.3f", metrics["accuracy"], args.threshold
-        )
+        logger.error("accuracy %.3f 低于阈值 %.3f", metrics["accuracy"], args.threshold)
         return 1
     return 0
 

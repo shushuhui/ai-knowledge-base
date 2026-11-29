@@ -1,0 +1,21 @@
+{
+  "generated_at": "2026-11-29T12:26:44+08:00",
+  "budget_yuan": 0.001,
+  "alert_threshold": 0.8,
+  "total_calls": 1,
+  "total_prompt_tokens": 506,
+  "total_completion_tokens": 485,
+  "total_tokens": 991,
+  "total_cost_yuan": 0.001476,
+  "usage_ratio": 1.476,
+  "status": "exceeded",
+  "nodes": {
+    "analyze": {
+      "calls": 1,
+      "prompt_tokens": 506,
+      "completion_tokens": 485,
+      "total_tokens": 991,
+      "cost_yuan": 0.001476
+    }
+  }
+}

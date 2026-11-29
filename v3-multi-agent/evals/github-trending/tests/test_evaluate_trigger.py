@@ -24,8 +24,7 @@ _SPEC.loader.exec_module(evalmod)
 
 _DATASET = Path(__file__).resolve().parent.parent / "trigger_cases.json"
 _SKILL = (
-    Path(__file__).resolve().parents[3]
-    / ".opencode/skills/github-trending/SKILL.md"
+    Path(__file__).resolve().parents[3] / ".opencode/skills/github-trending/SKILL.md"
 )
 
 
@@ -53,7 +52,9 @@ class LoadTest(unittest.TestCase):
 class HeuristicTest(unittest.TestCase):
     def test_positive(self) -> None:
         self.assertTrue(
-            evalmod.heuristic_should_trigger("", "抓一下今天 GitHub trending 的 AI 项目")
+            evalmod.heuristic_should_trigger(
+                "", "抓一下今天 GitHub trending 的 AI 项目"
+            )
         )
 
     def test_negative(self) -> None:

@@ -11,10 +11,10 @@
 .. code-block:: console
 
     # 仅本地结构校验
-    uv run pytest v3-multi-agent/tests/eval_test.py -m "not slow"
+    uv run pytest tests/eval_test.py -m "not slow"
 
     # 全量（包含 LLM 调用）
-    uv run pytest v3-multi-agent/tests/eval_test.py
+    uv run pytest tests/eval_test.py
 """
 
 from __future__ import annotations
@@ -32,7 +32,7 @@ from dotenv import load_dotenv
 
 warnings.filterwarnings("ignore", category=pytest.PytestUnknownMarkWarning)
 
-_REPO_ROOT = Path(__file__).resolve().parents[2]
+_REPO_ROOT = Path(__file__).resolve().parents[1]
 if str(_REPO_ROOT) not in sys.path:
     sys.path.insert(0, str(_REPO_ROOT))
 

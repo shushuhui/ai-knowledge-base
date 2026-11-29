@@ -25,9 +25,10 @@ for _search_path in (_SCRIPT_DIR, _REPO_ROOT):
 from langgraph.graph import END, StateGraph  # noqa: E402
 from langgraph.graph.state import CompiledStateGraph  # noqa: E402
 
+from workflows.analyzer import analyze_node  # noqa: E402
 from workflows.collector import collect_node  # noqa: E402
 from workflows.human_flag import human_flag_node  # noqa: E402
-from workflows.nodes import analyze_node  # noqa: E402
+from workflows.model_client import get_cost_guard  # noqa: E402
 from workflows.organizer import organize_node  # noqa: E402
 from workflows.planner import planner_node  # noqa: E402
 from workflows.reviewer import review_node  # noqa: E402
@@ -40,6 +41,7 @@ _ORGANIZE = "organize"
 _REVISE = "revise"
 _HUMAN_FLAG = "human_flag"
 _RECURSION_LIMIT = 15
+_COST_REPORT_PATH = _REPO_ROOT / "knowledge" / "cost-report.json"
 
 
 def route_after_review(state: KBState) -> str:
@@ -200,6 +202,32 @@ def _initial_state() -> KBState:
     }
 
 
+def _report_cost() -> None:
+    """打印按节点分组的成本报告并写入 ``knowledge/cost-report.json``。
+
+    无论流水线成功或熔断都应在 ``finally`` 中调用，便于事后核对花费。
+    """
+    guard = get_cost_guard()
+    report = guard.get_report()
+    logger.info(
+        "[Cost] 总成本 %.4f / %.2f 元（%.1f%%，%d 次调用）",
+        report["total_cost_yuan"],
+        report["budget_yuan"],
+        report["usage_ratio"] * 100,
+        report["total_calls"],
+    )
+    for node_name, stats in sorted((report.get("nodes") or {}).items()):
+        logger.info(
+            "[Cost] node=%s calls=%d tokens=%d cost=%.4f 元",
+            node_name,
+            stats["calls"],
+            stats["total_tokens"],
+            stats["cost_yuan"],
+        )
+    target = guard.save_report(_COST_REPORT_PATH)
+    logger.info("[Cost] 成本报告已写入 %s", target)
+
+
 def main() -> int:
     """流式执行工作流并记录每个节点的关键输出。
 
@@ -212,6 +240,7 @@ def main() -> int:
         stream=sys.stderr,
         force=True,
     )
+    exit_code = 0
     try:
         app = build_graph()
         for event in app.stream(
@@ -225,9 +254,14 @@ def main() -> int:
                 logger.info("[Graph] %s：%s", node, _summarize_update(node, update))
     except Exception:
         logger.exception("[Graph] 工作流执行失败")
-        return 1
+        exit_code = 1
+    finally:
+        try:
+            _report_cost()
+        except Exception:
+            logger.exception("[Cost] 成本报告生成失败")
     logger.info("[Graph] 工作流执行完成")
-    return 0
+    return exit_code
 
 
 __all__ = ["build_graph"]

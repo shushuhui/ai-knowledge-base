@@ -242,6 +242,7 @@ def review_node(state: KBState) -> dict[str, Any]:
             prompt,
             system=_REVIEW_SYSTEM_PROMPT,
             temperature=_TEMPERATURE,
+            node_name="review",
         )
     except (LLMError, ValueError, OSError) as exc:
         logger.warning("[Reviewer] LLM 调用失败，自动通过：%s", exc)

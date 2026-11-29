@@ -1,7 +1,7 @@
 @echo off
 setlocal EnableExtensions
 
-set "PROJECT_DIR=D:\ai-knowledge-base"
+set "PROJECT_DIR=D:\ai-knowledge-base\v3-multi-agent"
 
 cd /d "%PROJECT_DIR%"
 if errorlevel 1 exit /b 1
