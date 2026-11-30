@@ -1,0 +1,20 @@
+{
+  "id": "gh-1477320002",
+  "title": "memoize48507/topaz-video-ai-local — Topaz Video AI, Topaz Video AI Download Free Windows x64, Topaz Video AI Pro Portable Setup Studio Edition, Topaz Video AI Local",
+  "source": "github_trending",
+  "source_url": "https://github.com/memoize48507/topaz-video-ai-local",
+  "summary": "该仓库标题与简介反复堆叠Topaz Video AI的下载、免费、便携、本地等关键词，Topics含download、free、setup等，疑似以AI名义分发第三方商业软件安装包，未提供任何技术实现",
+  "content": "## 概述\n\n该仓库来自 GitHub Trending，标题为 `memoize48507/topaz-video-ai-local`，简介与标题高度重复，均围绕“Topaz Video AI”的免费下载、Windows x64、Pro 便携版、Studio 版、本地版等关键词展开。仓库 Topics 包括 ai、desktop、download、free、local、portable、pro、setup、studio、topaz，语言标注为 Python。\n\n从现有信息看，仓库并未展示任何模型、算法、训练流程或推理代码的技术说明，内容主体是围绕一款商业视频增强软件的下载与安装关键词堆砌。其命名与描述方式更接近软件分发/引流页面，而非技术项目。\n\n## 技术亮点\n\n1. **关键词覆盖完整**：标题与简介覆盖“免费”“便携”“本地”“Pro/Studio 版”等用户高频搜索词，SEO 意图明显，但未体现任何自研技术。\n2. **本地化定位**：以 local、portable 为卖点，暗示离线运行，但仓库未提供运行环境、依赖或架构说明，无法验证其技术可行性。\n3. **语言标注为 Python**：仅此一项与开发相关，但无代码结构、模块或文档佐证，技术含量无法评估。\n\n## 质量评分与理由\n\n**评分：2/10**\n\n理由：该仓库缺乏可验证的技术内容，无文档、无架构说明、无示例，标题与简介为重复的关键词堆叠，且涉及分发第三方商业软件的“免费下载”，存在版权与安全风险。作为技术知识库条目，其信息价值极低，不建议作为技术参考引用。\n\n## 风险提示\n\n此类仓库常伴随捆绑安装、恶意脚本或盗版分发风险，使用者应通过官方渠道获取软件，避免从不明来源下载可执行文件。",
+  "tags": [
+    "tooling",
+    "open-source"
+  ],
+  "status": "analyzed",
+  "source_item_id": "1477320002",
+  "collected_at": "2026-12-01T04:38:26+08:00",
+  "analyzed_at": "2026-12-01T04:39:36+08:00",
+  "model": "deepseek-flash",
+  "prompt_version": "pipeline-v1",
+  "author": "memoize48507",
+  "score": 241
+}

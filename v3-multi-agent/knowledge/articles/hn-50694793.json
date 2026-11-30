@@ -1,0 +1,20 @@
+{
+  "id": "hn-50694793",
+  "title": "Reflections on training a 1B LLM on 100B tokens from scratch",
+  "source": "hacker_news",
+  "source_url": "https://www.marginalintelligence.com/posts/malama-model",
+  "summary": "作者回顾从零训练一个10亿参数LLM、使用1000亿token的经验，属于训练实践类分享，HN热度较低。",
+  "content": "## 概述\n\n本文来自 Hacker News，标题为《Reflections on training a 1B LLM on 100B tokens from scratch》，作者 jakobfrick，原文发布在 marginalintelligence.com。从标题与简介看，内容是对一次从零开始、以约 1000 亿 token 训练 10 亿参数规模大语言模型的过程回顾与经验总结，属于 LLM 训练实践类文章。当前 HN 热度为 3 分、1 条评论，讨论度较低。\n\n## 技术亮点\n\n1. **从零训练 1B 模型**：文章聚焦于不依赖现成基座、自行完成 1B 参数模型训练的全流程，这类中等规模从零训练经验对资源有限的团队具有参考价值。\n\n2. **100B token 数据规模**：以约 1000 亿 token 的语料规模训练 1B 模型，涉及数据配比、训练稳定性与算力预算等工程取舍，是文章的核心实践背景。\n\n3. **经验反思型内容**：标题强调“Reflections”，预期包含训练过程中的问题、决策与教训总结，而非单纯的结果发布。\n\n## 质量评分与理由\n\n质量评分：5/10。\n\n理由：文章主题（从零训练 1B LLM）具有明确的工程参考价值，作者身份与来源可追溯；但给定信息仅有标题与简介，缺少具体方法、数据、评测结果等细节，且 HN 热度仅 3 分、评论 1 条，社区验证信号很弱。因此只能给出中等评分，需阅读原文后才能进一步判断其技术深度与可复现性。\n\n## 说明\n\n以上分析仅基于提供的标题、简介与热度信息，未对原文内容做任何推断性补充。",
+  "tags": [
+    "llm",
+    "training"
+  ],
+  "status": "analyzed",
+  "source_item_id": "50694793",
+  "collected_at": "2026-12-01T04:38:26+08:00",
+  "analyzed_at": "2026-12-01T04:40:35+08:00",
+  "model": "deepseek-flash",
+  "prompt_version": "pipeline-v1",
+  "author": "jakobfrick",
+  "score": 3
+}

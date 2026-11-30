@@ -1,0 +1,21 @@
+{
+  "id": "hn-50699217",
+  "title": "I built an LLM where Gemini 4 wrote the initial weights as code",
+  "source": "hacker_news",
+  "source_url": "https://weights-as-code.pages.dev/",
+  "summary": "一篇 Hacker News 热门文章介绍作者构建的 LLM，其初始权重由 Gemini 4 以代码形式生成，引发 422 分、142 条评论讨论。",
+  "content": "## 概述\n\n本文源自 Hacker News 的一篇热门帖子（422 分、142 条评论），标题为《I built an LLM where Gemini 4 wrote the initial weights as code》。作者 umjunsik132 提出一种非常规做法：让 Gemini 4 以代码形式写出 LLM 的初始权重，而非通过传统随机初始化或预训练获得。文章链接指向 weights-as-code.pages.dev，但给定信息仅包含标题、链接与热度数据，未提供正文细节、模型规模、训练流程或评测结果。\n\n## 技术亮点\n\n1. **权重即代码的初始化思路**：将模型初始权重表达为可读、可执行的代码，由大模型生成，挑战了随机初始化与大规模预训练的常规范式，具备概念探索价值。\n2. **LLM 生成 LLM 权重的自举尝试**：用 Gemini 4 直接产出另一模型的初始参数，属于模型自举与元生成方向的实验性尝试，可能为小模型冷启动提供新思路。\n3. **社区关注度高**：422 分与 142 条评论表明该话题在开发者社区引发较强讨论，说明其概念具备传播力与争议性。\n\n## 质量评分与理由\n\n**评分：5/10**\n\n理由：该内容概念新颖、社区热度高，但给定信息仅有标题与链接，缺少方法细节、模型规模、实验数据与可复现性说明，无法验证“Gemini 4 写出初始权重”的实际效果与有效性。作为技术知识条目，其信息完整度不足，故给予中等评分。若原文包含完整实现与评测，评分可上调。\n\n## 局限说明\n\n本分析严格基于给定信息，未对原文未披露的功能、数据或结论进行推断。",
+  "tags": [
+    "llm",
+    "training",
+    "open-source"
+  ],
+  "status": "analyzed",
+  "source_item_id": "50699217",
+  "collected_at": "2026-12-01T04:38:26+08:00",
+  "analyzed_at": "2026-12-01T04:40:03+08:00",
+  "model": "deepseek-flash",
+  "prompt_version": "pipeline-v1",
+  "author": "umjunsik132",
+  "score": 422
+}

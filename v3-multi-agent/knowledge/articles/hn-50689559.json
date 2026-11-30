@@ -1,0 +1,20 @@
+{
+  "id": "hn-50689559",
+  "title": "Jobhose – LLM augmented job aggregator for engineers",
+  "source": "hacker_news",
+  "source_url": "https://jobhose.com/",
+  "summary": "Jobhose 是一个面向工程师的职位聚合器，利用 LLM 增强职位搜索与聚合体验，来自 Hacker News，热度仅 1 分、1 条评论，缺乏技术细节。",
+  "content": "## 概述\n\nJobhose（https://jobhose.com/）是作者 weeco 在 Hacker News 上发布的一个面向工程师的职位聚合器，标题标明其采用 LLM 增强（LLM augmented）。该条目在 Hacker News 上仅获得 1 分、1 条评论，属于低热度提交。给定信息仅包含标题、URL、作者与热度数据，未提供架构说明、模型选型、数据来源或评测结果，因此以下分析只能基于标题与定位进行有限推断。\n\n## 技术亮点\n\n1. **LLM 增强的职位聚合**：标题明确将 LLM 作为增强手段引入职位聚合流程，可能用于职位描述理解、匹配或摘要，但具体实现方式未在给定信息中披露。\n2. **面向工程师的垂直定位**：产品聚焦工程师求职场景，属于垂直领域应用，而非通用招聘平台。\n3. **HN 社区发布**：以 Hacker News 作为发布渠道，目标受众为技术从业者，但当前热度极低，尚未形成社区讨论。\n\n## 质量评分与理由\n\n给定信息极度有限：仅有标题、URL、作者和热度数据，没有技术文档、代码仓库、模型细节或用户反馈。无法验证其 LLM 增强的具体机制，也无法评估效果。热度 1 分、1 条评论说明社区关注度很低。基于现有事实，该内容更接近产品链接而非可分析的技术文章，因此评分偏低。\n\n## 结论\n\n若需进一步评估，应访问站点本身或查找作者的技术说明；当前信息不足以支撑深入的技术判断。\n\n## 质量评分\n\n3/10 — 仅有标题与链接，缺少技术细节和评测数据，HN 热度仅 1 分，可分析信息非常有限。",
+  "tags": [
+    "llm",
+    "tooling"
+  ],
+  "status": "analyzed",
+  "source_item_id": "50689559",
+  "collected_at": "2026-12-01T04:38:26+08:00",
+  "analyzed_at": "2026-12-01T04:41:19+08:00",
+  "model": "deepseek-flash",
+  "prompt_version": "pipeline-v1",
+  "author": "weeco",
+  "score": 1
+}
