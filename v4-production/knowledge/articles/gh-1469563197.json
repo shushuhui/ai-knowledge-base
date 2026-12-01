@@ -1,0 +1,21 @@
+{
+  "id": "gh-1469563197",
+  "title": "brainintelli/BioSignal-Guided-LLM-Reinforcement-Learning — Biosignal-guided reinforcement learning for LLM agents: offline organoid neural recordings as policy inputs in a Godot survival game, with paired evaluation.",
+  "source": "github_trending",
+  "source_url": "https://github.com/brainintelli/BioSignal-Guided-LLM-Reinforcement-Learning",
+  "summary": "该项目将离线类器官神经记录作为LLM智能体的策略输入，在Godot生存游戏中实现生物信号引导的强化学习，并提供配对评估。",
+  "content": "## 概述\n\n该项目（brainintelli/BioSignal-Guided-LLM-Reinforcement-Learning）探索将离线类器官神经记录（organoid neural recordings）作为策略输入，驱动LLM智能体在Godot生存游戏中进行强化学习。项目以Python为主要语言，涉及生物信号、电生理、微电极阵列、神经信号等主题，并包含配对评估（paired evaluation）设计。\n\n## 技术亮点\n\n1. **生物信号作为策略输入**：将离线采集的类器官神经记录接入LLM智能体的决策流程，使生物信号成为强化学习策略的输入来源，而非仅依赖文本或环境状态。\n\n2. **游戏环境中的智能体实验**：以Godot生存游戏作为交互环境，为LLM智能体提供可执行的强化学习场景，便于观察策略在连续决策中的表现。\n\n3. **配对评估设计**：项目强调paired evaluation，即通过配对方式对比不同条件下的智能体表现，有助于控制变量、提升评估的可比性。\n\n## 质量评分与理由\n\n该项目选题新颖，将类器官神经信号与LLM智能体强化学习结合，并配有游戏环境与配对评估，具备一定的实验设计意识。但基于给定信息，项目缺少具体实验数据、基线对比结果与可复现细节的说明，评估结论的支撑力度有限；同时生物信号与LLM策略输入之间的映射方式未在简介中展开。综合来看，项目概念探索性强，工程与评估完整度尚待补充，因此评为6分。\n\n## 适用场景\n\n适合关注LLM智能体、强化学习环境构建、生物信号接口与评估方法的研究者参考，尤其适合作为跨学科实验设计的起点。\n\n## 质量评分\n\n6/10 — 项目将类器官神经记录与LLM智能体强化学习结合并设计配对评估，概念新颖，但给定信息中缺少实验数据与基线对比细节。",
+  "tags": [
+    "agent",
+    "llm",
+    "evaluation"
+  ],
+  "status": "analyzed",
+  "source_item_id": "1469563197",
+  "collected_at": "2026-11-27T22:08:41+08:00",
+  "analyzed_at": "2026-11-27T22:09:14+08:00",
+  "model": "deepseek-flash",
+  "prompt_version": "pipeline-v1",
+  "author": "brainintelli",
+  "score": 188
+}

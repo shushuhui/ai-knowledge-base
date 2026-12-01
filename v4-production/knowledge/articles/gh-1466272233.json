@@ -1,0 +1,23 @@
+{
+  "id": "gh-1466272233",
+  "title": "w01fb0ss/PiBot — Open-source, local-first AI agent team for your desktop: multi-agent group chats, computer use, browser, MCP, routines and approvals. macOS, Windows, Linux + Android. Built on pi.",
+  "source": "github_trending",
+  "source_url": "https://github.com/w01fb0ss/PiBot",
+  "summary": "PiBot 是开源、本地优先的桌面 AI 智能体团队，支持多智能体群聊、计算机操作、浏览器、MCP、例程与审批，覆盖 macOS、Windows、Linux 及 Android，基于 pi 构建，使用",
+  "content": "## 概述\n\nPiBot（w01fb0ss/PiBot）是一个开源、本地优先（local-first）的桌面 AI 智能体团队项目，使用 TypeScript 开发，在 GitHub Trending 上获得约 667 热度。根据项目简介，它面向桌面场景提供多智能体协作能力，并支持 macOS、Windows、Linux 与 Android 多平台。项目基于 pi 构建，Topics 涵盖 agent、ai-agents、computer-use、coding-agent、desktop-app 等方向。\n\n## 技术亮点\n\n1. **多智能体群聊协作**：项目定位为“AI agent team”，强调多个智能体以群聊方式协同工作，而非单一助手模式，这为复杂任务的分工与协作提供了组织形态。\n\n2. **计算机操作与浏览器能力**：简介明确列出 computer use 与 browser，意味着智能体可操作桌面环境与浏览器，扩展了自动化任务的执行边界；同时集成 MCP（Model Context Protocol），便于接入外部工具与上下文。\n\n3. **例程、审批与本地优先**：项目提供 routines（例程）与 approvals（审批）机制，在自动化执行中引入人工确认环节；local-first 定位则强调数据与运行在本地完成，覆盖桌面与 Android 多端。\n\n## 质量评分与理由\n\n**评分：6/10**\n\n理由：项目概念完整，覆盖多智能体、computer use、MCP、审批等当前热点能力，且跨平台、开源、使用 TypeScript，具备一定工程吸引力；但给定信息仅为仓库简介与 Topics，缺少架构文档、性能数据、测试与安全机制的实证材料，无法验证其实际完成度与稳定性。因此给予中等偏上的评分，待更多技术细节披露后可进一步评估。\n\n## 适用场景\n\n适合关注桌面自动化、多智能体编排与本地优先 AI 助手的开发者参考，尤其对需要人工审批介入的自动化流程有潜在价值。",
+  "tags": [
+    "agent",
+    "orchestration",
+    "tooling",
+    "open-source",
+    "mcp"
+  ],
+  "status": "analyzed",
+  "source_item_id": "1466272233",
+  "collected_at": "2026-11-27T22:08:41+08:00",
+  "analyzed_at": "2026-11-27T22:09:05+08:00",
+  "model": "deepseek-flash",
+  "prompt_version": "pipeline-v1",
+  "author": "w01fb0ss",
+  "score": 667
+}

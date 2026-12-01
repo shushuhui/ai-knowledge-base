@@ -1,0 +1,20 @@
+{
+  "id": "gh-1473609449",
+  "title": "SenpaiSpide664/ai-visual-prompt-cookbook — AI Visual Prompt Cookbook: Reusable JSON Style Prompts for Consistent Image Generation",
+  "source": "github_trending",
+  "source_url": "https://github.com/SenpaiSpide664/ai-visual-prompt-cookbook",
+  "summary": "该项目提供可复用的 JSON 风格提示词，用于在图像生成中获得一致的视觉风格，属于提示词工程资源集合。",
+  "content": "## 概述\n\n`SenpaiSpide664/ai-visual-prompt-cookbook` 是一个面向 AI 图像生成的提示词资源库，核心思路是把视觉风格封装为可复用的 JSON 提示词，以便在不同生成场景中保持风格一致性。项目以 HTML 为主要语言，Topics 涵盖 ai-prompts、image-generation、json、gemini、gpt-image 等，热度约 208。\n\n## 技术亮点\n\n1. **JSON 化提示词结构**：将风格描述组织为结构化 JSON，便于复用、组合与版本管理，相比自由文本提示词更利于保持输出一致性。\n2. **风格一致性导向**：项目定位明确指向“consistent image generation”，适合需要统一视觉语言的批量出图场景。\n3. **多模型适配意图**：Topics 中同时出现 gemini 与 gpt-image，表明其提示词设计考虑跨图像生成模型的通用性。\n\n## 质量评分与理由\n\n评分：6/10。\n\n理由：项目主题清晰、结构化提示词思路有实用价值，且以 HTML 形式呈现便于浏览；但给定信息中未提供具体提示词样例、评测数据或使用文档细节，技术深度与可验证性有限，因此评为中等偏上。\n\n## 适用场景\n\n适合设计师与提示词工程师参考其 JSON 组织方式，用于建立自有风格库；若需评估实际效果，仍需结合具体生成模型进行测试。",
+  "tags": [
+    "prompt-engineering",
+    "llm"
+  ],
+  "status": "analyzed",
+  "source_item_id": "1473609449",
+  "collected_at": "2026-11-29T00:29:37+08:00",
+  "analyzed_at": "2026-11-29T00:30:20+08:00",
+  "model": "deepseek-flash",
+  "prompt_version": "pipeline-v1",
+  "author": "SenpaiSpide664",
+  "score": 208
+}

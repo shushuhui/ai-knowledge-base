@@ -1,0 +1,17 @@
+{
+  "id": "gh-1103012935",
+  "title": "openclaw/openclaw — 跨平台开源个人 AI 助手，状态与凭证留在本地，网关接入 20+ 聊天渠道",
+  "source": "github_trending",
+  "source_url": "https://github.com/openclaw/openclaw",
+  "summary": "跨平台开源个人 AI 助手，状态与凭证留在本地，网关接入 20+ 聊天渠道。",
+  "content": "## 概述\n\nopenclaw 是一个跨平台的开源个人 AI 助手，强调把任务真正执行落地，同时支持自托管以掌控个人数据。状态、记忆与凭证都留在自有硬件上，模型与 Agent 运行时则以插件形式可替换。\n\n## 亮点\n\n- **单一 Gateway 承载一切**：会话、工具、事件与渠道连接集中在一个网关进程中，可单机自托管，也可多人共享。\n- **本地优先**：状态、记忆与凭证保存在自有硬件，不默认外流。\n- **渠道与平台覆盖广**：官方称支持 Discord、iMessage、Slack、Telegram、WhatsApp 等 20+ 渠道，以及五大桌面/移动平台。\n- **可插拔运行时**：模型与 Agent 运行时以插件形式替换，便于按需切换供应商。\n\n## 评分与理由\n\nGitHub 热度 395268 stars，分析质量评分 9/10。属平台级影响力：跨端跨渠道的本地优先个人 Agent，且具备基金会治理与明确的架构论证，有改变个人 Agent 部署方式的证据。\n\n## 适用场景与建议\n\n适合重视数据主权、希望把个人 Agent 接入多个聊天渠道的个人与小团队。建议先以单机自托管方式验证渠道连接与插件替换，再评估多人共享模式下的权限与凭证隔离。",
+  "tags": ["agent", "orchestration", "open-source", "tooling"],
+  "status": "analyzed",
+  "author": "openclaw",
+  "score": 395268,
+  "source_item_id": "1103012935",
+  "collected_at": "2026-11-26T20:06:57+08:00",
+  "analyzed_at": "2026-11-26T20:40:52+08:00",
+  "model": "deepseek-chat",
+  "prompt_version": "v1"
+}

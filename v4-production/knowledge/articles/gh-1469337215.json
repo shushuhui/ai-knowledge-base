@@ -1,0 +1,24 @@
+{
+  "id": "gh-1469337215",
+  "title": "ThaoYou30020/llm-router-free — One API key, 15+ free providers, automatic fallback. The free-tier router for LLMs. | llm router free fallback proxy openai-compatible | Portable x64 prebuilt for Windows",
+  "source": "github_trending",
+  "source_url": "https://github.com/ThaoYou30020/llm-router-free",
+  "summary": "该项目是一个面向LLM的免费路由代理，提供单一API密钥接入15家以上免费提供商，支持自动故障回退，兼容OpenAI接口，并以C++实现、提供Windows x64便携预编译版本。",
+  "content": "## 概述\n\n`llm-router-free` 是一个 LLM 路由代理项目，核心定位是“免费层路由器”：用户只需持有一个 API key，即可通过它接入 15 家以上的免费 LLM 提供商，并在某个提供商不可用时自动回退（fallback）到其他可用渠道。项目对外暴露 OpenAI 兼容接口，便于已有基于 OpenAI SDK 的应用直接切换接入点。实现语言为 C++，并提供 Windows x64 便携预编译版本，降低部署门槛。\n\n## 技术亮点\n\n1. **多提供商聚合与自动回退**：项目将 15+ 免费提供商的调用统一到一个入口，当主渠道失败或不可用时自动切换，提升免费层调用的可用性。\n2. **OpenAI 兼容接口**：以 OpenAI 兼容的代理形式对外提供服务，使现有工具链和客户端无需大幅改造即可接入，减少迁移成本。\n3. **便携式预编译分发**：以 C++ 实现并提供 Windows x64 便携预编译包，用户无需自行编译即可运行，适合个人开发者快速试用。\n\n## 质量评分与理由\n\n从给定信息看，项目主题明确、定位清晰，覆盖了多提供商聚合、自动回退、OpenAI 兼容与便携分发等实用特性，对希望低成本试用多家免费 LLM 的开发者有一定吸引力。但当前可见信息主要为标题与简介层面的功能描述，缺少关于路由策略细节、失败判定逻辑、提供商清单、限流处理、安全与密钥管理等关键实现信息的说明；热度为 61，社区验证程度有限；也未提供基准测试或量化评估数据。因此综合评估为中等偏上但证据有限，给出 6 分。\n\n## 适用场景\n\n适合个人开发者或小型项目在原型阶段以较低成本接入多家免费 LLM 服务，并借助自动回退提升调用稳定性；对于生产级关键业务，仍需进一步核实其可靠性、安全性与维护活跃度。\n\n## 质量评分\n\n6/10 — 项目定位清晰且具备多提供商聚合、自动回退与OpenAI兼容等实用特性，但给定信息缺少实现细节、提供商清单与量化评估，热度仅61，验证程度有限。",
+  "tags": [
+    "llm",
+    "framework",
+    "open-source",
+    "inference",
+    "tooling"
+  ],
+  "status": "discarded",
+  "source_item_id": "1469337215",
+  "collected_at": "2026-11-28T09:59:33+08:00",
+  "analyzed_at": "2026-11-28T10:01:15+08:00",
+  "model": "deepseek-flash",
+  "prompt_version": "pipeline-v1",
+  "author": "ThaoYou30020",
+  "score": 61,
+  "discard_reason": "spam 治理 2026-12-01：刷榜垃圾内容（coregold-usdt-vcc / llm-router / session-rotator / 论文代写·面试作弊特征）"
+}

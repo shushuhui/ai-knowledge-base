@@ -1,0 +1,21 @@
+{
+  "id": "hn-50669827",
+  "title": "Show HN: CostPerToken – Rank LLM API providers by your monthly bill",
+  "source": "hacker_news",
+  "source_url": "https://costpertoken.vercel.app",
+  "summary": "CostPerToken 是一个按用户月度账单对 LLM API 提供商进行排名的 Show HN 工具，来自 Hacker News，热度仅 2 分、无评论，信息有限。",
+  "content": "## 概述\n\nCostPerToken 是作者 UkatoSpeaks 在 Hacker News 的 Show HN 板块发布的一个 Web 工具（https://costpertoken.vercel.app），其定位是按用户的月度账单对 LLM API 提供商进行排名。该条目在 Hacker News 上仅获得 2 分、0 条评论，提供的简介也只有 Article URL 与 Comments URL，没有更多关于实现方式、数据来源、支持模型范围或计费口径的说明。\n\n## 技术亮点\n\n1. **以实际账单为排序维度**：标题强调“by your monthly bill”，即排名依据是用户自身的月度支出，而非单纯的每 token 单价，这有助于把价格比较落到真实使用成本上。\n2. **面向 LLM API 提供商横向对比**：工具聚焦于多家 LLM API 提供商之间的成本比较，属于 LLM 选型与成本管理场景的辅助工具。\n3. **轻量 Web 形态**：以 Vercel 部署的独立网页形式提供，访问门槛低，但给定信息未披露其数据更新机制与计算逻辑。\n\n## 质量评分与理由\n\n**评分：4/10**\n\n理由：该内容仅有标题和一句简介，缺少对数据来源、计费模型、支持提供商列表、计算方法和用户输入方式的具体说明；Hacker News 热度仅 2 分且无评论，缺乏社区验证与讨论。作为工具线索具有一定实用指向（LLM API 成本对比），但可核实的技术信息非常有限，无法支撑更深入的技术评估。\n\n## 局限说明\n\n以上分析仅基于给定的标题、简介与热度数据，未对站点实际功能进行验证，不构成对其准确性或可用性的判断。",
+  "tags": [
+    "llm",
+    "tooling",
+    "evaluation"
+  ],
+  "status": "analyzed",
+  "source_item_id": "50669827",
+  "collected_at": "2026-11-30T00:37:58+08:00",
+  "analyzed_at": "2026-11-30T00:40:46+08:00",
+  "model": "deepseek-flash",
+  "prompt_version": "pipeline-v1",
+  "author": "UkatoSpeaks",
+  "score": 2
+}

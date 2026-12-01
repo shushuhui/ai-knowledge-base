@@ -1,0 +1,17 @@
+{
+  "id": "gh-626805178",
+  "title": "langgenius/dify — 可视化构建 Agent 工作流与 RAG 流水线的协作平台，支持云端与自托管",
+  "source": "github_trending",
+  "source_url": "https://github.com/langgenius/dify",
+  "summary": "可视化构建 Agent 工作流与 RAG 流水线的协作平台，支持云端与自托管。",
+  "content": "## 概述\n\nDify 是一个构建 Agentic 工作流与 RAG 流水线的协作平台，支持多种模型与工具，可云端部署或自托管。它以可视化编排为核心，把 Agent 与检索管线搭建成可协作维护的工程资产。\n\n## 亮点\n\n- **可视化编排**：以可视化方式搭建 Agentic 工作流与 RAG 管线。\n- **模型与工具扩展**：支持多模型接入与 MCP 等工具扩展。\n- **部署灵活**：提供云端与 Docker 自托管两种部署方式。\n\n## 评分与理由\n\nGitHub 热度 161938 stars，分析质量评分 7/10。成熟度高、工程可用性强，是常见的 LLMOps 平台选择；但同赛道竞品密集，本期没有新范式贡献。\n\n## 适用场景与建议\n\n适合需要让产品、运营与工程协作搭建 Agent 与 RAG 应用的团队，也适合对数据驻留有要求、倾向自托管的组织。建议先明确工作流复杂度边界，再评估可视化编排与代码化扩展之间的分工。",
+  "tags": ["agent", "rag", "orchestration", "framework"],
+  "status": "analyzed",
+  "author": "langgenius",
+  "score": 161938,
+  "source_item_id": "626805178",
+  "collected_at": "2026-11-26T20:06:57+08:00",
+  "analyzed_at": "2026-11-26T20:40:52+08:00",
+  "model": "deepseek-chat",
+  "prompt_version": "v1"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "hn-50677822",
+  "title": "The AI-designed USB-C LTE Modem is built, and it makes calls",
+  "source": "hacker_news",
+  "source_url": "https://koppar.ai/blog/lte-modem-bring-up/",
+  "summary": "介绍一款由AI设计并完成硬件调试的USB-C LTE调制解调器，已成功构建并能拨打电话，文章记录其bring-up过程。",
+  "content": "## 概述\n\n本文来自 koppar.ai 博客，标题为《The AI-designed USB-C LTE Modem is built, and it makes calls》，在 Hacker News 上获得 41 分、25 条评论。文章记录了一款由 AI 参与设计的 USB-C LTE 调制解调器从设计到硬件 bring-up（上电调试）的完整过程，最终设备成功构建并实现了拨打电话功能。\n\n## 技术亮点\n\n1. **AI 参与硬件设计**：标题强调该 LTE 调制解调器为“AI-designed”，即 AI 在硬件设计环节中扮演了角色，而非仅用于软件或文案生成，这体现了 AI 向硬件工程领域延伸的尝试。\n\n2. **USB-C 形态的 LTE 调制解调器**：设备采用 USB-C 接口形态，属于紧凑型蜂窝通信硬件，bring-up 涉及电源、射频、基带与主机通信等多环节调试。\n\n3. **端到端功能验证**：文章的核心成果是设备不仅被构建出来，还成功完成了拨打电话这一端到端功能验证，说明调制解调器的射频与协议栈链路已基本打通。\n\n## 质量评分与理由\n\n**评分：6/10**\n\n理由：该内容展示了一个具体且可验证的硬件工程成果（AI 设计 + 实际拨通电话），对关注 AI 辅助硬件设计与嵌入式开发的读者有参考价值；但给定信息仅为标题与简介，缺少设计细节、AI 参与程度、调试难点等技术深度内容，且热度中等（41 分），因此评为中等偏上水平。\n\n## 适用人群\n\n适合对 AI 辅助硬件设计、嵌入式系统、蜂窝通信模块开发感兴趣的工程师与爱好者阅读原文以获取 bring-up 细节。",
+  "tags": [
+    "llm",
+    "tooling",
+    "open-source"
+  ],
+  "status": "analyzed",
+  "source_item_id": "50677822",
+  "collected_at": "2026-11-29T00:29:37+08:00",
+  "analyzed_at": "2026-11-29T00:31:18+08:00",
+  "model": "deepseek-flash",
+  "prompt_version": "pipeline-v1",
+  "author": "abijahkaj",
+  "score": 41
+}

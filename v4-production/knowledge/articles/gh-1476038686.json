@@ -1,0 +1,22 @@
+{
+  "id": "gh-1476038686",
+  "title": "Oathbreaker-AI/oathburn — Automatic abliteration and refusal removal for LLMs. A maintained fork of Heretic, by Oathbreaker.",
+  "source": "github_trending",
+  "source_url": "https://github.com/Oathbreaker-AI/oathburn",
+  "summary": "Oathburn 是 Heretic 的维护分支，用 Python 实现 LLM 自动 abliteration 与拒绝行为移除，主题涉及 abliteration、refusal-removal 和",
+  "content": "## 概述\n\nOathburn（仓库 Oathbreaker-AI/oathburn）是一个用 Python 编写的开源项目，定位为 Heretic 的维护分支，核心功能是面向大语言模型（LLM）的自动 abliteration 与拒绝行为移除（refusal removal）。项目在 GitHub Trending 上获得 72 的热度，Topics 包括 abliteration、heretic、llm、refusal-removal 与 uncensored。\n\n## 技术亮点\n\n1. **自动化 abliteration 流程**：项目名称与简介均强调“Automatic abliteration”，即把原本需要人工干预的模型行为修改流程自动化，降低使用门槛。\n2. **拒绝行为移除**：refusal-removal 是其明确的功能方向，针对 LLM 在特定请求上的拒绝倾向进行处理，属于模型行为层面的干预。\n3. **维护型分支定位**：作为 Heretic 的 maintained fork，项目强调持续维护，对依赖上游工具的用户而言，分支的维护状态是重要的选型依据。\n\n## 质量评分与理由\n\n现有信息仅包含仓库标题、简介、Topics、语言与热度，缺少 README 细节、实现方法、评测数据与使用文档，因此无法判断其技术深度与效果可靠性。项目方向明确、定位清晰，且以 Python 实现、有明确的上游来源，具备一定可追踪性；但信息量有限，热度 72 属于中等水平，尚不足以支撑更高评价。综合给出 5 分。\n\n## 风险提示\n\n拒绝行为移除类工具涉及模型安全对齐的改动，使用前应评估合规与安全影响；本分析仅基于给定元信息，未验证其实际效果。\n\n## 质量评分\n\n5/10 — 项目定位与功能方向清晰且有明确上游来源，但仅有标题和简介等元信息，缺少实现细节与评测数据，热度中等。",
+  "tags": [
+    "llm",
+    "open-source",
+    "safety",
+    "tooling"
+  ],
+  "status": "analyzed",
+  "source_item_id": "1476038686",
+  "collected_at": "2026-11-30T00:37:58+08:00",
+  "analyzed_at": "2026-11-30T00:39:20+08:00",
+  "model": "deepseek-flash",
+  "prompt_version": "pipeline-v1",
+  "author": "Oathbreaker-AI",
+  "score": 72
+}

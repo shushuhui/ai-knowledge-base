@@ -1,0 +1,22 @@
+{
+  "id": "hn-50700921",
+  "title": "Show HN: Shine fixed-point MP3 encoder feat. LLM-extracted psychoacoustic model",
+  "source": "hacker_news",
+  "source_url": "https://toots.github.io/shine/",
+  "summary": "Shine 4.0 是面向无浮点单元设备的定点 MP3 编码器，新增定点心理声学模型且不依赖 libm。该模型由 AI 编码助手分三阶段构建，并经 PEAQ 调优与 CPU 优化，实测速度约为 LAM",
+  "content": "## 概述\n\nShine 是一个面向无浮点单元（FPU）设备的定点 MP3 编码器。4.0 版本新增了心理声学模型（psychoacoustic model），并保持全定点实现、不依赖 libm。该模型的构建过程分为三个阶段：先描述已有心理声学模型的行为，再仅依据该描述编写规范性规格（仓库中的 doc/psy），最后仅依据规格完成实现。此后通过 PEAQ 驱动的调优循环和 CPU 循环（性能剖析、阅读生成的汇编、测试向量化选项）完成剩余优化。\n\n## 技术亮点\n\n1. **定点心理声学模型**：在无 FPU 的嵌入式场景中引入心理声学模型，且全程定点、无 libm 依赖，扩展了低端设备上的 MP3 编码质量空间。\n\n2. **规格驱动的 AI 辅助开发流程**：将“行为描述 → 规范规格 → 独立实现”拆分为三个独立阶段，形成可审查的中间产物（doc/psy），为 AI 编码助手参与底层音频算法开发提供了一种可复现的工程方法。\n\n3. **性能与质量的双重验证**：作者称在相近 PEAQ 分数下，运行速度约为 LAME 的 3 倍；同时提供 Shine、LAME、FDK AAC 的盲听对比页面，并指出 PEAQ 仅是听觉模型，需以主观测试补充。\n\n## 质量评分与理由\n\n**评分：7/10**\n\n理由：项目提供了明确的工程方法（三阶段规格驱动）、可访问的代码仓库与盲听测试页面，性能对比有具体指标（约 3 倍于 LAME、相近 PEAQ）。但热度仅 4 分、无评论，缺乏社区独立验证；性能与质量结论主要来自作者自测，PEAQ 与盲听结果尚需更广泛复现。整体属于方法有亮点、证据链基本完整但外部验证不足的技术项目。",
+  "tags": [
+    "llm",
+    "open-source",
+    "tooling",
+    "evaluation"
+  ],
+  "status": "analyzed",
+  "source_item_id": "50700921",
+  "collected_at": "2026-12-01T04:38:26+08:00",
+  "analyzed_at": "2026-12-01T04:40:25+08:00",
+  "model": "deepseek-flash",
+  "prompt_version": "pipeline-v1",
+  "author": "DrFromage",
+  "score": 4
+}

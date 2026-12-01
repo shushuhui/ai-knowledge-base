@@ -1,0 +1,23 @@
+{
+  "id": "gh-1470916105",
+  "title": "sqwishai/ippon — Run decision models on your Mac, down to 51 ms text (14 ms cached), 39 ms audio, 179 ms image, 828 ms video on M5 Pro. No PyTorch or cloud API.",
+  "source": "github_trending",
+  "source_url": "https://github.com/sqwishai/ippon",
+  "summary": "sqwishai/ippon 是一个在 Mac 本地运行决策模型的 Python 项目，宣称在 M5 Pro 上文本推理低至 51 毫秒（缓存 14 毫秒）、音频 39 毫秒、图像 179 毫秒、视频",
+  "content": "## 概述\n\nsqwishai/ippon 是 GitHub 上的一个 Python 项目，定位为在 Mac 上本地运行决策模型（decision models）的推理工具。根据仓库简介，它在 M5 Pro 硬件上实现了较低的延迟：文本 51 毫秒（缓存命中时 14 毫秒）、音频 39 毫秒、图像 179 毫秒、视频 828 毫秒，并强调不依赖 PyTorch 或云 API。项目 Topics 涵盖 apple-silicon、gguf、local-inference、classification、ai-agents 等，说明其面向 Apple Silicon 本地推理与分类/决策场景。\n\n## 技术亮点\n\n1. **面向 Apple Silicon 的本地推理**：项目以 macOS 与 Apple Silicon 为目标平台，结合 gguf 相关标签，推测其采用量化模型格式以降低本地运行门槛，避免依赖 PyTorch 等重型框架。\n2. **多模态延迟指标**：简介给出了文本、音频、图像、视频四类输入的推理耗时，并单独标注文本缓存命中延迟，体现出对实际部署中响应速度的关注。\n3. **无云 API 依赖**：强调完全本地执行，适合对数据隐私和离线可用性有要求的场景，也与 local-ai、ai-agents 等标签相呼应。\n\n## 质量评分与理由\n\n**评分：6/10**\n\n理由：项目提供了明确的多模态延迟数据和清晰的技术定位（Apple Silicon 本地推理、无 PyTorch/云依赖），Topics 组织较规范，对关注本地部署的开发者有参考价值。但当前热度仅 63，社区验证有限；简介中的性能数字缺少可复现的基准说明与硬件配置细节，且仓库未展示模型来源、精度指标或与其他方案的对比，技术深度和可信度仍需进一步核实。\n\n## 适用场景\n\n适合在 Mac 上进行本地分类/决策推理、对延迟敏感且不希望调用云 API 的开发者评估试用。",
+  "tags": [
+    "inference",
+    "llm",
+    "multimodal",
+    "open-source",
+    "tooling"
+  ],
+  "status": "analyzed",
+  "source_item_id": "1470916105",
+  "collected_at": "2026-11-30T00:37:58+08:00",
+  "analyzed_at": "2026-11-30T00:39:38+08:00",
+  "model": "deepseek-flash",
+  "prompt_version": "pipeline-v1",
+  "author": "sqwishai",
+  "score": 63
+}

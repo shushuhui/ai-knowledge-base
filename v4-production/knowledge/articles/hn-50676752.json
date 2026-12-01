@@ -1,0 +1,21 @@
+{
+  "id": "hn-50676752",
+  "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
+  "source": "hacker_news",
+  "source_url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
+  "summary": "文章披露 Hugging Face 上带有隐藏恶意软件的 GGUF 大模型已感染 2400 名受害者，揭示模型分发环节的供应链安全风险。",
+  "content": "## 概述\n\n本文来自 Hacker News（108 分、36 条评论），标题指出 Hugging Face 平台上带有隐藏恶意软件的 GGUF 格式 LLM 模型已导致 2400 名受害者。GGUF 是 llama.cpp 生态常用的模型分发格式，用户下载后通常直接加载运行，这一事件暴露了开源模型分发链条中的供应链安全缺口。\n\n## 技术亮点\n\n1. **模型文件成为攻击载体**：恶意代码被嵌入 GGUF 模型分发流程，而非传统软件包，说明攻击面已从代码仓库扩展到模型权重与配套文件。\n2. **规模化受害数据**：报道给出 2400 名受害者的具体数字，量化了此类攻击的实际影响范围，为评估模型供应链风险提供了事实依据。\n3. **平台分发信任问题**：事件指向 Hugging Face 等模型托管平台的审核与信任机制，提示下载即运行的使用模式存在固有风险。\n\n## 质量评分与理由\n\n内容聚焦真实安全事件，标题与来源清晰，热度数据可查，具备较高的信息价值。但给定信息仅为标题、链接与简介，缺少攻击技术细节、样本分析和防护建议，深度有限。综合评为 6 分。\n\n## 质量评分\n\n6/10 — 报道真实安全事件且有明确受害规模数据，但给定信息仅有标题与简介，缺乏技术细节与分析深度。",
+  "tags": [
+    "llm",
+    "safety",
+    "open-source"
+  ],
+  "status": "analyzed",
+  "source_item_id": "50676752",
+  "collected_at": "2026-11-29T00:29:37+08:00",
+  "analyzed_at": "2026-11-29T00:31:06+08:00",
+  "model": "deepseek-flash",
+  "prompt_version": "pipeline-v1",
+  "author": "homarp",
+  "score": 108
+}

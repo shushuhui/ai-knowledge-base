@@ -1,0 +1,21 @@
+{
+  "id": "hn-50674533",
+  "title": "Estimating LLM decode speed and the price of a token per second",
+  "source": "hacker_news",
+  "source_url": "https://wanabai.com/build-finder/paper.html",
+  "summary": "文章探讨如何估算大语言模型解码速度，以及每秒生成 token 的价格成本，属于 LLM 推理性能与成本分析类内容。",
+  "content": "## 概述\n\n本文来自 Hacker News，标题为《Estimating LLM decode speed and the price of a token per second》，作者 lrsaturnino。文章聚焦大语言模型（LLM）推理阶段的解码速度估算，并尝试将解码吞吐与 token 的每秒价格联系起来，属于推理性能与成本建模方向的技术讨论。\n\n需要说明的是，当前仅能获取标题、URL 与来源信息，正文细节、具体公式、实测数据与结论均未在给定信息中呈现，因此以下分析基于标题所指向的主题范围，不对未提供的功能或数据作推断。\n\n## 技术亮点\n\n1. **解码速度估算视角**：标题明确指向 LLM decode speed 的估算方法，这一指标直接关系到推理延迟与吞吐，是评估部署方案的重要维度。\n2. **成本量化思路**：将 token 生成速度与价格挂钩，提出“每秒 token 价格”的度量角度，有助于把性能指标转化为可比较的经济指标。\n3. **工程实用性导向**：该主题面向实际部署中的容量规划与成本核算，对推理服务选型具有参考价值。\n\n## 质量评分与理由\n\n质量评分：5/10。\n\n理由：主题具有实际工程价值，切入角度清晰；但给定信息仅包含标题与链接，缺少正文内容、方法论细节、实验数据与可验证结论，无法评估其论证严谨性与数据可靠性，因此给予中等评分。\n\n## 局限\n\n由于未获取文章正文，本分析无法确认其估算模型的具体假设、适用范围与验证方式，读者应直接查阅原文以判断其技术深度。",
+  "tags": [
+    "llm",
+    "inference",
+    "evaluation"
+  ],
+  "status": "analyzed",
+  "source_item_id": "50674533",
+  "collected_at": "2026-11-30T00:37:58+08:00",
+  "analyzed_at": "2026-11-30T00:40:59+08:00",
+  "model": "deepseek-flash",
+  "prompt_version": "pipeline-v1",
+  "author": "lrsaturnino",
+  "score": 2
+}

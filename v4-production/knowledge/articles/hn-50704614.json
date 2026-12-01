@@ -1,0 +1,23 @@
+{
+  "id": "hn-50704614",
+  "title": "Show HN: Cubebot – self-hosted AI agents with their own memory and computer",
+  "source": "hacker_news",
+  "source_url": "https://github.com/vicotrbb/cubebot",
+  "summary": "Cubebot 是 Apache-2.0 开源自托管 AI 代理平台，每个代理拥有独立身份、持久记忆、工作区和 KVM 虚拟机或容器，支持多模型、45 个连接器、MCP、任务编排与安全审批。",
+  "content": "## 概述\n\nCubebot 是一个开源自托管（Apache-2.0）的 AI 代理平台，作者 Vicbona 在 Hacker News 的 Show HN 中发布。其核心主张是让代理不再像普通聊天那样在关闭标签页后遗忘一切，而是在用户自有基础设施上长期运行、积累记忆，并且只使用被授权的工具。项目后端使用 Rust，前端为 TanStack Start on Bun，支持 Kubernetes 部署并提供 Helm chart。\n\n## 技术亮点\n\n1. **持久化代理身份与记忆**：每个代理拥有独立名称与身份、单一永久对话、跨聊天与任务共享的统一记忆，以及可跨重启和迁移的持久工作区。代理空闲时进入“睡眠”并“做梦”，整理记忆、消解矛盾、总结历史，且变更过程可见。\n\n2. **隔离运行时与安全控制**：`kvm` 运行时使用作者用 Rust 编写的轻量 VMM，每个代理运行在独立虚拟机中，即使代理安装恶意软件，内核漏洞也被限制在 VM 内；`container` 运行时兼容性更广但边界较弱，安装器会明确说明。控制层面提供按代理与按连接的授权、敏感操作人工审批、加密密钥库、审计日志、OIDC SSO 与 S3 备份。\n\n3. **多代理编排与生态集成**：支持房间内多代理对话、组织架构式团队、Tasks 中由编排器拆分工作并让代理互相委派汇报；提供版本化可复用技能库、共享知识库、定时例程与运行日历。模型可选 Anthropic、OpenAI、Gemini、Grok、OpenRouter 或 Ollama/vLLM 等本地兼容端点，每个代理可单独指定模型并追踪花费；内置 45 个连接器并支持任意 MCP 服务器，连接器事件可触发代理例程。\n\n## 质量评分与理由\n\n内容信息密度高，功能描述具体，且作者主动披露了安全边界：编排器通过宿主机 Docker socket 启动代理，该 socket 在该机器上等价于 root 权限，因此只应部署在愿意授予该权限的环境中。项目仍处早期，当前目标为 100 个注册代理、25 个并发可靠运行，HN 热度仅 2 分且无评论，缺乏外部验证与用户反馈。综合来看，设计完整、披露诚实，但成熟度与社区验证不足。\n\n**评分：7/10**",
+  "tags": [
+    "agent",
+    "open-source",
+    "orchestration",
+    "mcp",
+    "safety"
+  ],
+  "status": "analyzed",
+  "source_item_id": "50704614",
+  "collected_at": "2026-12-01T04:38:26+08:00",
+  "analyzed_at": "2026-12-01T04:40:55+08:00",
+  "model": "deepseek-flash",
+  "prompt_version": "pipeline-v1",
+  "author": "Vicbona",
+  "score": 2
+}

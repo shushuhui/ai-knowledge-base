@@ -1,0 +1,19 @@
+{
+  "id": "gh-1473659034",
+  "title": "khalilur14103026/crypto-accumulation-scanner — Community-Driven Crypto Accumulation Scanner with Telegram Alerts and Rich Features",
+  "source": "github_trending",
+  "source_url": "https://github.com/khalilur14103026/crypto-accumulation-scanner",
+  "summary": "该项目是一个社区驱动的加密货币积累扫描器，提供Telegram告警与丰富功能，仓库语言为HTML，主题标签混杂了加密分析、多智能体、RAG、pgvector等方向。",
+  "content": "## 概述\n\n`khalilur14103026/crypto-accumulation-scanner` 是一个来自 GitHub Trending 的社区驱动型加密货币积累扫描器项目，简介称其具备 Telegram 告警与丰富功能，当前热度约 211。仓库主语言标注为 HTML，Topics 涵盖 asyncio、ats、booking-system、conversational-ai、cryptocurrency、data-analysis、multi-agent-systems、pandas、pgvector、rag 等。\n\n## 技术亮点\n\n1. **告警通道集成**：项目以 Telegram 告警作为对外通知手段，属于扫描结果触达用户的典型设计。\n2. **数据分析技术栈线索**：Topics 中出现 pandas、data-analysis、asyncio，暗示其可能采用异步抓取与表格化数据处理流程。\n3. **主题标签跨度较大**：同时出现 pgvector、rag、multi-agent-systems、conversational-ai 等标签，显示作者试图覆盖向量检索与多智能体等方向，但缺乏正文说明支撑。\n\n## 质量评分与理由\n\n可获取信息仅为标题、简介与 Topics，缺少 README 细节、代码结构、依赖清单与实测数据，无法验证扫描逻辑、告警可靠性或性能表现。主语言为 HTML 与所述功能定位存在一定错位，Topics 中 booking-system 等标签与加密扫描主题关联薄弱，信息一致性不足。综合判断，该项目具备一定关注度，但技术内容透明度有限，评分 5 分。\n\n## 建议\n\n若需进一步评估，应查阅仓库 README、提交历史与依赖文件，确认扫描策略、数据来源与 Telegram 集成方式。\n\n## 质量评分\n\n5/10 — 仅有标题、简介和主题标签，缺少可验证的技术细节，且主语言HTML与功能定位存在错位、部分标签与主题关联薄弱。",
+  "tags": [
+    "tooling"
+  ],
+  "status": "analyzed",
+  "source_item_id": "1473659034",
+  "collected_at": "2026-11-29T00:29:37+08:00",
+  "analyzed_at": "2026-11-29T00:30:00+08:00",
+  "model": "deepseek-flash",
+  "prompt_version": "pipeline-v1",
+  "author": "khalilur14103026",
+  "score": 211
+}

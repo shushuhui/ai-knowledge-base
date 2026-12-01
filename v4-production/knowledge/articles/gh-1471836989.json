@@ -1,0 +1,23 @@
+{
+  "id": "gh-1471836989",
+  "title": "blanka-alt/-ai-thesis-writing-platform — 💥 AI论文生成/写作系统源码：开题报告、文献综述、无限改稿、格式排版、降重降AIGC、答辩PPT、科研工具。Vue+SpringBoot+Django；支持OEM白标/商户加盟，旗舰版与PRO双版本。",
+  "source": "github_trending",
+  "source_url": "https://github.com/blanka-alt/-ai-thesis-writing-platform",
+  "summary": "该项目是一个AI论文写作系统源码，宣称支持开题报告、文献综述、改稿、排版、降重降AIGC及答辩PPT生成，技术栈为Vue+SpringBoot+Django，并支持OEM白标与商户加盟。",
+  "content": "## 概述\n\n该仓库来自 GitHub Trending，标题为「AI论文生成/写作系统源码」，作者 blanka-alt，热度 79。简介宣称覆盖开题报告、文献综述、无限改稿、格式排版、降重降AIGC、答辩PPT 等论文写作全流程，技术栈为 Vue + SpringBoot + Django，并支持 OEM 白标与商户加盟，分为旗舰版与 PRO 双版本。Topics 包含 academic-writing、aigc、django、springboot、paper-generator、thesis 等。\n\n## 技术亮点\n\n1. **多技术栈组合**：前端 Vue、后端 SpringBoot（Java）与 Django（Python）并存，可能分别承担业务服务与 AI 生成能力，属于典型的混合架构思路。\n2. **论文全流程功能设计**：从开题、综述到排版、降重降 AIGC、答辩 PPT，功能面覆盖较广，体现出面向学术写作场景的产品化定位。\n3. **商业化封装**：支持 OEM 白标与商户加盟、双版本发布，说明项目在源码交付与商业分发层面做了设计。\n\n## 质量评分与理由\n\n现有信息仅为仓库标题、简介与 Topics，缺少 README 细节、代码结构、提交记录、测试与文档说明，无法验证「降重降AIGC」「无限改稿」等宣称功能的实际实现程度。同时，论文代写与降 AIGC 类功能在学术诚信与合规层面存在明显争议，需谨慎评估。综合信息完整度与可验证性，评分偏中低。\n\n## 适用提示\n\n若用于学习，可参考其前后端分离与多语言服务组合的工程组织方式；若用于实际部署，需自行核实代码质量、依赖安全与合规风险。\n\n## 质量评分\n\n4/10 — 仅有标题与简介等元信息，缺少代码、文档与测试等可验证材料，功能宣称无法核实且涉及学术诚信争议。",
+  "tags": [
+    "llm",
+    "framework",
+    "tooling",
+    "open-source"
+  ],
+  "status": "discarded",
+  "source_item_id": "1471836989",
+  "collected_at": "2026-11-27T22:08:41+08:00",
+  "analyzed_at": "2026-11-27T22:09:37+08:00",
+  "model": "deepseek-flash",
+  "prompt_version": "pipeline-v1",
+  "author": "blanka-alt",
+  "score": 79,
+  "discard_reason": "spam 治理 2026-12-01：刷榜垃圾内容（coregold-usdt-vcc / llm-router / session-rotator / 论文代写·面试作弊特征）"
+}

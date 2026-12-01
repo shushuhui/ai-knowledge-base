@@ -1,0 +1,21 @@
+{
+  "id": "gh-1469854431",
+  "title": "blessingyakubu400-art/coregold-usdt-vcc-rand-ai-automation-solo-founder-stack-guide — 11 月 23 日 RAND 兰德智库发布的 AI 自动化替代人工测算引发全网热议，“一人公司（One-Person Company）”正借助 AI 爆发——聊聊超级个体和自由职业者如何用 CoreGold 虚拟卡 一个人搞定全球订阅、应用商店与跨境收付。",
+  "source": "github_trending",
+  "source_url": "https://github.com/blessingyakubu400-art/coregold-usdt-vcc-rand-ai-automation-solo-founder-stack-guide",
+  "summary": "该内容以RAND报告和一人公司概念为引，实为推广CoreGold虚拟卡的营销文案，缺乏AI技术实质，不构成可分析的技术知识。",
+  "content": "## 概述\n\n该仓库标题与简介围绕“一人公司（One-Person Company）”与AI自动化展开，引用11月23日RAND兰德智库的AI替代人工测算作为话题引子，但正文核心是推广CoreGold虚拟卡，用于解决全球订阅、应用商店支付与跨境收付问题。Topics为ai、apple、appleapy、corgold、vcc，其中“appleapy”疑似拼写错误，整体更接近金融支付工具的营销内容，而非AI技术项目。\n\n## 技术亮点\n\n1. **话题包装**：借RAND报告与“超级个体”热点吸引关注，但未提供报告原文、数据或方法论，无法验证其引用。\n2. **支付场景描述**：提及虚拟卡用于全球订阅与应用商店支付，属于支付工具使用说明，未涉及AI模型、训练、推理或工程实现。\n3. **缺乏可复现内容**：仓库未见代码、数据集、评测或架构设计，无法作为技术知识库条目进行技术评估。\n\n## 质量评分与理由\n\n质量评分：2/10。理由：内容以营销推广为主，AI相关表述仅为话题引子，缺少技术细节、可验证来源与可复现材料；标题冗长且含推广词，Topics存在拼写问题，不符合严谨技术知识库的收录标准。\n\n## 结论\n\n该内容不适合作为AI技术知识条目收录，建议归入营销或支付工具类内容，并在引用RAND报告时补充原始来源与数据。",
+  "tags": [
+    "llm",
+    "tooling"
+  ],
+  "status": "discarded",
+  "source_item_id": "1469854431",
+  "collected_at": "2026-11-30T00:37:58+08:00",
+  "analyzed_at": "2026-11-30T00:39:27+08:00",
+  "model": "deepseek-flash",
+  "prompt_version": "pipeline-v1",
+  "author": "blessingyakubu400-art",
+  "score": 67,
+  "discard_reason": "spam 治理 2026-12-01：刷榜垃圾内容（coregold-usdt-vcc / llm-router / session-rotator / 论文代写·面试作弊特征）"
+}

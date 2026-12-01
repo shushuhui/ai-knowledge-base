@@ -1,0 +1,21 @@
+{
+  "id": "hn-50678829",
+  "title": "Started writing book on how ai changes development.formals, docs, tests",
+  "source": "hacker_news",
+  "source_url": "https://github.com/posix4e/growing-verified-systems",
+  "summary": "作者在 Hacker News 分享其正在撰写的关于 AI 如何改变软件开发（形式化方法、文档、测试）的书籍，内容托管于 GitHub 仓库 growing-verified-systems，热度较低",
+  "content": "## 概述\n\n该内容来自 Hacker News，作者 alexnewman 宣布正在撰写一本关于 AI 如何改变软件开发的书，聚焦形式化方法（formals）、文档（docs）与测试（tests）三个方向。书籍内容托管在 GitHub 仓库 `posix4e/growing-verified-systems` 中。帖子热度为 4 分、1 条评论，属于早期分享阶段，尚未形成社区讨论。\n\n## 技术亮点\n\n1. **主题聚焦“可验证系统”**：仓库名 growing-verified-systems 暗示其核心关切是借助 AI 构建可验证、可增长的软件系统，将形式化方法与测试实践结合，而非泛泛讨论 AI 编码。\n2. **覆盖开发全流程要素**：内容明确涉及形式化规格、文档与测试三类工程产出，试图讨论 AI 对软件质量保障环节的系统性影响。\n3. **以开源仓库形式公开写作**：书籍内容以 GitHub 仓库承载，便于读者跟踪进展、提交反馈，体现开放协作的写作方式。\n\n## 质量评分与理由\n\n当前可得信息仅为标题、仓库链接与简短简介，缺少正文样章、目录结构或具体方法论细节，无法评估其技术深度与论证严谨性。热度仅 4 分、1 条评论，社区验证信号微弱。主题本身具有价值，但现有材料不足以支撑更高评价。\n\n**质量评分：4/10**",
+  "tags": [
+    "llm",
+    "open-source",
+    "tooling"
+  ],
+  "status": "analyzed",
+  "source_item_id": "50678829",
+  "collected_at": "2026-11-29T00:29:37+08:00",
+  "analyzed_at": "2026-11-29T00:32:08+08:00",
+  "model": "deepseek-flash",
+  "prompt_version": "pipeline-v1",
+  "author": "alexnewman",
+  "score": 4
+}

@@ -1,0 +1,21 @@
+{
+  "id": "hn-50695664",
+  "title": "Ask HN: What software and hardware are you sing for self hosted LLM rigs?",
+  "source": "hacker_news",
+  "source_url": "https://news.ycombinator.com/item?id=50695664",
+  "summary": "Hacker News 上关于自托管 LLM 硬件与软件的讨论帖，作者想购买二手服务器硬件在家运行 MoE 模型，共 33 分、14 条评论。",
+  "content": "## 概述\n\n该内容来自 Hacker News 的 Ask HN 板块，标题为“Ask HN: What software and hardware are you sing for self hosted LLM rigs?”，作者 NegativeLatency，热度 33 分、14 条评论。作者表示想购买二手服务器硬件，在家自行运行 MoE（混合专家）模型，并向社区征集自托管 LLM 的软硬件配置经验。\n\n## 技术亮点\n\n1. **自托管 LLM 的硬件选型需求**：作者明确指向二手服务器硬件，说明社区中存在以较低成本搭建本地推理环境的需求，关注点集中在硬件采购而非云端 API。\n\n2. **MoE 模型的本地化运行**：作者计划在家运行 MoE 模型，这类模型参数量大但激活参数少，对显存与内存带宽的权衡是自托管场景中的典型技术议题。\n\n3. **社区经验征集形式**：以 Ask HN 形式收集软件栈与硬件组合的实际经验，属于面向实践的知识聚合，而非单一技术方案发布。\n\n## 质量评分与理由\n\n该内容为开放式提问帖，本身不包含具体技术方案、数据或评测结果，信息密度有限；其价值在于引出社区讨论，但给定信息中未提供评论内容，无法评估回答质量。因此评分偏低，属于话题性内容而非严谨技术资料。\n\n## 质量评分\n\n**5/10**：提问主题具有实践价值，但内容本身缺乏可验证的技术细节与结论。",
+  "tags": [
+    "llm",
+    "inference",
+    "open-source"
+  ],
+  "status": "analyzed",
+  "source_item_id": "50695664",
+  "collected_at": "2026-12-01T04:38:26+08:00",
+  "analyzed_at": "2026-12-01T04:40:10+08:00",
+  "model": "deepseek-flash",
+  "prompt_version": "pipeline-v1",
+  "author": "NegativeLatency",
+  "score": 33
+}

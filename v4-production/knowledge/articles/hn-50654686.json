@@ -1,0 +1,21 @@
+{
+  "id": "hn-50654686",
+  "title": "Show HN: Selenia – Plain-English Selenium locators from a 24 MB model, no LLM",
+  "source": "hacker_news",
+  "source_url": "https://github.com/penielny/selenia",
+  "summary": "Selenia 是一个 Show HN 项目，用 24 MB 的小模型把自然语言描述转换为 Selenium 定位器，无需调用 LLM。",
+  "content": "## 概述\n\nSelenia 是作者 penielny 在 Hacker News 的 Show HN 板块发布的开源项目（GitHub: penielny/selenia）。其核心目标是把“纯英文描述”转换为 Selenium 的页面元素定位器（locator），从而简化 UI 自动化测试中编写选择器的过程。项目最显著的特点是使用一个仅 24 MB 的模型完成该任务，明确不依赖 LLM。该帖热度较低（5 分、0 评论），说明社区关注度有限，但方向本身对测试自动化有一定实用价值。\n\n## 技术亮点\n\n1. **小模型、无 LLM 依赖**：24 MB 的模型体积意味着可在本地轻量运行，无需 API 调用或大模型推理成本，适合嵌入测试工具链。\n2. **自然语言到定位器的映射**：将“plain-English”描述直接转为 Selenium locator，降低编写和维护选择器的门槛，对非专业测试人员更友好。\n3. **面向测试自动化的工具化定位**：项目聚焦 Selenium 生态，属于测试工具链中的实用型组件，而非通用对话模型。\n\n## 质量评分与理由\n\n**评分：5/10**\n\n理由：项目提出了清晰且实用的问题（自然语言生成 Selenium 定位器），并以“24 MB 小模型、不用 LLM”作为差异化卖点，思路有价值。但给定信息中仅有标题、简介和 GitHub 链接，缺少模型架构、训练数据、准确率评测、支持语言范围等关键技术细节；Hacker News 热度仅 5 分且无评论，缺乏社区验证。因此无法判断其实际效果与泛化能力，只能给出中等评分。若后续补充基准测试与文档，评分有提升空间。\n\n## 适用场景\n\n适合希望降低 Selenium 测试脚本编写成本、且对隐私或离线运行有要求的团队参考；但采用前应自行验证其在目标页面上的定位准确率。",
+  "tags": [
+    "tooling",
+    "open-source",
+    "evaluation"
+  ],
+  "status": "analyzed",
+  "source_item_id": "50654686",
+  "collected_at": "2026-11-27T22:08:41+08:00",
+  "analyzed_at": "2026-11-27T22:10:44+08:00",
+  "model": "deepseek-flash",
+  "prompt_version": "pipeline-v1",
+  "author": "penielny",
+  "score": 5
+}

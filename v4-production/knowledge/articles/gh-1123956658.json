@@ -1,0 +1,21 @@
+{
+  "id": "gh-1123956658",
+  "title": "backnotprop/plannotator — The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click.",
+  "source": "github_trending",
+  "source_url": "https://github.com/backnotprop/plannotator",
+  "summary": "与 Agent 保持同步的工作台：可塑形、决策、规划、标注与评审代码，一键与团队共享并把反馈发送给 Agent。",
+  "content": "## 概述\n\n`plannotator` 是一个「人在回路」（stay in the loop）的工作台，目标是让人始终能掌握 Agent 的动向并施加影响。它把塑形、决策、规划、代码标注与评审整合在同一空间，并把团队反馈一键回传给 Agent。\n\n## 亮点\n\n- **人在回路的抓手**：Agent 自主执行最令人担心的是失控与偏航，该工具提供一个持续可见、可干预的界面，缓解这一问题。\n- **覆盖多个协作环节**：涵盖塑形、决策、规划、标注与代码评审，而不是只解决单点工具需求，工作流更连贯。\n- **反馈闭环更短**：支持一键把团队反馈回传 Agent，缩短「人评审 → Agent 修改」的往返周期，减少手工转述造成的信息损耗。\n- **支持团队共享**：具备共享能力，可用于多人协作的 Agent 工作流，而非仅限于单人本地使用。\n\n## 评分与理由\n\n质量评分 7/10。理由：Human-in-the-loop 是 Agent 工程化的关键环节，该工具把评审、标注与反馈回传整合成一个可落地的工作台，实用价值明确；但生态尚处早期，与各类 Agent 的集成深度仍需观察，故给 7 分。\n\n## 适用场景与建议\n\n适合多人协作使用编码 Agent 的团队，尤其是需要事前规划确认、事后逐条评审的流程。建议把它定位为「人工闸门」而非替代测试与 CI：关键决策仍应有明确的人工确认记录，反馈回传也宜结构化，便于 Agent 稳定解析。",
+  "tags": [
+    "agent",
+    "tooling",
+    "coding-agent"
+  ],
+  "status": "analyzed",
+  "author": "backnotprop",
+  "score": 15003,
+  "source_item_id": "1123956658",
+  "collected_at": "2026-11-25T20:17:01+08:00",
+  "analyzed_at": "2026-11-25T20:39:52+08:00",
+  "model": "deepseek-chat",
+  "prompt_version": "v1"
+}

@@ -1,0 +1,23 @@
+{
+  "id": "gh-1472245786",
+  "title": "tDupuis19341/claude-session-rotator — Claude Code Unlimited — claude-code and llm in one tool.",
+  "source": "github_trending",
+  "source_url": "https://github.com/tDupuis19341/claude-session-rotator",
+  "summary": "该项目是一个用 C++ 编写的 CLI 工具，名为 Claude Session Rotator，宣称提供 Claude Code Unlimited，将 claude-code 与 llm 集成于同",
+  "content": "## 概述\n\n该项目来自 GitHub Trending，仓库名为 `tDupuis19341/claude-session-rotator`，标题为 “Claude Code Unlimited — claude-code and llm in one tool.”。根据简介与 Topics 信息，它是一个面向 Anthropic Claude Code 的命令行工具，主打“会话轮换”（session rotator）概念，并将 claude-code 与 llm 能力整合在同一个工具中。项目使用 C++ 编写，Topics 涵盖 ai-tools、anthropic、automation、claude、claude-code、cli、cpp、developer-tools、llm、open-source。当前热度为 66。\n\n## 技术亮点\n\n1. **会话轮换机制**：从仓库名称可推断，工具的核心设计围绕 Claude Code 会话的轮换展开，可能用于在多个会话之间切换或管理，以支撑其“Unlimited”的定位。\n2. **CLI 与开发者工具集成**：项目定位为命令行工具，Topics 中包含 cli 与 developer-tools，说明其目标用户是需要在终端工作流中使用 Claude Code 的开发者。\n3. **C++ 实现**：在同类 AI 工具多以 Python/TypeScript 实现的背景下，该项目采用 C++，可能出于性能或分发形态的考虑。\n\n## 质量评分与理由\n\n评分：5/10。\n\n理由：现有信息仅包含标题、简介与 Topics，缺少 README 细节、功能说明、代码结构、测试与文档等可验证内容。“Unlimited” 属于营销式表述，无法从给定信息中确认其具体实现方式与效果；会话轮换的具体机制、与 Claude Code 的集成方式、是否依赖官方 API 等关键点均未说明。项目具备明确的问题域（Claude Code 会话管理）和清晰的技术栈标签，作为趋势项目有一定关注度，但信息完整度不足以支撑更高评价。\n\n## 说明\n\n本分析严格基于给定元数据，未对仓库代码或文档进行额外核实，上述技术亮点为基于名称与标签的合理推断，不代表已验证的功能。",
+  "tags": [
+    "llm",
+    "tooling",
+    "coding-agent",
+    "open-source"
+  ],
+  "status": "discarded",
+  "source_item_id": "1472245786",
+  "collected_at": "2026-11-27T22:08:41+08:00",
+  "analyzed_at": "2026-11-27T22:10:07+08:00",
+  "model": "deepseek-flash",
+  "prompt_version": "pipeline-v1",
+  "author": "tDupuis19341",
+  "score": 66,
+  "discard_reason": "spam 治理 2026-12-01：刷榜垃圾内容（session-rotator 特征）"
+}

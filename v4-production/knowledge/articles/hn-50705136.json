@@ -1,0 +1,21 @@
+{
+  "id": "hn-50705136",
+  "title": "CrowdGPT – A Collaboratively Trained AI",
+  "source": "hacker_news",
+  "source_url": "https://www.crowdgpt.net/",
+  "summary": "CrowdGPT 是一个宣称以协作方式训练 AI 的项目，来自 Hacker News，热度 17、评论 4 条。给定信息仅含标题、链接与热度，缺少技术细节、数据与评测，无法验证其方法。",
+  "content": "## 概述\n\nCrowdGPT（副标题 “A Collaboratively Trained AI”）来源于 Hacker News，作者 Vxtzq，热度 17 分、4 条评论，指向站点 https://www.crowdgpt.net/。从标题看，项目主张以“协作”方式训练 AI 模型，可能涉及众包数据、多人参与训练或社区共建模型。但给定材料只有标题、URL、作者与热度，没有模型架构、训练数据规模、协作机制、评测结果或开源许可等信息，因此以下分析仅基于标题语义，不对具体实现作推断。\n\n## 技术亮点（基于标题的有限观察）\n\n1. **协作训练定位**：标题强调 “Collaboratively Trained”，将训练过程与社区协作绑定，区别于单一机构集中训练的模式，值得关注其数据来源与质量控制方式。\n2. **社区讨论入口**：附有 Hacker News 评论链接，说明项目通过技术社区获取反馈，但当前仅 4 条评论，讨论深度有限。\n3. **独立站点发布**：以独立域名呈现，可能包含演示或说明页面，但给定信息未提供页面内容。\n\n## 质量评分与理由\n\n可验证信息极少：无技术文档、无数据、无基准结果、无代码仓库说明，热度也较低（17 分）。标题提出的“协作训练”概念有讨论价值，但缺乏支撑材料，无法评估其有效性、可复现性或安全性。因此评分偏低，建议补充项目页面细节、训练方法说明与评测数据后再作深入判断。\n\n## 局限\n\n本分析严格基于给定字段，未访问 URL 内容，不对功能、性能或数据作任何编造。\n\n## 质量评分\n\n3/10 — 仅有标题、链接和 17 分热度，缺少技术细节、数据与评测，无法验证协作训练方法。",
+  "tags": [
+    "training",
+    "llm",
+    "open-source"
+  ],
+  "status": "analyzed",
+  "source_item_id": "50705136",
+  "collected_at": "2026-12-01T04:38:26+08:00",
+  "analyzed_at": "2026-12-01T04:40:14+08:00",
+  "model": "deepseek-flash",
+  "prompt_version": "pipeline-v1",
+  "author": "Vxtzq",
+  "score": 17
+}

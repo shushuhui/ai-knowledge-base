@@ -1,0 +1,22 @@
+{
+  "id": "gh-1469957992",
+  "title": "chandraputrajogja-sudo/Cisco-OpenAI-Launch-Shirudo-Nov-23-Guarding-Agentic-API-Tool-Budgets — Cisco and OpenAI just launched Project Shirudo on November 23, 2026 to help safeguard agentic AI—here is how developers pair technical guardrails with dedicated CoreGold US-issued virtual cards so automated workflows never overrun payment budgets.",
+  "source": "github_trending",
+  "source_url": "https://github.com/chandraputrajogja-sudo/Cisco-OpenAI-Launch-Shirudo-Nov-23-Guarding-Agentic-API-Tool-Budgets",
+  "summary": "该仓库声称Cisco与OpenAI于2026年11月23日推出Project Shirudo，用于保障智能体AI，并介绍开发者如何结合技术护栏与CoreGold美国虚拟卡控制自动化工作流的支付预算。",
+  "content": "## 概述\n\n该内容来自 GitHub Trending，仓库标题为 `chandraputrajogja-sudo/Cisco-OpenAI-Launch-Shirudo-Nov-23-Guarding-Agentic-API-Tool-Budgets`。简介称 Cisco 与 OpenAI 于 2026 年 11 月 23 日推出 Project Shirudo，目标是保障 agentic AI（智能体 AI），并说明开发者可将技术护栏与 CoreGold 发行的美国虚拟卡配合使用，使自动化工作流不会超支支付预算。Topics 包含 agent、api、apple、applepay、coredgold、openai。\n\n## 技术亮点\n\n1. **智能体预算护栏思路**：内容聚焦 agentic API 与工具调用的预算控制，提出以技术护栏约束自动化工作流的支出边界。\n2. **虚拟卡与支付隔离**：提出为自动化流程配置专用虚拟卡，将支付预算与主账户隔离，属于运营层面的风险控制手段。\n3. **多主题覆盖**：Topics 涉及 agent、api、applepay 等，显示其试图覆盖智能体调用与支付渠道的组合场景。\n\n## 质量评分与理由\n\n内容存在明显可信度问题：所声称的发布日期为 2026 年 11 月 23 日，属于未来时间；仓库名与简介带有明显的推广性表述（CoreGold 虚拟卡），且未提供可验证的官方来源、代码实现或技术文档。仅凭给定信息无法确认 Project Shirudo 的真实性，也无法评估其技术深度。因此评分偏低。\n\n## 质量评分\n\n**3/10**",
+  "tags": [
+    "agent",
+    "safety",
+    "tooling"
+  ],
+  "status": "discarded",
+  "source_item_id": "1469957992",
+  "collected_at": "2026-11-30T00:37:58+08:00",
+  "analyzed_at": "2026-11-30T00:39:41+08:00",
+  "model": "deepseek-flash",
+  "prompt_version": "pipeline-v1",
+  "author": "chandraputrajogja-sudo",
+  "score": 60,
+  "discard_reason": "spam 治理 2026-12-01：刷榜垃圾内容（coregold-usdt-vcc / llm-router / session-rotator / 论文代写·面试作弊特征）"
+}

@@ -1,0 +1,22 @@
+{
+  "id": "gh-1468595662",
+  "title": "keyshadougherty70-dev/coregold-usdt-vcc-openai-evaluation-edge-ai-anti-linkage-guide — 11 月 22 日 OpenAI 刚发布 Perplexity 模型评估框架，端侧边缘小模型也在密集刷屏——开发者在跑多账号模型评测、拉取海外接口时，最容易踩的“多号同卡关联”雷区该怎么避？",
+  "source": "github_trending",
+  "source_url": "https://github.com/keyshadougherty70-dev/coregold-usdt-vcc-openai-evaluation-edge-ai-anti-linkage-guide",
+  "summary": "该内容以OpenAI模型评估框架和端侧小模型为引子，实际聚焦多账号模型评测与海外接口调用中的支付卡关联风险规避，涉及虚拟卡、Apple Pay等话题，技术信息有限。",
+  "content": "## 概述\n\n该仓库标题与简介以“11月22日 OpenAI 发布 Perplexity 模型评估框架”“端侧边缘小模型密集刷屏”为背景，提出开发者在多账号模型评测、拉取海外接口时如何规避“多号同卡关联”的问题。从 Topics（ai、api、applepay、coredgold、openai、visa）看，内容重心偏向支付卡与账号关联管理，而非模型评估技术本身。\n\n## 技术亮点\n\n1. **问题场景明确**：指出多账号评测与海外 API 调用中，支付方式复用可能带来的账号关联风险，属于工程实践中的真实痛点。\n2. **结合热点切入**：以模型评估框架和端侧小模型为引子，将评测工程与账号/支付基础设施问题联系起来。\n3. **话题覆盖面**：涉及 API 调用、虚拟卡、Apple Pay 等支付相关主题，对需要跨境调用接口的开发者有一定参考价值。\n\n## 质量评分与理由\n\n**评分：3/10**\n\n理由：标题与简介中关于“OpenAI 发布 Perplexity 模型评估框架”的表述缺乏可核实来源，且仓库名包含 usdt、vcc 等支付相关词汇，内容重心偏离模型评估技术本身；未提供可验证的技术细节、代码或数据，技术深度与可信度均有限。\n\n## 结论\n\n该内容更适合作为账号与支付合规问题的提示，而非模型评估或端侧 AI 的技术资料。读者应谨慎对待其中的事实性陈述，并以官方文档为准。",
+  "tags": [
+    "evaluation",
+    "llm",
+    "safety"
+  ],
+  "status": "discarded",
+  "source_item_id": "1468595662",
+  "collected_at": "2026-11-27T22:08:41+08:00",
+  "analyzed_at": "2026-11-27T22:10:23+08:00",
+  "model": "deepseek-flash",
+  "prompt_version": "pipeline-v1",
+  "author": "keyshadougherty70-dev",
+  "score": 63,
+  "discard_reason": "spam 治理 2026-12-01：刷榜垃圾内容（coregold-usdt-vcc / llm-router / session-rotator / 论文代写·面试作弊特征）"
+}

@@ -1,0 +1,24 @@
+{
+  "id": "gh-1469339891",
+  "title": "Karimk899/free-llm-router — One API key, 15+ free providers, automatic fallback. The free-tier router for LLMs. | llm router free fallback proxy openai-compatible | Portable x64 prebuilt for Windows",
+  "source": "github_trending",
+  "source_url": "https://github.com/Karimk899/free-llm-router",
+  "summary": "free-llm-router 是一个 C++ 编写的开源 LLM 路由代理，提供统一 API key 接入 15+ 免费提供商，支持自动故障回退与 OpenAI 兼容接口，并提供 Windows x",
+  "content": "## 概述\n\nfree-llm-router 是作者 Karimk899 发布在 GitHub 上的开源项目，定位为“面向 LLM 的免费层路由器”。根据其简介，核心能力是：使用一个 API key 即可接入 15+ 家免费提供商，并在请求失败时自动回退（automatic fallback）。项目提供 OpenAI 兼容接口，可作为代理层使用，同时附带 Windows x64 便携预编译版本，降低部署门槛。项目使用 C++ 实现，Topics 中包含 open-source、openai-compatible、portable、prebuilt 等关键词，热度为 65。\n\n## 技术亮点\n\n1. **多提供商聚合与自动回退**：通过统一入口管理 15+ 免费提供商，并在某个提供商不可用时自动切换，提升免费额度场景下的可用性。\n2. **OpenAI 兼容接口**：对外暴露 OpenAI 兼容的 API 形式，便于已有基于 OpenAI SDK 的应用低成本迁移或接入。\n3. **便携式预编译分发**：提供 Windows x64 便携预编译版本，无需本地编译 C++ 代码即可运行，适合快速试用与轻量部署。\n\n## 质量评分与理由\n\n**评分：6/10**\n\n理由：项目概念清晰，解决了免费 LLM 额度分散、可用性不稳定的实际痛点，OpenAI 兼容与自动回退是实用设计，预编译版本也降低了使用门槛。但当前可获取的信息主要来自仓库标题与简介，缺少对路由策略细节、故障检测机制、提供商覆盖清单、性能数据与测试基准的说明；热度（65）处于中等水平，社区验证程度有限。因此按现有事实给出中等偏上的评分，待更多文档与实测数据后可进一步评估。\n\n## 适用场景\n\n适合个人开发者或小团队在原型验证、低预算实验中使用多家免费 LLM 服务，并通过统一代理层减少切换成本。",
+  "tags": [
+    "llm",
+    "framework",
+    "open-source",
+    "inference",
+    "tooling"
+  ],
+  "status": "discarded",
+  "source_item_id": "1469339891",
+  "collected_at": "2026-11-27T22:08:41+08:00",
+  "analyzed_at": "2026-11-27T22:10:19+08:00",
+  "model": "deepseek-flash",
+  "prompt_version": "pipeline-v1",
+  "author": "Karimk899",
+  "score": 65,
+  "discard_reason": "spam 治理 2026-12-01：刷榜垃圾内容（coregold-usdt-vcc / llm-router / session-rotator / 论文代写·面试作弊特征）"
+}

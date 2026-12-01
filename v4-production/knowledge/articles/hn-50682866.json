@@ -1,0 +1,23 @@
+{
+  "id": "hn-50682866",
+  "title": "Show HN: We audited 32 open-source apps; 26 pay for LLM tokens they don't need",
+  "source": "hacker_news",
+  "source_url": "https://lmwarden.com/leanprompt/audits/",
+  "summary": "LM Warden 团队用开源工具 leanprompt 审计 32 个开源 LLM 应用，发现全部存在调用问题，其中 26 个浪费 token，常见问题包括缓存失效、回答截断、重复重试、提示词过大和",
+  "content": "## 概述\n\nLM Warden 团队开发了自托管 LLM 网关，长期观察应用实际发送给模型 API 的请求，发现大量重复性错误。他们将问题归类为规则，并实现为 leanprompt——一个供 agent 用于代码审查 LLM 调用项目的 skill 与脚本集合，采用 Apache-2.0 开源。团队对 32 个公开仓库执行审计，包括 NextChat（89k stars）、MiroFish（87k）、OpenMontage（84k）、screenshot-to-code（81k）、AnythingLLM（69k）、LightRAG（41k）、GPT Researcher（31k）等。结果显示每个应用至少存在一个 LLM 调用问题，其中 26 个问题会额外消耗 token。\n\n## 技术亮点\n\n1. **规则化审计方法**：将反复出现的 LLM 调用错误归纳为可执行规则，并封装为 agent 可调用的 skill 和脚本，使代码审查过程自动化、可复现。\n\n2. **覆盖高星项目**：审计对象包含多个数万星级开源项目，问题类型包括缓存从不命中、回答被截断、相同失败重复重试、提示词过大、使用已退役模型，具有较强代表性。\n\n3. **成本估算视角**：基于代码静态估算每 1000 次调用的 token 消耗，按 Claude Sonnet 级别价格加权计算，修复后约节省 4 美元/千次调用；作者也明确说明这是估算而非实测，且应用实际调用量无公开数据。\n\n## 质量评分与理由\n\n**评分：7/10**\n\n理由：内容聚焦真实工程痛点，方法开源可验证，审计样本含多个高星项目，问题分类具体；但成本节省为静态估算而非测量，调用量假设缺乏数据支撑，HN 热度仅 3 分、暂无评论，社区验证有限。\n\n## 局限说明\n\n作者坦承不知道这些应用的实际调用次数，\"十亿次调用/月\"仅为假设推演；审计结论基于代码分析，未经过运行时测量验证。",
+  "tags": [
+    "llm",
+    "evaluation",
+    "tooling",
+    "open-source",
+    "prompt-engineering"
+  ],
+  "status": "analyzed",
+  "source_item_id": "50682866",
+  "collected_at": "2026-11-30T00:37:58+08:00",
+  "analyzed_at": "2026-11-30T00:40:32+08:00",
+  "model": "deepseek-flash",
+  "prompt_version": "pipeline-v1",
+  "author": "ingvarp",
+  "score": 3
+}

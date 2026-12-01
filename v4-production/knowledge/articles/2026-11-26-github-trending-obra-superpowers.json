@@ -1,0 +1,17 @@
+{
+  "id": "gh-1073224795",
+  "title": "obra/superpowers — 面向编码 Agent 的技能框架与开发方法论，覆盖从头脑风暴到收尾的完整流程",
+  "source": "github_trending",
+  "source_url": "https://github.com/obra/superpowers",
+  "summary": "面向编码 Agent 的技能框架与开发方法论，覆盖从头脑风暴到收尾的完整流程。",
+  "content": "## 概述\n\nsuperpowers 是一套面向编码 Agent 的技能框架与软件开发方法论，目标是把可复用的技能与可落地的工作流程交给编码 Agent，覆盖从需求头脑风暴到分支收尾的完整流程。\n\n## 亮点\n\n- **流程固化**：把 brainstorming、写计划、TDD、子 Agent 开发、代码评审、分支收尾固化为可自动触发的技能。\n- **Agent 覆盖广**：支持 Claude Code、Codex、Cursor、Gemini CLI、OpenCode、Kimi 等 16+ 编码 Agent 的安装路径。\n- **子 Agent 驱动开发**：采用 subagent-driven-development，每个任务派发独立子 Agent，并做规格符合与代码质量两段评审。\n\n## 评分与理由\n\nGitHub 热度 327036 stars，分析质量评分 9/10。它产出的是可复用的完整 SDLC 方法论而非单点功能，并被 Anthropic、OpenAI、xAI 等官方插件市场收录，方法层面影响面广，因此列入最高一档。\n\n## 适用场景与建议\n\n适合希望把编码 Agent 纳入规范化开发流程的团队：从计划、TDD 到评审与收尾都有对应技能可依。建议先在一个小型仓库上跑通完整流程，再按团队习惯裁剪技能与评审门槛。",
+  "tags": ["coding-agent", "agent", "framework", "orchestration"],
+  "status": "analyzed",
+  "author": "obra",
+  "score": 327036,
+  "source_item_id": "1073224795",
+  "collected_at": "2026-11-26T20:06:57+08:00",
+  "analyzed_at": "2026-11-26T20:40:52+08:00",
+  "model": "deepseek-chat",
+  "prompt_version": "v1"
+}

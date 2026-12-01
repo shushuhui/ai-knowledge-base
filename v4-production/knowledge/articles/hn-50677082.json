@@ -1,0 +1,22 @@
+{
+  "id": "hn-50677082",
+  "title": "Ctxblame – \"Git blame\" for LLM agent decisions via counterfactual replay",
+  "source": "hacker_news",
+  "source_url": "https://github.com/kekeandzeyu/ctxblame",
+  "summary": "Ctxblame 是一个为 LLM agent 决策提供“Git blame”式溯源的开源工具，通过反事实重放定位影响决策的上下文片段。",
+  "content": "## 概述\n\nCtxblame 是作者 kekeandzeyu369 发布在 GitHub 上的开源项目，标题将其定位为“面向 LLM agent 决策的 Git blame”，核心机制是**反事实重放（counterfactual replay）**。该内容来自 Hacker News 提交，热度较低（2 points、0 comments），目前仅有标题与简介信息，未提供实现细节、基准数据或文档说明。\n\n## 技术亮点\n\n1. **决策溯源思路**：借鉴版本控制中 `git blame` 的定位范式，尝试回答“agent 的某一步决策由哪段上下文导致”，这对调试多步 agent 流程具有实用价值。\n2. **反事实重放机制**：通过移除或替换上下文片段后重放 agent 执行过程，观察决策是否改变，从而归因关键输入。该方法在概念上接近因果推断中的反事实分析。\n3. **面向 agent 调试的工具化方向**：将可观测性从日志记录推进到因果归因，属于 agent 工程化中的新兴需求。\n\n## 质量评分与理由\n\n**评分：4/10**\n\n理由：项目提出的“反事实重放归因”思路有明确的问题意识和一定创新性，契合当前 agent 调试与可解释性的需求。但给定信息仅为标题与简介，缺少实现说明、评测结果、与现有可观测性工具的对比，且社区反馈几乎为零（2 points、0 comments），无法验证其有效性与成熟度。因此评分偏保守，属于“概念有价值、证据不足”的阶段。\n\n## 局限\n\n- 反事实重放对 LLM 非确定性输出的稳定性要求较高，重放结果的可复现性存疑；\n- 上下文片段组合爆炸可能带来较高计算成本；\n- 当前信息不足以判断其支持的 agent 框架范围与集成方式。",
+  "tags": [
+    "agent",
+    "tooling",
+    "reasoning",
+    "open-source"
+  ],
+  "status": "analyzed",
+  "source_item_id": "50677082",
+  "collected_at": "2026-11-30T00:37:58+08:00",
+  "analyzed_at": "2026-11-30T00:41:03+08:00",
+  "model": "deepseek-flash",
+  "prompt_version": "pipeline-v1",
+  "author": "kekeandzeyu369",
+  "score": 2
+}

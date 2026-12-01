@@ -1,0 +1,23 @@
+{
+  "id": "hn-50656925",
+  "title": "Show HN: Graphvein – Trace calls to handlers and tables across repos, no LLM",
+  "source": "hacker_news",
+  "source_url": "https://github.com/graphvein/graphvein/",
+  "summary": "Graphvein 是一个本地运行、不依赖 LLM 的代码架构分析工具，可跨仓库追踪路由、处理器与数据库表的调用关系，支持多语言框架，并提供只读 MCP 服务器供 agent 查询。",
+  "content": "## 概述\n\nGraphvein 是作者 saptashwa 在 2025 年 10 月启动、历时约两个月开发的开源项目，动机源于使用 AI 辅助开发时架构知识被 agent 独占、开发者失去项目控制权的问题。它通过静态分析从代码中提取路由、表结构、请求/响应体等信息，构建可双向追溯的架构图，全程本地运行、不使用任何 LLM（包括本地 LLM），以避免幻觉和非确定性问题。\n\n## 技术亮点\n\n1. **确定性跨栈追踪**：支持从任意层（路由、handler、表）以 fan-out 方式双向追溯调用关系，并给出变更影响分析，覆盖零个或多个前端与一个或多个后端的组合项目。\n2. **广泛的语言与框架覆盖**：TypeScript/JavaScript（Express、Next.js、Angular、Prisma、Drizzle、Sequelize、TypeORM、Supabase 等）、Python（FastAPI、SQLModel）、Go（net/http、chi、gin、GORM）、Rust（Axum、Tauri commands、Diesel）；SQL 数据库经 Postgres 测试，Java、C#、Dart 在预览版中仅提供结构。\n3. **面向 agent 的只读 MCP 服务器**：agent 可获取经 Graphvein 验证的信息，无需在文件中反复 grep；同时可从项目提取 OpenAPI 规范并提供类似 Swagger 的 try-it 模式。\n\n## 质量评分与理由\n\n内容信息密度较高，功能描述具体且附带框架清单与边界说明（如 Java/C#/Dart 仅结构、LLM 支持为未来可选项），来源为作者自述的 Show HN 帖，热度仅 3 分、1 条评论，缺乏第三方验证与基准数据。作为早期预览项目，其设计思路（确定性核心 + 可选 LLM 增强）有明确价值，但成熟度与社区反馈有限，故评为 6 分。\n\n## 质量评分\n\n6/10 — 功能描述具体且边界清晰，但来源为作者自述、热度仅 3 分且无第三方验证或基准数据。",
+  "tags": [
+    "tooling",
+    "mcp",
+    "open-source",
+    "framework",
+    "orchestration"
+  ],
+  "status": "analyzed",
+  "source_item_id": "50656925",
+  "collected_at": "2026-11-27T22:08:41+08:00",
+  "analyzed_at": "2026-11-27T22:10:55+08:00",
+  "model": "deepseek-flash",
+  "prompt_version": "pipeline-v1",
+  "author": "saptashwa",
+  "score": 3
+}

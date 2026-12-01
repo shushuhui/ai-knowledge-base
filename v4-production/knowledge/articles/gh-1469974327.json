@@ -1,0 +1,22 @@
+{
+  "id": "gh-1469974327",
+  "title": "beombeim-alt/Workday-Completes-C1.ai-Acquisition-Nov-23-Agentic-Identity-Clean-Billing-Ownership — Workday just completed its acquisition of agentic identity platform C1.ai on November 23, 2026—highlighting why clear identity and ownership boundaries matter just as much on the payment side when teams manage AI tools and software seats.",
+  "source": "github_trending",
+  "source_url": "https://github.com/beombeim-alt/Workday-Completes-C1.ai-Acquisition-Nov-23-Agentic-Identity-Clean-Billing-Ownership",
+  "summary": "该内容以Workday收购agentic身份平台C1.ai为引子，讨论团队管理AI工具与软件席位时，身份与归属边界在支付侧同样重要，但仓库本身未提供可验证的技术实现或数据。",
+  "content": "## 概述\n\n该仓库标题与简介围绕一则商业事件展开：Workday于2026年11月23日完成对agentic身份平台C1.ai的收购，并由此引申出一个观点——当团队管理AI工具和软件席位时，清晰的身份与归属边界在支付侧同样重要。仓库Topics包含ai、apple、applepay、coregold，但给定信息中未说明这些标签与正文的具体技术关联。\n\n## 技术亮点\n\n1. **agentic身份视角**：内容将agentic身份平台与软件席位、支付归属问题联系起来，提示AI工具管理中的身份边界问题。\n2. **支付侧归属边界**：强调身份与所有权边界不仅影响访问控制，也影响计费与席位归属，属于AI工具治理的延伸话题。\n3. **商业事件驱动**：以收购事件作为切入点，讨论企业AI工具管理中的治理议题。\n\n## 质量评分与理由\n\n给定信息仅包含标题、简介和Topics，未提供代码、架构说明、数据集或可复现实验，无法验证其技术深度与实现质量。内容更接近商业评论或观点性描述，而非可评估的技术项目。因此评分偏低，建议读者将其视为话题线索而非技术参考。\n\n## 结论\n\n该内容提出了AI工具治理中身份与计费归属的有趣角度，但缺乏可验证的技术细节，技术知识库价值有限。\n\n## 质量评分\n\n3/10 — 仅有标题与简介，无代码、架构或数据支撑，内容偏商业评论，技术可验证性低。",
+  "tags": [
+    "agent",
+    "safety",
+    "tooling"
+  ],
+  "status": "discarded",
+  "source_item_id": "1469974327",
+  "collected_at": "2026-11-30T00:37:58+08:00",
+  "analyzed_at": "2026-11-30T00:39:48+08:00",
+  "model": "deepseek-flash",
+  "prompt_version": "pipeline-v1",
+  "author": "beombeim-alt",
+  "score": 58,
+  "discard_reason": "spam 治理 2026-12-01：刷榜垃圾内容（coregold-usdt-vcc / llm-router / session-rotator / 论文代写·面试作弊特征）"
+}

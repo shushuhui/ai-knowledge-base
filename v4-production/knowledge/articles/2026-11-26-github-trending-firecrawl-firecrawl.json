@@ -1,0 +1,17 @@
+{
+  "id": "gh-787076358",
+  "title": "firecrawl/firecrawl — 把网页抓取并转换为 LLM 可用格式的接口，供 Agent 获取实时网页数据",
+  "source": "github_trending",
+  "source_url": "https://github.com/firecrawl/firecrawl",
+  "summary": "把网页抓取并转换为 LLM 可用格式的接口，供 Agent 获取实时网页数据。",
+  "content": "## 概述\n\nFirecrawl 为 Agent 提供网页搜索与抓取的知识基础设施：把网页抓取下来并转换为 LLM 可用的格式，让 Agent 能获取实时网页数据，而不必自建抓取管线。\n\n## 亮点\n\n- **输出面向 LLM**：将网页转换为 Markdown 或结构化数据，并可处理 JS 渲染页面。\n- **端点齐全**：提供 scrape、crawl、map、search 等端点，支持自托管部署。\n- **降低接入成本**：面向 Agent 与 RAG 场景，用单一接口替代自建抓取管线。\n\n## 评分与理由\n\nGitHub 热度 210523 stars，分析质量评分 7/10。它是 Agent 数据获取的常见基础设施，接入成本低、直接可用；但同类方案多、技术差异有限。快照中「550+ 数据源」的说法未在官方 README 核验到，因此不计入评分。\n\n## 适用场景与建议\n\n适合需要给 Agent 或 RAG 管线补充实时网页数据的项目，尤其是希望避免自行维护爬虫与解析逻辑的团队。建议先以受控站点验证抓取质量与 JS 渲染覆盖，再考虑自托管以控制成本与合规边界。",
+  "tags": ["tooling", "rag", "agent", "open-source"],
+  "status": "analyzed",
+  "author": "firecrawl",
+  "score": 210523,
+  "source_item_id": "787076358",
+  "collected_at": "2026-11-26T20:06:57+08:00",
+  "analyzed_at": "2026-11-26T20:40:52+08:00",
+  "model": "deepseek-chat",
+  "prompt_version": "v1"
+}

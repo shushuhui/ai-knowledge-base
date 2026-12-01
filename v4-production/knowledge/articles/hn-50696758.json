@@ -1,0 +1,21 @@
+{
+  "id": "hn-50696758",
+  "title": "Crawling individual hiring posts on X/LinkedIn with BERT instead of an LLM",
+  "source": "hacker_news",
+  "source_url": "https://github.com/samyak112/Good-Job",
+  "summary": "介绍用BERT而非LLM抓取X/LinkedIn上单条招聘帖的GitHub项目Good-Job，HN热度仅2分、无评论。",
+  "content": "## 概述\n\n该内容来自 Hacker News，标题为《Crawling individual hiring posts on X/LinkedIn with BERT instead of an LLM》，指向 GitHub 项目 samyak112/Good-Job。从标题可知，项目尝试用 BERT 类模型替代大语言模型，来识别和抓取 X（原 Twitter）与 LinkedIn 上的单条招聘帖。给定信息仅包含标题、链接、作者与热度（2 分、0 评论），未提供实现细节、数据规模或效果指标。\n\n## 技术亮点\n\n1. **轻量模型替代 LLM**：以 BERT 这类编码器模型承担招聘帖识别任务，思路是在特定分类场景下用更小、更便宜的模型替代通用 LLM，降低推理成本。\n2. **面向社交平台的招聘信息抽取**：目标数据源为 X 与 LinkedIn 的非结构化帖子，属于典型的短文本、噪声多的信息抽取场景。\n3. **开源可复现**：以 GitHub 仓库形式发布，便于他人查看与复现，但给定信息未说明其数据集、训练方式与评测结果。\n\n## 质量评分与理由\n\n评分：4/10。理由：选题具有实用价值，用 BERT 替代 LLM 做特定分类是合理且常见的工程取舍；但当前可获取的信息极为有限——仅有标题与链接，HN 热度仅 2 分、无评论，缺乏模型细节、数据来源、评测指标与对比实验。无法验证其方法有效性与可复现性，因此只能给出偏低的保守评分。若后续补充基准测试与开源数据，评分可显著提升。\n\n## 局限\n\n给定信息不足以判断该项目是否真正实现、是否包含训练代码与评估流程，读者需自行访问仓库核实。",
+  "tags": [
+    "llm",
+    "evaluation",
+    "open-source"
+  ],
+  "status": "analyzed",
+  "source_item_id": "50696758",
+  "collected_at": "2026-12-01T04:38:26+08:00",
+  "analyzed_at": "2026-12-01T04:40:42+08:00",
+  "model": "deepseek-flash",
+  "prompt_version": "pipeline-v1",
+  "author": "spidy__",
+  "score": 2
+}

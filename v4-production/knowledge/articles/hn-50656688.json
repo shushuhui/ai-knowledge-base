@@ -1,0 +1,23 @@
+{
+  "id": "hn-50656688",
+  "title": "Show HN: Neui – Go web apps with a built-in AI agent",
+  "source": "hacker_news",
+  "source_url": "https://github.com/doors-dev/neui",
+  "summary": "Neui 将服务端驱动的 Go Web 框架与 AI agent 合并为同一技术栈，把每个页面变成 agent 运行环境，支持 UI 标注、上下文数据、动态工具、沙箱脚本与 MCP 连接器，并对比 C",
+  "content": "## 概述\n\nNeui 是一个把 AI agent 与 Web 框架整合为单一技术栈的开源项目，底层是服务端驱动的 Go Web 框架 doors，Neui 在其上把每个页面转化为 agent harness。开发者可在标记中标注 agent 可访问的链接、输入框和按钮，暴露上下文数据，并以渲染按钮的同样方式为 agent 定义工具，无需额外端点或生命周期管理。项目还内置隔离文件工作区、沙箱脚本（code mode）、完整聊天体验（线程列表、历史、消息编辑、全文搜索、消息队列、自动压缩）以及 MCP 连接器、网页搜索和 .xlsx 工具。\n\n## 技术亮点\n\n1. **页面即 agent 运行环境**：agent 能看见并操作 UI，通过标注限定可访问元素，既能辅助用户操作，也能用脚本自动化；工具与 UI 元素在同一套标记中声明，降低集成成本。\n2. **服务端 agent 线程**：相比 Copilot Kit，agent 线程运行在服务端，浏览器无法改写历史或工具来滥用 LLM 后端，同时减少流量、加快工具循环；系统提示与工具列表在运行期间不变，可缓存并保持热态。\n3. **拉取式定向 UI 同步与自带沙箱**：agent 只监控与任务相关的 UI 部分，而非把完整状态附加到每条用户消息；项目本身已是带沙箱的 harness，只需接入模型，支持 Claude、GPT、Gemini、DeepSeek 及任意 OpenAI 兼容提供方。\n\n## 质量评分与理由\n\n评分：6/10。项目定位清晰，功能描述具体，提供可运行的演示应用，采用 Apache-2.0 许可，且作者有两年框架积累，工程可信度较好。但项目首个版本仅发布约三周，仍处于早期优化系统指令的阶段，Hacker News 热度仅 2 分且无评论，缺乏外部验证与基准数据；同时明确承认不具栈无关性，适用面受限。综合看属于有想法但尚未经过社区检验的早期项目。",
+  "tags": [
+    "agent",
+    "framework",
+    "llm",
+    "tooling",
+    "open-source"
+  ],
+  "status": "analyzed",
+  "source_item_id": "50656688",
+  "collected_at": "2026-11-27T22:08:41+08:00",
+  "analyzed_at": "2026-11-27T22:11:43+08:00",
+  "model": "deepseek-flash",
+  "prompt_version": "pipeline-v1",
+  "author": "derstruct",
+  "score": 2
+}

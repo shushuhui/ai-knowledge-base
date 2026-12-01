@@ -1,0 +1,21 @@
+{
+  "id": "gh-1131202426",
+  "title": "meta/astryx — An open source design system that's fully customizable and agent ready",
+  "source": "github_trending",
+  "source_url": "https://github.com/meta/astryx",
+  "summary": "Meta 开源设计系统，可完全自定义，并面向 Agent 使用场景做了适配。",
+  "content": "## 概述\n\n`astryx` 是 Meta 开源的设计系统，仓库自述只有一句话：完全可自定义，并且是 agent ready（面向 Agent 就绪）。它代表了前端基础设施的一种新取向——组件与设计体系不再只服务人类开发者，也开始考虑被 Agent 消费和操作。\n\n## 亮点\n\n- **大厂组件库背书**：出自 Meta 的开源设计系统，在组件抽象、可访问性与工程实践上通常有成熟积累，采用时的信任成本较低。\n- **完全可自定义**：强调可按团队品牌与产品需要进行改造，而不是锁死在一套固定视觉规范里，适合有自有设计语言的组织。\n- **agent ready 定位**：明确把「可被 Agent 使用」作为设计目标，反映前端 UI 层开始主动适配 Agent 消费的趋势，而不再只是被动等待 Agent 适配。\n- **关注度上升**：热度约 3.3 万星，说明 Agent 前端基础设施正获得社区实质关注。\n\n## 评分与理由\n\n质量评分 6/10。理由：设计系统与 Agent 结合是值得关注的趋势信号，且有大厂背景；但仓库说明仅一句话，缺少实现细节、API 形态与可验证能力，当前可据以判断的信息量有限，因此给到「值得了解」而非「直接有帮助」的档位。\n\n## 适用场景与建议\n\n适合正在搭建前端设计体系、并希望未来引入 Agent 生成或修改界面的团队作为参考。建议接入前先核实其组件覆盖范围、文档完备度与 agent ready 的具体实现方式（是否提供机器可读元数据、结构化组件描述等），避免仅凭定位描述就纳入技术选型。",
+  "tags": [
+    "agent",
+    "open-source",
+    "tooling"
+  ],
+  "status": "analyzed",
+  "author": "meta",
+  "score": 33000,
+  "source_item_id": "1131202426",
+  "collected_at": "2026-11-25T20:17:01+08:00",
+  "analyzed_at": "2026-11-25T20:39:52+08:00",
+  "model": "deepseek-chat",
+  "prompt_version": "v1"
+}

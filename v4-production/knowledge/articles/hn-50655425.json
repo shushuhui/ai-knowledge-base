@@ -1,0 +1,22 @@
+{
+  "id": "hn-50655425",
+  "title": "LLM Position Bias: Does Naming an Option First Change an AI's Answer?",
+  "source": "hacker_news",
+  "source_url": "https://techstackups.com/articles/llm-position-bias/",
+  "summary": "文章探讨大语言模型的选择位置偏差：选项命名顺序是否影响AI答案，属于LLM评测与可靠性议题，HN热度仅2分且无评论。",
+  "content": "## 概述\n\n本文来自 techstackups.com，经 Hacker News 收录（2 分、0 条评论），标题为《LLM Position Bias: Does Naming an Option First Change an AI's Answer?》。文章聚焦大语言模型在多项选择式任务中的**位置偏差（position bias）**：当同一组选项以不同顺序呈现时，模型的选择是否会随之改变。这类问题直接关系到 LLM 作为评测对象或评测工具时的可靠性——若答案受选项排列影响，则基准测试分数与下游决策都可能被系统性噪声污染。\n\n## 技术亮点\n\n1. **问题切口具体**：以“先命名哪个选项”这一最小变量切入，属于对 LLM 输出稳定性的可控扰动实验思路，便于复现与扩展。\n2. **与评测实践强相关**：位置偏差是 benchmark 设计与 prompt 编排中需要规避的常见陷阱，文章主题对评测方法学有直接参考价值。\n3. **贴近实际使用场景**：选择题、排序题、候选方案对比等交互形式广泛存在于 AI 应用中，顺序敏感性会影响用户可见结果的一致性。\n\n## 质量评分与理由\n\n**评分：5/10。** 文章主题切中 LLM 评测与可靠性中的真实问题，具备方法学讨论价值；但给定信息仅包含标题、链接与极低的社区热度（2 分、0 评论），无法核实其是否包含实验设计、样本规模、模型清单与统计结论，也未提供可验证的数据或复现材料。因此只能确认选题相关性，无法确认论证深度与结论稳健性，评为中等。\n\n## 局限说明\n\n本分析仅基于提供的元信息，未读取原文正文；关于实验方法、模型范围与结果的具体判断需以原文为准。",
+  "tags": [
+    "llm",
+    "evaluation",
+    "prompt-engineering",
+    "reasoning"
+  ],
+  "status": "analyzed",
+  "source_item_id": "50655425",
+  "collected_at": "2026-11-27T22:08:41+08:00",
+  "analyzed_at": "2026-11-27T22:11:34+08:00",
+  "model": "deepseek-flash",
+  "prompt_version": "pipeline-v1",
+  "author": "ritzaco",
+  "score": 2
+}

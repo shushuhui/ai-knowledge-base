@@ -1,0 +1,21 @@
+{
+  "id": "gh-1079356098",
+  "title": "tradermonty/claude-trading-skills — Claude Code skills for equity investors and traders — market analysis, technical charting, economic calendars, screeners, and trading strategy development.",
+  "source": "github_trending",
+  "source_url": "https://github.com/tradermonty/claude-trading-skills",
+  "summary": "面向股票投资者与交易者的 Claude Code 技能集，涵盖市场分析、技术图表、经济日历、选股器与交易策略开发。",
+  "content": "## 概述\n\n`claude-trading-skills` 是一组面向股票投资者与交易者的 Claude Code 技能，把交易领域的常见工作流封装成可被编码 Agent 调用的技能。它是「领域知识 → Agent 技能」这一模式在金融垂直场景中的具体实践。\n\n## 亮点\n\n- **领域技能组织示范**：把 Claude Code 的技能模式迁移到股票投资领域，可作为其他垂直领域设计技能集的参考模板。\n- **覆盖五个环节**：包括市场分析、技术图表、经济日历、选股器与交易策略开发，基本对应交易决策链的主要步骤。\n- **填补领域知识缺口**：交易领域术语与流程密集，技能化封装能把隐性经验转成 Agent 可复用的操作单元。\n- **受众明确**：热度约 8.4 千星，受众集中于交易者群体，说明垂直技能在小众但高需求人群中具备吸引力。\n\n## 评分与理由\n\n质量评分 5/10。理由：用 Claude Code 技能封装交易领域能力，对「技能化」思路有参考价值；但它受众局限于股票交易者，与通用 AI/LLM/Agent 实践关联较弱，且涉及金融合规与投资风险边界，通用价值有限，故给 5 分。\n\n## 适用场景与建议\n\n适合关注垂直领域技能设计方法的开发者，或希望用 Agent 辅助整理行情、图表与经济日历信息的交易者。必须强调：其输出不构成投资建议，任何策略结论都需独立验证；生产使用前应明确数据来源与合规要求，并对自动生成策略做严格的回测与风控约束。",
+  "tags": [
+    "agent",
+    "tooling",
+    "coding-agent"
+  ],
+  "status": "analyzed",
+  "author": "tradermonty",
+  "score": 8392,
+  "source_item_id": "1079356098",
+  "collected_at": "2026-11-25T20:17:01+08:00",
+  "analyzed_at": "2026-11-25T20:39:52+08:00",
+  "model": "deepseek-chat",
+  "prompt_version": "v1"
+}

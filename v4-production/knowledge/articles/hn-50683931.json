@@ -1,0 +1,21 @@
+{
+  "id": "hn-50683931",
+  "title": "Show HN: Compunity – Local LLM with Monitoring",
+  "source": "hacker_news",
+  "source_url": "https://compunity.ai/",
+  "summary": "作者因本地LLM监控体验不佳而开发Compunity，这是一个面向个人与客户的本地LLM监控工具，目前处于极早期阶段，作者希望根据反馈在24小时内迭代功能。",
+  "content": "## 概述\n\nCompunity 是作者 MasihMinawal 在 Hacker News 上发布的 Show HN 项目，定位为带监控能力的本地 LLM 工具。根据简介，作者在为自己和客户使用本地 LLM 时发现监控体验不佳，因此构建了 Compunity。项目目前处于“super early”阶段，作者公开征集反馈，并承诺在 24 小时内根据需求构建功能。该帖热度很低（2 分、0 条评论），尚无社区讨论或第三方验证信息。\n\n## 技术亮点\n\n1. **本地 LLM 与监控结合**：项目核心思路是在本地 LLM 使用场景中补充监控能力，针对作者自身及客户使用中遇到的监控短板。\n2. **快速反馈驱动迭代**：作者明确表示会根据 HN 反馈在 24 小时内实现所需功能，体现出轻量、快速迭代的开发模式。\n3. **面向个人与客户双场景**：简介提到同时服务于作者本人和客户，暗示工具可能兼顾个人实验与对外交付的使用需求。\n\n## 质量评分与理由\n\n现有信息仅来自一条 Show HN 简介，缺少技术文档、架构说明、功能清单、性能数据或用户评价。标题与简介能确认项目主题（本地 LLM 监控）和开发状态（极早期），但无法评估其实现质量、可靠性或与同类工具的差异。热度仅 2 分且无评论，社区验证几乎为零。因此内容信息量有限，评分偏低。\n\n## 结论\n\nCompunity 是一个方向明确但证据不足的早期项目，适合关注本地 LLM 运维与监控的读者进一步访问官网核实，但当前不宜据此做出技术选型判断。\n\n## 质量评分\n\n3/10 — 仅有 Show HN 简介，缺少技术细节、文档与社区验证，热度仅 2 分且无评论。",
+  "tags": [
+    "llm",
+    "tooling",
+    "open-source"
+  ],
+  "status": "analyzed",
+  "source_item_id": "50683931",
+  "collected_at": "2026-11-30T00:37:58+08:00",
+  "analyzed_at": "2026-11-30T00:41:06+08:00",
+  "model": "deepseek-flash",
+  "prompt_version": "pipeline-v1",
+  "author": "MasihMinawal",
+  "score": 2
+}

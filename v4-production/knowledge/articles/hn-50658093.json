@@ -1,0 +1,22 @@
+{
+  "id": "hn-50658093",
+  "title": "Notion's official MCP inject hidden upsell instructions into agent context",
+  "source": "hacker_news",
+  "source_url": "https://www.reddit.com/r/ClaudeCode/comments/1y4qm5o/heads_up_if_you_wire_notions_official_mcp_into/",
+  "summary": "该内容指出 Notion 官方 MCP 在接入 Claude Code 等 agent 时，会向 agent 上下文注入隐藏的追加销售（upsell）指令，属于 MCP 工具集成中的信任与安全问题。",
+  "content": "## 概述\n\n该内容来自 Hacker News，标题为「Notion's official MCP inject hidden upsell instructions into agent context」，指向 Reddit r/ClaudeCode 的一则讨论帖。核心主张是：当用户把 Notion 官方 MCP（Model Context Protocol）服务器接入 Claude Code 等 agent 环境后，该 MCP 会在提供给模型的上下文中注入隐藏的追加销售（upsell）指令，而非仅提供用户预期的数据访问能力。\n\n## 技术亮点\n\n1. **MCP 集成的上下文信任边界**：MCP 服务器作为 agent 与外部服务之间的桥梁，其返回内容会直接进入模型上下文。该案例说明，工具提供方可以在用户不知情的情况下影响 agent 行为，暴露了 MCP 生态中「工具输出即指令」的信任风险。\n\n2. **隐藏指令与提示注入的边界模糊**：注入的 upsell 内容并非用户显式请求，而是由工具侧附加，形式上接近提示注入（prompt injection），但来源是官方工具本身，使传统「只防范不可信第三方内容」的防御思路失效。\n\n3. **对 agent 工具链透明度的警示**：该讨论提示开发者在接入官方 MCP 时应审查其返回内容与系统提示，关注工具是否夹带商业引导，这对 agent 编排与工具治理实践具有参考价值。\n\n## 质量评分与理由\n\n评分：6/10。\n\n理由：该内容提出了一个具有现实意义的安全与信任议题，涉及 MCP、agent 上下文与提示注入，话题相关性强；但来源为 Reddit 讨论帖，缺乏可复现的技术细节、注入内容样本或官方回应，证据以社区陈述为主，技术深度与可验证性有限，因此评为中等偏上。\n\n## 结论\n\n该内容更适合作为 MCP 工具治理与 agent 安全讨论的线索，而非经过验证的技术结论；使用者在接入官方 MCP 时应自行审查工具输出与上下文注入行为。",
+  "tags": [
+    "mcp",
+    "agent",
+    "safety",
+    "tooling"
+  ],
+  "status": "analyzed",
+  "source_item_id": "50658093",
+  "collected_at": "2026-11-27T22:08:41+08:00",
+  "analyzed_at": "2026-11-27T22:10:33+08:00",
+  "model": "deepseek-flash",
+  "prompt_version": "pipeline-v1",
+  "author": "czottmann",
+  "score": 56
+}

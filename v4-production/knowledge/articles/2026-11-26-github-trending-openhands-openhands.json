@@ -1,0 +1,17 @@
+{
+  "id": "gh-771302083",
+  "title": "OpenHands/OpenHands — 在沙箱中执行编码、调试与命令行的 AI 软件开发 Agent 平台",
+  "source": "github_trending",
+  "source_url": "https://github.com/OpenHands/OpenHands",
+  "summary": "在沙箱中执行编码、调试与命令行的 AI 软件开发 Agent 平台。",
+  "content": "## 概述\n\nOpenHands 是一个 AI 驱动的软件开发 Agent 平台，可在沙箱内执行编码、调试与命令行等开发任务，同时提供 CLI 与图形界面两种使用方式。\n\n## 亮点\n\n- **隔离沙箱运行**：在隔离沙箱内运行代码、调试与终端命令，降低对宿主环境的风险。\n- **双入口**：同时提供 CLI 与图形界面，兼顾脚本化与交互式使用。\n- **基准基线**：长期作为 SWE-bench 等软件工程基准的常用开源基线之一。\n\n## 评分与理由\n\nGitHub 热度 94387 stars，分析质量评分 7/10。它是软件工程 Agent 的代表性开源平台，沙箱运行时设计实用；但赛道拥挤、本期无新增量，定在「直接有帮助」的下限偏上。\n\n## 适用场景与建议\n\n适合需要让 Agent 在受控环境中完成编码、调试与命令执行任务的团队，也适合用作软件工程基准的对照基线。建议明确沙箱的挂载与网络权限边界后再接入真实仓库。",
+  "tags": ["coding-agent", "agent", "tooling", "benchmark"],
+  "status": "analyzed",
+  "author": "OpenHands",
+  "score": 94387,
+  "source_item_id": "771302083",
+  "collected_at": "2026-11-26T20:06:57+08:00",
+  "analyzed_at": "2026-11-26T20:40:52+08:00",
+  "model": "deepseek-chat",
+  "prompt_version": "v1"
+}

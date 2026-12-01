@@ -1,0 +1,21 @@
+{
+  "id": "gh-1473769186",
+  "title": "Ndarrr07/pro-llm-api-hub — Pro LLM API Hub: Structured Dataset of Large Language Model Interfaces",
+  "source": "github_trending",
+  "source_url": "https://github.com/Ndarrr07/pro-llm-api-hub",
+  "summary": "Pro LLM API Hub 是一个以 HTML 呈现的结构化数据集仓库，汇总大语言模型 API 接口信息，主题涵盖免费 API、免费 LLM 资源与 awesome-list，热度 211。",
+  "content": "## 概述\n\nPro LLM API Hub（仓库 Ndarrr07/pro-llm-api-hub）定位为“大语言模型接口的结构化数据集”，以 HTML 为主要语言，在 GitHub Trending 上获得约 211 的热度。从仓库简介与 Topics 看，其核心内容是整理 LLM API 的清单式资源，涵盖 ai-api、api-list、awesome-list、dataset、free-api、free-apis、free-llm、free-llm-api、free-resources、free-tier 等方向，偏向为开发者提供可检索的接口索引，而非提供模型训练或推理框架本身。\n\n## 技术亮点\n\n1. **结构化数据集定位**：以 dataset 为主题，将分散的 LLM 接口信息组织为可复用的结构化资源，便于下游检索与二次加工。\n2. **聚焦免费与免费额度资源**：free-api、free-llm-api、free-tier 等标签表明其重点覆盖低成本接入场景，对个人开发者与原型验证较友好。\n3. **清单式组织形态**：awesome-list 与 api-list 标签显示其采用社区常见的清单组织方式，以 HTML 呈现，便于浏览与分享。\n\n## 质量评分与理由\n\n该仓库主题明确、标签体系清晰，作为 LLM 接口索引类资源具有一定实用价值；但给定信息中未包含具体接口数量、字段结构、更新频率、许可证或数据校验机制等细节，也未见评测或基准类内容，因此难以判断数据完整性与维护质量。综合来看，其价值主要体现在资源聚合层面，技术深度有限，评分定为 6 分。\n\n## 适用场景\n\n适合需要快速查找 LLM API 入口、尤其是免费或免费额度接口的开发者作为参考索引；若用于生产选型，仍需自行核验各接口的可用性、配额与条款。\n\n## 质量评分\n\n6/10 — 主题明确且标签清晰，属 LLM 接口清单类数据集，但给定信息缺少接口数量、字段结构、更新频率与许可证等细节，技术深度有限。",
+  "tags": [
+    "dataset",
+    "llm",
+    "tooling"
+  ],
+  "status": "analyzed",
+  "source_item_id": "1473769186",
+  "collected_at": "2026-11-29T00:29:37+08:00",
+  "analyzed_at": "2026-11-29T00:30:13+08:00",
+  "model": "deepseek-flash",
+  "prompt_version": "pipeline-v1",
+  "author": "Ndarrr07",
+  "score": 211
+}

@@ -1,0 +1,17 @@
+{
+  "id": "hn-50151390",
+  "title": "Harness Engineering 101: The LLM is the brain, the harness is the body",
+  "source": "hacker_news",
+  "source_url": "https://github.com/IsuruMaduranga/harness-engineering-101",
+  "summary": "以 16 章与约 300 行纯 Python 玩具 Agent，把 Agent 解释为围绕无状态 LLM JSON 数组的 harness 补丁集。",
+  "content": "## 概述\n\n《Harness Engineering 101》把 Agent 还原成一个朴素程序：LLM API 本身无状态，每一轮都要把整段对话作为 JSON 数组重新发送；harness 就是负责构造、维护并保护这个数组的那段代码。作者 Isuru Wijesiri 用 16 章、一个约 300 行的纯 Python 玩具 Agent，按「先出现具体故障 → 打最小补丁 → 核算补丁成本」的顺序逐步展开。\n\n## 亮点\n\n- **单一心智模型**：框架、工具调用、子 Agent、MCP、RAG 都被解释为对同一个循环的补丁，缓解抽象焦虑。\n- **故障驱动叙事**：每章从一个真实失败开场，例如上下文窗口塞满、循环中途跑偏、同步等待阻塞真实世界。\n- **代码可运行**：`src/harness/` 按阶段拆成单文件，读者可跟随章节从零重建玩具 harness。\n\n## 主要内容\n\nPart I 讲线路层的基础：JSON 数组、下一 token 黑盒、工具到函数的映射、Agent 循环与缓存顺序；Part II 讲长任务压力下的上下文预算、子 Agent 分叉上下文、运行中操控与后台任务；Part III 把框架、MCP/Skills/Hooks、调试统一回那个数组；Part IV 讨论护栏、编码 Agent 案例与 RAG。附录补充多模型路由、worktree 隔离、Plan Mode，以及重试、限流与流式传输。\n\n## 适用场景与建议\n\n适合希望从第一性原理理解 Agent 实现的工程师。建议先跑通玩具 harness 与章节代码，再对照现成框架，看清每个抽象各自修补的是哪一个具体故障。",
+  "tags": ["agent", "orchestration", "llm"],
+  "status": "analyzed",
+  "author": "isuruwijesiri",
+  "score": 132,
+  "source_item_id": "50151390",
+  "collected_at": "2026-11-27T13:52:40+08:00",
+  "analyzed_at": "2026-11-27T13:52:40+08:00",
+  "model": "deepseek-chat",
+  "prompt_version": "v1"
+}

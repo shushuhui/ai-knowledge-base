@@ -1,0 +1,21 @@
+{
+  "id": "hn-50705835",
+  "title": "AI hasn't saved you any time until you've checked its work",
+  "source": "hacker_news",
+  "source_url": "https://jeroensangers.com/2026/11/28/ai-hasnt-saved-you-any.html",
+  "summary": "文章讨论使用AI后必须核查其输出才算真正节省时间，强调验证环节的重要性。",
+  "content": "## 概述\n\n本文来自 Hacker News，标题为《AI hasn't saved you any time until you've checked its work》，作者 speckx。文章的核心观点是：AI 生成结果本身并不等于节省时间，只有在人工核查并确认其正确性之后，节省的时间才真正成立。当前热度较低（3 分、0 条评论），属于观点型短文，而非技术实现或实验报告。\n\n## 技术亮点\n\n1. **把“验证成本”纳入 AI 效率评估**：文章提醒读者，衡量 AI 收益时不能只看生成速度，还要计入检查、纠错和返工的时间，这为评估 AI 工具的实际价值提供了一个更完整的视角。\n2. **强调人工复核的必要性**：在代码生成、文档撰写等场景中，AI 输出可能存在错误或遗漏，未经核查直接采用会带来隐性风险，核查是使用流程中不可省略的一环。\n3. **对工作流的现实提醒**：该观点适用于各类 AI 辅助场景，提示团队在引入 AI 时同步设计审查机制，而不是把“生成完成”当作“任务完成”。\n\n## 质量评分与理由\n\n内容属于经验性观点文章，论证以常识和流程观察为主，未提供实验数据、基准测试或可复现的方法，技术深度有限；但观点清晰、对实际使用有提醒价值。综合来看，信息密度和可验证性一般，适合作为使用 AI 时的流程参考，而非技术研究材料。\n\n## 质量评分\n\n6/10",
+  "tags": [
+    "llm",
+    "evaluation",
+    "safety"
+  ],
+  "status": "analyzed",
+  "source_item_id": "50705835",
+  "collected_at": "2026-12-01T04:38:26+08:00",
+  "analyzed_at": "2026-12-01T04:40:38+08:00",
+  "model": "deepseek-flash",
+  "prompt_version": "pipeline-v1",
+  "author": "speckx",
+  "score": 3
+}

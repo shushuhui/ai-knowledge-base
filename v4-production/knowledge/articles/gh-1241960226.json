@@ -1,0 +1,22 @@
+{
+  "id": "gh-1241960226",
+  "title": "alibaba/open-code-review — Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
+  "source": "github_trending",
+  "source_url": "https://github.com/alibaba/open-code-review",
+  "summary": "阿里开源代码评审工具：确定性流水线加 LLM Agent 的混合架构，提供精确行级评论与多语言规则集，兼容 OpenAI 与 Anthropic。",
+  "content": "## 概述\n\n`open-code-review` 是阿里巴巴开源的代码评审工具，主打「混合架构」：由确定性流水线承担稳定、可复现的静态检查，由 LLM Agent 承担需要语义理解的评审工作。它宣称在阿里的规模下经过实战检验，并同时兼容 OpenAI 与 Anthropic 两类模型接口。\n\n## 亮点\n\n- **混合架构分工明确**：确定性流水线负责稳定检查，结果可复现、不随模型漂移；LLM Agent 负责语义级评审，弥补规则覆盖不到的上下文问题。二者互补，兼顾可靠性与理解力。\n- **内置多语言规则集**：规则覆盖 NPE（空指针）、线程安全、XSS、SQL 注入等常见缺陷与安全风险，直接命中代码评审中最容易漏掉的高危类型。\n- **精确到行级的评论**：反馈落在具体代码行上，而不是笼统的整文件点评，便于直接进入真实 PR 评审流程。\n- **大厂规模实战背景**：宣称在阿里规模下 battle-tested，并同时兼容 OpenAI 与 Anthropic，接入时对模型供应商的选择更灵活。\n\n## 评分与理由\n\n质量评分 8/10。理由：代码评审是 LLM Agent 落地最成熟的方向之一，该项目的工程化价值明确，混合架构也解决了纯 LLM 评审不稳定的痛点；但它属于成熟方向的工程化实现，并未改变行业格局，故未达 9–10 分。\n\n## 适用场景与建议\n\n适合已有 PR 流程、希望引入 AI 评审但又不放心完全交给模型的团队。建议先用确定性规则跑出高危项（注入、空指针、线程安全），再让 LLM Agent 处理可读性与设计层面的意见，并对行级评论做分级，避免噪声淹没关键问题。",
+  "tags": [
+    "coding-agent",
+    "tooling",
+    "llm",
+    "open-source"
+  ],
+  "status": "analyzed",
+  "author": "alibaba",
+  "score": 56233,
+  "source_item_id": "1241960226",
+  "collected_at": "2026-11-25T20:17:01+08:00",
+  "analyzed_at": "2026-11-25T20:39:52+08:00",
+  "model": "deepseek-chat",
+  "prompt_version": "v1"
+}

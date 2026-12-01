@@ -1,0 +1,21 @@
+{
+  "id": "hn-50660103",
+  "title": "Agent Harness",
+  "source": "hacker_news",
+  "source_url": "https://github.com/gnosh-ai/gnosh",
+  "summary": "Hacker News 上仅有一条低热度链接，指向 gnosh-ai/gnosh 仓库，标题为 Agent Harness，但给定信息未包含仓库功能、实现或数据细节，无法深入分析。",
+  "content": "## 概述\n\n本条内容来自 Hacker News，标题为“Agent Harness”，指向 GitHub 仓库 `gnosh-ai/gnosh`，作者为 jaekwon。该条目热度为 2 分，评论数为 0，属于极低关注度的提交。给定信息仅包含标题、链接与热度元数据，未提供仓库 README、代码结构、技术文档或任何功能描述，因此无法确认该项目的具体用途、实现方式或技术定位。\n\n## 技术亮点\n\n由于缺少实质内容，以下仅基于标题与来源做有限推断，不构成对功能的确认：\n\n1. **主题指向 agent 工具链**：标题中的“Agent Harness”通常暗示与智能体运行、编排或测试相关的工具框架，但给定信息未说明其具体能力。\n2. **开源仓库形态**：内容托管于 GitHub，具备开源项目的基本形态，但许可证、依赖与活跃度均未提供。\n3. **社区反馈缺失**：0 条评论与 2 分热度表明该提交尚未形成讨论，无法从社区侧获得技术评价。\n\n## 质量评分与理由\n\n质量评分：2/10。理由：给定信息仅为链接元数据，缺少可验证的技术描述、代码说明或评测数据，无法支撑对项目价值的实质判断；低热度与零评论进一步限制了信息量。若需严谨评估，应补充仓库 README、提交记录与文档内容。\n\n## 结论\n\n当前内容不足以形成可靠的技术分析，建议在获取仓库实际文档与代码后再行评估。",
+  "tags": [
+    "agent",
+    "tooling",
+    "open-source"
+  ],
+  "status": "analyzed",
+  "source_item_id": "50660103",
+  "collected_at": "2026-11-27T22:08:41+08:00",
+  "analyzed_at": "2026-11-27T22:11:47+08:00",
+  "model": "deepseek-flash",
+  "prompt_version": "pipeline-v1",
+  "author": "jaekwon",
+  "score": 2
+}

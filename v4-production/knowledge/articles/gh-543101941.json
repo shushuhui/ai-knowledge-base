@@ -1,0 +1,22 @@
+{
+  "id": "gh-543101941",
+  "title": "dream-num/univer — Build your own AI office with Univer Office SDK. Bring editing, calculation, collaboration, and file processing into your product for people and AI agents. Built on an extensible open-source core.",
+  "source": "github_trending",
+  "source_url": "https://github.com/dream-num/univer",
+  "summary": "Univer Office SDK 可用于自建 AI 办公套件：把编辑、计算、协作与文件处理能力接入自有产品，同时服务人类用户与 AI Agent。",
+  "content": "## 概述\n\n`univer` 以 SDK 的形式提供一整套办公能力，让团队可以在自有产品里「自建 AI 办公套件」：把编辑、计算、协作与文件处理接入进来，并且同一套能力同时面向人类用户与 AI Agent。它构建在可扩展的开源内核之上。\n\n## 亮点\n\n- **四类办公能力齐备**：以 SDK 形式提供表格/文档编辑、计算、协作与文件处理，覆盖了办公套件的核心能力面，而不是单点功能。\n- **人与 Agent 共用的能力层**：同一套能力同时服务人类用户与 AI Agent，契合「Agent 操作系统化」的趋势——办公对象正从纯 UI 交互转向可被程序化操作的实体。\n- **可扩展的开源内核**：基于开源内核，支持二次开发并嵌入自有产品，便于按业务需要裁剪与扩展。\n- **落地路径清晰**：可直接用于构建「AI 办公」类产品，省去从零实现电子表格引擎与协作模型的高成本。\n\n## 评分与理由\n\n质量评分 7/10。理由：把成熟的办公编辑与计算能力封装成 SDK 并对 Agent 开放，对正在做 AI 办公、文档或表格类产品的团队有直接可用价值；但它属于既有能力的 Agent 化封装，而非范式突破，因此在「直接有帮助」档位中偏上而非顶级。\n\n## 适用场景与建议\n\n适合需要在产品内嵌表格/文档编辑、并希望 Agent 能直接读写这些办公对象的场景，例如智能报表、自动化文档流水线、协作型知识库。建议评估时重点确认协作模型（并发编辑冲突处理）与 Agent 调用接口的稳定性，并检查开源许可是否与商业分发兼容。",
+  "tags": [
+    "agent",
+    "framework",
+    "open-source",
+    "tooling"
+  ],
+  "status": "analyzed",
+  "author": "dream-num",
+  "score": 31800,
+  "source_item_id": "543101941",
+  "collected_at": "2026-11-25T20:17:01+08:00",
+  "analyzed_at": "2026-11-25T20:39:52+08:00",
+  "model": "deepseek-chat",
+  "prompt_version": "v1"
+}

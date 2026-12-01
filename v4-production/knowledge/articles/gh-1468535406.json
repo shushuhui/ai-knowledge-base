@@ -1,0 +1,21 @@
+{
+  "id": "gh-1468535406",
+  "title": "tdelowar17-tech/coregold-usdt-vcc-openai-researcher-grants-lab-billing-guide — 11 月 23 日 OpenAI 正式开放新一轮科研人员资助申请（再发 5 万个名额），高校实验室和硕博团队用海外工具的频率越来越高——聊聊课题组在订软件、买算力、做报销对账时最实用的用卡门道。 Markdown",
+  "source": "github_trending",
+  "source_url": "https://github.com/tdelowar17-tech/coregold-usdt-vcc-openai-researcher-grants-lab-billing-guide",
+  "summary": "该内容以OpenAI科研资助申请为引子，实际讨论高校课题组使用海外工具时的用卡与报销对账经验，属于支付工具类推广内容，未涉及AI技术实现或研究。",
+  "content": "## 概述\n\n该仓库标题与简介以“11月23日OpenAI正式开放新一轮科研人员资助申请（再发5万个名额）”为切入点，声称面向高校实验室和硕博团队，讨论“订软件、买算力、做报销对账时最实用的用卡门道”。从Topics（ai、applepay、coregold、openai）与仓库命名（coregold-usdt-vcc-openai-researcher-grants-lab-billing-guide）看，内容核心是虚拟卡/支付工具的使用指南，而非AI技术本身。\n\n## 技术亮点\n\n1. **选题借势**：以OpenAI科研资助这一热点事件作为叙事入口，将读者注意力引向实验室采购与报销场景，选题角度贴近科研团队的实际事务性需求。\n2. **场景化描述**：简介中提及订软件、买算力、报销对账等具体环节，覆盖了课题组使用海外工具的常见流程，具备一定的场景代入感。\n3. **内容形态**：标注为Markdown，属于文档型仓库，便于阅读与传播。\n\n## 质量评分与理由\n\n从技术知识库的角度看，该内容存在明显不足：其一，未提供任何可验证的AI技术信息，OpenAI资助申请仅作为背景引子，正文重心在支付与用卡；其二，仓库命名包含coregold、usdt、vcc等支付相关词汇，带有明显的商业推广属性，与AI技术研究关联薄弱；其三，缺少代码、数据、实验或方法论等可复现的技术要素，难以作为技术资料沉淀。因此综合评分偏低，仅适合作为科研事务性话题的参考，不宜纳入AI技术知识体系。\n\n## 结论\n\n该内容更接近支付工具推广文案，技术含量有限，建议在技术知识库中谨慎收录或标注为非技术类内容。\n\n## 质量评分\n\n2/10 — 内容以OpenAI资助为引子讨论支付用卡与报销，未提供可验证的AI技术信息，且带有商业推广属性。",
+  "tags": [
+    "llm",
+    "tooling"
+  ],
+  "status": "discarded",
+  "source_item_id": "1468535406",
+  "collected_at": "2026-11-27T22:08:41+08:00",
+  "analyzed_at": "2026-11-27T22:09:57+08:00",
+  "model": "deepseek-flash",
+  "prompt_version": "pipeline-v1",
+  "author": "tdelowar17-tech",
+  "score": 67,
+  "discard_reason": "spam 治理 2026-12-01：刷榜垃圾内容（coregold-usdt-vcc / llm-router / session-rotator / 论文代写·面试作弊特征）"
+}
