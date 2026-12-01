@@ -21,10 +21,16 @@
 
 能力一览：
 - ``json_to_markdown`` / ``json_to_telegram`` / ``json_to_feishu``：单篇三渠道。
+- ``load_articles``：按日期加载文章 JSON（只读、不排序不过滤）。
 - ``generate_daily_digest``：当日简报，按 ``category`` 分组、每组 Top N，
   摘要优先用 ``key_insight``（缺失回退 ``summary``）；Telegram 超 4096 字
   自动截断并附完整内容链接。
 - ``digest_from_index``：只读 ``index.json`` 的快速预览，不读文章全文。
+
+调试提示：Telegram 推送报 ``Bad Request: can't parse entities: Character
+'X' is reserved`` 时，错误已点名未转义的字符——找到渲染该处的 f-string，
+用 ``escape_md``（= ``_escape_markdown_v2``）包住（链接目标用
+``_escape_link_target``，逐字段截断用 ``_truncate_escaped``）。
 """
 
 from __future__ import annotations
@@ -32,6 +38,8 @@ from __future__ import annotations
 import datetime
 import json
 import logging
+import re
+from collections.abc import Sequence
 from pathlib import Path
 from typing import Any
 
@@ -75,6 +83,65 @@ def _to_score(value: Any) -> float:
         return float(value)
     except (TypeError, ValueError):
         return 0.0
+
+
+# 正文内嵌质量评分的常见写法："质量评分：7/10"、"分析质量评分 7/10"、
+# "综合评分 7.5/10" 等，按前缀优先级依次尝试。
+_QUALITY_PATTERNS = (
+    re.compile(r"质量评分[：:\s]*(\d+(?:\.\d+)?)/10"),
+    re.compile(r"综合评分[：:\s]*(\d+(?:\.\d+)?)/10"),
+    re.compile(r"评分[：:\s]*(\d+(?:\.\d+)?)/10"),
+)
+
+
+def _extract_quality_score(content: str) -> float:
+    """从正文分析文本中提取质量评分并归一到 0-1 分制。
+
+    兼容 ``"质量评分：7/10"``、``"分析质量评分 7/10"``、``"综合评分 7.5/10"``
+    等写法；取第一个命中模式的首个分值并除以 10。
+
+    Args:
+        content: 文章 ``content`` 正文（含分析结论的长文本）。
+
+    Returns:
+        0-1 分制评分；正文无评分短语时返回 ``0.0``。
+    """
+    for pattern in _QUALITY_PATTERNS:
+        matched = pattern.search(content)
+        if matched:
+            try:
+                return min(float(matched.group(1)) / 10.0, 1.0)
+            except ValueError:
+                continue
+    return 0.0
+
+
+def _normalize_article(data: dict[str, Any]) -> dict[str, Any]:
+    """把采集器输出归一为 formatter 期待的文章字段。
+
+    采集器 schema 缺少 ``url`` / ``category`` / ``relevance_score`` 时按
+    以下规则派生（不修改原字典）：
+
+    - ``url``：回退 ``source_url``；
+    - ``category``：回退首个 ``tags`` 项，再回退 ``"其他"``；
+    - ``relevance_score``：回退正文内嵌的质量评分（``N/10`` 折算 0-1）。
+
+    Args:
+        data: 单篇文章原始字典。
+
+    Returns:
+        补齐派生字段后的新字典；显式提供的字段保持原值。
+    """
+    normalized = dict(data)
+    normalized["url"] = str(data.get("url") or data.get("source_url") or "")
+    if not data.get("category"):
+        tags = _to_tags(data.get("tags"))
+        normalized["category"] = tags[0] if tags else "其他"
+    if _to_score(data.get("relevance_score")) <= 0.0:
+        normalized["relevance_score"] = _extract_quality_score(
+            str(data.get("content", ""))
+        )
+    return normalized
 
 
 def _to_tags(value: Any) -> list[str]:
@@ -132,6 +199,10 @@ def _escape_markdown_v2(text: str) -> str:
         特殊字符（``_*[]()~` >#+-=|{}.!``）前加反斜杠的文本。
     """
     return "".join(f"\\{ch}" if ch in _TG_SPECIAL_CHARS else ch for ch in text)
+
+
+# 公开别名：教程/口述中的 ``escape_md`` 即上函数（Telegram MarkdownV2 转义）。
+escape_md = _escape_markdown_v2
 
 
 def _escape_link_target(url: str) -> str:
@@ -477,23 +548,68 @@ def _digest_feishu(
     }
 
 
-def generate_daily_digest(
+def load_articles(
     knowledge_dir: str | Path = "knowledge/articles",
     date: str | datetime.date | None = None,
-    top_n: int = 5,
-) -> dict[str, Any] | str:
-    """生成当日知识简报（Markdown / Telegram / 飞书三渠道）。
+) -> list[dict[str, Any]]:
+    """加载指定日期的文章 JSON。
 
-    扫描 ``knowledge_dir`` 下 ``{date}-*.json`` 文章文件，按
-    ``relevance_score`` 降序、再按 ``category`` 分组取每组前 ``top_n``
-    条汇总渲染。摘要优先使用 ``key_insight``（缺失回退 ``summary``）。
-    无法解析的文件记录日志后跳过。
+    扫描 ``knowledge_dir`` 下全部 ``*.json``（跳过 ``index.json`` 与
+    ``status=discarded`` 条目），按
+    ``collected_at`` 日期过滤目标日，并经 ``_normalize_article`` 补齐
+    ``url`` / ``category`` / ``relevance_score`` 派生字段。无法解析的
+    文件记录日志后跳过。不排序、不过滤，保持文件名顺序。
 
     Args:
         knowledge_dir: 文章目录，默认 ``knowledge/articles``。
         date: 统计日期；``None`` 表示今天，也接受 ``"YYYY-MM-DD"``
             字符串或 ``datetime.date`` 对象。
+
+    Returns:
+        归一化后的文章字典列表。
+    """
+    day = _resolve_date(date)
+    directory = Path(knowledge_dir)
+    articles: list[dict[str, Any]] = []
+    for path in sorted(directory.glob("*.json")):
+        if path.name == "index.json":
+            continue
+        try:
+            data = json.loads(path.read_text(encoding="utf-8"))
+        except (OSError, json.JSONDecodeError) as exc:
+            logger.warning("[Formatter] 跳过无法解析的文章 %s：%s", path.name, exc)
+            continue
+        if not isinstance(data, dict):
+            continue
+        if data.get("status") == "discarded":
+            continue
+        if str(data.get("collected_at", ""))[:10] != day:
+            continue
+        articles.append(_normalize_article(data))
+    return articles
+
+
+def generate_daily_digest(
+    knowledge_dir: str | Path = "knowledge/articles",
+    date: str | datetime.date | None = None,
+    top_n: int = 5,
+    articles: Sequence[dict[str, Any]] | None = None,
+) -> dict[str, Any] | str:
+    """生成当日知识简报（Markdown / Telegram / 飞书三渠道）。
+
+    扫描 ``knowledge_dir`` 下 ``collected_at`` 为当日的文章，按
+    ``relevance_score`` 降序、再按 ``category`` 分组取每组前 ``top_n``
+    条汇总渲染。摘要优先使用 ``key_insight``（缺失回退 ``summary``）。
+    无法解析的文件记录日志后跳过。
+
+    Args:
+        knowledge_dir: 文章目录，默认 ``knowledge/articles``；传了
+            ``articles`` 时忽略。
+        date: 统计日期；``None`` 表示今天，也接受 ``"YYYY-MM-DD"``
+            字符串或 ``datetime.date`` 对象。
         top_n: 每个 category 收录的最大条数，默认 5。
+        articles: 直接给定的文章集（如入口脚本质量过滤后的结果）；
+            ``None`` 表示从 ``knowledge_dir`` 加载。
 
     Returns:
         当日有文章时返回 ``{"markdown": ..., "telegram": ...,
@@ -501,16 +617,10 @@ def generate_daily_digest(
         ``"📭 {date} 暂无新增知识条目"``。
     """
     day = _resolve_date(date)
-    directory = Path(knowledge_dir)
-    articles: list[dict[str, Any]] = []
-    for path in sorted(directory.glob(f"{day}-*.json")):
-        try:
-            data = json.loads(path.read_text(encoding="utf-8"))
-        except (OSError, json.JSONDecodeError) as exc:
-            logger.warning("[Formatter] 跳过无法解析的文章 %s：%s", path.name, exc)
-            continue
-        if isinstance(data, dict):
-            articles.append(data)
+    if articles is None:
+        articles = load_articles(knowledge_dir, day)
+    else:
+        articles = [item for item in articles if isinstance(item, dict)]
     if not articles:
         return f"📭 {day} 暂无新增知识条目"
     articles.sort(
@@ -570,3 +680,57 @@ def digest_from_index(
         }
         for entry in matched[:top_n]
     ]
+
+
+def rebuild_index(
+    knowledge_dir: str | Path = "knowledge/articles",
+    index_path: str | Path | None = None,
+) -> Path:
+    """从文章文件重建 ``index.json`` 六字段快照。
+
+    全量扫描 ``knowledge_dir`` 下的文章 ``*.json``（跳过索引本身与
+    ``status=discarded`` 条目），
+    逐篇归一化后输出 ``id`` / ``title`` / ``url`` / ``category`` /
+    ``relevance_score`` / ``collected_at`` 六字段，按 ``collected_at``
+    降序写入索引。索引为派生物，可随时由文章重建。
+
+    Args:
+        knowledge_dir: 文章目录，默认 ``knowledge/articles``。
+        index_path: 索引输出路径；``None`` 表示 ``<knowledge_dir>/index.json``。
+
+    Returns:
+        写入的索引文件路径。
+
+    Raises:
+        OSError: 索引文件写入失败。
+    """
+    directory = Path(knowledge_dir)
+    path = Path(index_path) if index_path is not None else directory / "index.json"
+    entries: list[dict[str, Any]] = []
+    for file in sorted(directory.glob("*.json")):
+        if file.name == "index.json":
+            continue
+        try:
+            data = json.loads(file.read_text(encoding="utf-8"))
+        except (OSError, json.JSONDecodeError) as exc:
+            logger.warning("[Formatter] 跳过无法解析的文章 %s：%s", file.name, exc)
+            continue
+        if not isinstance(data, dict):
+            continue
+        if data.get("status") == "discarded":
+            continue
+        article = _normalize_article(data)
+        entries.append(
+            {
+                "id": article.get("id"),
+                "title": article.get("title"),
+                "url": article.get("url"),
+                "category": article.get("category"),
+                "relevance_score": _to_score(article.get("relevance_score")),
+                "collected_at": article.get("collected_at"),
+            }
+        )
+    entries.sort(key=lambda e: str(e.get("collected_at") or ""), reverse=True)
+    path.write_text(json.dumps(entries, ensure_ascii=False, indent=2), encoding="utf-8")
+    logger.info("[Formatter] 索引已重建 %s：共 %d 条", path, len(entries))
+    return path

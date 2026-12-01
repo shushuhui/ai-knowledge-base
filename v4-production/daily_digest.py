@@ -169,9 +169,11 @@ def main() -> None:
         help="统计日期 YYYY-MM-DD，缺省为今天",
     )
     args = parser.parse_args()
-    # Windows 控制台默认 GBK，中文日志会乱码，强制 UTF-8 输出。
-    if hasattr(sys.stdout, "reconfigure"):
-        sys.stdout.reconfigure(encoding="utf-8")
+    # Windows 控制台默认 GBK，中文日志会乱码，强制 UTF-8 输出
+    # （logging 默认写 stderr，两个流都要处理）。
+    for stream in (sys.stdout, sys.stderr):
+        if hasattr(stream, "reconfigure"):
+            stream.reconfigure(encoding="utf-8")
     logging.basicConfig(
         level=logging.INFO,
         format="%(asctime)s %(levelname)s %(message)s",

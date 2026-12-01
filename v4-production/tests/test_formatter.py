@@ -16,11 +16,15 @@ if str(_REPO_ROOT) not in sys.path:
     sys.path.insert(0, str(_REPO_ROOT))
 
 from distribution.formatter import (
+    _extract_quality_score,
+    _normalize_article,
     digest_from_index,
     generate_daily_digest,
     json_to_feishu,
     json_to_markdown,
     json_to_telegram,
+    load_articles,
+    rebuild_index,
 )
 
 
@@ -169,8 +173,8 @@ def test_digest_groups_by_category_with_top_n(tmp_path):
     assert "fw-best" in md and "fw-second" in md and "fw-third" not in md
     # 分组标题齐全，组间顺序 framework(0.9) → agent(0.85) → rag(0.5)
     assert md.index("framework") < md.index("agent") < md.index("rag")
-    # 缺 category 的文章归入“其他”
-    other = make_article(id="2026-04-11-005", category=None, title="no-cat")
+    # 缺 category 且无 tags 的文章归入“其他”（有 tags 时归入 tags[0]）
+    other = make_article(id="2026-04-11-005", category=None, tags=[], title="no-cat")
     (tmp_path / "2026-04-11-005.json").write_text(
         json.dumps(other, ensure_ascii=False), encoding="utf-8"
     )
@@ -236,6 +240,115 @@ def test_digest_from_index_reads_index_only(tmp_path):
     assert [item["id"] for item in preview] == ["hn-2", "hn-1"]
     assert preview[0]["title"] == "高分条目"
     assert preview[0]["relevance_score"] == 0.9
+
+
+# ---------------------------------------------------------------------------
+# 扩展 5：采集器 schema 归一化（url / category / relevance_score 派生）
+# ---------------------------------------------------------------------------
+
+
+def test_extract_quality_score_variants():
+    """正文质量评分的常见写法都能提取并折算 0-1。"""
+    assert _extract_quality_score("质量评分：7/10。") == 0.7
+    assert _extract_quality_score("分析质量评分 8/10") == 0.8
+    assert _extract_quality_score("综合评分 7.5/10") == 0.75
+    assert _extract_quality_score("没有评分短语") == 0.0
+
+
+def test_normalize_article_derives_missing_fields():
+    """缺 url/category/relevance_score 时按 source_url/tags/正文派生。"""
+    raw = {
+        "id": "hn-1",
+        "title": "t",
+        "source_url": "https://example.com/a",
+        "tags": ["agent", "rag"],
+        "content": "……质量评分：6/10。",
+    }
+    normalized = _normalize_article(raw)
+    assert normalized["url"] == "https://example.com/a"
+    assert normalized["category"] == "agent"
+    assert normalized["relevance_score"] == 0.6
+    assert "url" not in raw
+
+
+def test_normalize_article_keeps_explicit_fields():
+    """显式给出的 url/category/relevance_score 不被派生值覆盖。"""
+    raw = {
+        "url": "https://explicit.example",
+        "category": "explicit-cat",
+        "relevance_score": 0.9,
+        "tags": ["x"],
+        "content": "质量评分：1/10",
+    }
+    normalized = _normalize_article(raw)
+    assert normalized["url"] == "https://explicit.example"
+    assert normalized["category"] == "explicit-cat"
+    assert normalized["relevance_score"] == 0.9
+
+
+def test_load_articles_filters_by_collected_at_and_skips_index(tmp_path):
+    """load_articles 按 collected_at 过滤日期并跳过 index.json。"""
+    keep = make_article(id="keep-1", collected_at="2026-04-11T08:00:00+08:00")
+    other_day = make_article(id="other-1", collected_at="2026-04-12T08:00:00+08:00")
+    (tmp_path / "hn-1.json").write_text(json.dumps(keep), encoding="utf-8")
+    (tmp_path / "hn-2.json").write_text(json.dumps(other_day), encoding="utf-8")
+    (tmp_path / "index.json").write_text(json.dumps([keep]), encoding="utf-8")
+    articles = load_articles(knowledge_dir=tmp_path, date="2026-04-11")
+    assert [a["id"] for a in articles] == ["keep-1"]
+
+
+def test_load_articles_normalizes_v3_schema(tmp_path):
+    """采集器 schema（source_url/tags/正文评分）加载后已归一化。"""
+    raw = {
+        "id": "hn-9",
+        "title": "v3",
+        "source_url": "https://example.com/b",
+        "tags": ["llm"],
+        "content": "分析质量评分 7/10",
+        "collected_at": "2026-04-11T04:00:00+08:00",
+    }
+    (tmp_path / "hn-9.json").write_text(json.dumps(raw), encoding="utf-8")
+    articles = load_articles(knowledge_dir=tmp_path, date="2026-04-11")
+    assert articles[0]["url"] == "https://example.com/b"
+    assert articles[0]["category"] == "llm"
+    assert articles[0]["relevance_score"] == 0.7
+
+
+def test_rebuild_index_writes_six_fields_sorted(tmp_path):
+    """rebuild_index 输出六字段并按 collected_at 降序。"""
+    early = make_article(id="a-1", collected_at="2026-04-10T08:00:00+08:00")
+    late = make_article(id="a-2", collected_at="2026-04-11T08:00:00+08:00")
+    (tmp_path / "a-1.json").write_text(json.dumps(early), encoding="utf-8")
+    (tmp_path / "a-2.json").write_text(json.dumps(late), encoding="utf-8")
+    path = rebuild_index(knowledge_dir=tmp_path)
+    data = json.loads(path.read_text(encoding="utf-8"))
+    assert [e["id"] for e in data] == ["a-2", "a-1"]
+    assert set(data[0]) == {
+        "id",
+        "title",
+        "url",
+        "category",
+        "relevance_score",
+        "collected_at",
+    }
+    assert data[0]["relevance_score"] == 0.9
+
+
+def test_load_and_index_skip_discarded(tmp_path):
+    """status=discarded 的条目不进日报加载、不进索引。"""
+    live = make_article(id="live-1", collected_at="2026-04-11T08:00:00+08:00")
+    spam = make_article(
+        id="spam-1",
+        collected_at="2026-04-11T09:00:00+08:00",
+        status="discarded",
+        discard_reason="spam",
+    )
+    (tmp_path / "live-1.json").write_text(json.dumps(live), encoding="utf-8")
+    (tmp_path / "spam-1.json").write_text(json.dumps(spam), encoding="utf-8")
+    articles = load_articles(knowledge_dir=tmp_path, date="2026-04-11")
+    assert [a["id"] for a in articles] == ["live-1"]
+    data = json.loads(rebuild_index(knowledge_dir=tmp_path).read_text(encoding="utf-8"))
+    assert [e["id"] for e in data] == ["live-1"]
 
 
 def test_digest_from_index_missing_file_returns_empty(tmp_path):
