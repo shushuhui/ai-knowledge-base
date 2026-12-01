@@ -23,11 +23,13 @@ from distribution import publisher as pub
 from distribution.publisher import (
     BasePublisher,
     FeishuPublisher,
+    FilePublisher,
     PublisherConfigError,
     PublishResult,
     TelegramPublisher,
     build_default_publishers,
     publish_daily_digest,
+    publish_file,
 )
 
 _TG_ENV = ("TELEGRAM_BOT_TOKEN", "TELEGRAM_CHAT_ID", "TELEGRAM_TARGET_CHAT_ID")
@@ -319,3 +321,123 @@ def test_publish_daily_digest_channels_strict(monkeypatch):
         asyncio.run(
             publish_daily_digest(publishers=[StubPublisher()], channels=["telegram"])
         )
+
+
+def test_publish_file_writes_and_creates_dirs(tmp_path):
+    """publish_file 自动建父目录并以 UTF-8 落盘。"""
+    target = tmp_path / "out" / "digest.md"
+    path = publish_file("你好 📚", target)
+    assert path == target
+    assert target.read_text(encoding="utf-8") == "你好 📚"
+
+
+def test_file_publisher_send_digest(tmp_path):
+    """FilePublisher 写 digest-日期.md；dict 取 markdown，str 原样写入。"""
+    out = tmp_path / "exports"
+    publisher = FilePublisher(output_dir=out, date="2026-11-26")
+
+    result = asyncio.run(publisher.send_digest({"markdown": "# 日报"}))
+    assert result == PublishResult(
+        channel="file",
+        success=True,
+        message_id=str((out / "digest-2026-11-26.md").resolve()),
+    )
+    assert (out / "digest-2026-11-26.md").read_text(encoding="utf-8") == "# 日报"
+
+    result = asyncio.run(publisher.send_digest("📭 暂无"))
+    assert result.success is True
+    assert (out / "digest-2026-11-26.md").read_text(encoding="utf-8") == "📭 暂无"
+
+    result = asyncio.run(publisher.send_digest({"telegram": "x"}))
+    assert result.success is False
+    assert "markdown" in result.error
+
+
+def test_file_publisher_send_message_rejects_dict(tmp_path):
+    """FilePublisher.send_message 不接受 dict 内容。"""
+    publisher = FilePublisher(output_dir=tmp_path, date="2026-11-26")
+    result = asyncio.run(publisher.send_message({"a": 1}))
+    assert result.success is False
+
+
+def test_http_retry_transient_then_success(monkeypatch):
+    """429 等暂时性失败退避重试，恢复后正常返回。"""
+    monkeypatch.setattr(pub, "_RETRY_BASE_DELAY", 0.0)
+    calls = []
+
+    async def flaky(url, payload):
+        """两次 429 后成功。
+
+        Args:
+            url: 请求地址。
+            payload: 消息体。
+
+        Returns:
+            前两次 429，第三次 200。
+        """
+        calls.append(url)
+        if len(calls) < 3:
+            return 429, {"error": "Too Many Requests"}
+        return 200, {"ok": True}
+
+    monkeypatch.setattr(pub, "_http_post_once", flaky)
+    status, body = asyncio.run(pub._http_post_json("https://x", {}))
+    assert status == 200
+    assert body == {"ok": True}
+    assert len(calls) == 3
+
+
+def test_http_retry_exhausted(monkeypatch):
+    """重试耗尽后返回最后一次结果；异常同样重试 3 次后抛出。"""
+    monkeypatch.setattr(pub, "_RETRY_BASE_DELAY", 0.0)
+    calls = []
+
+    async def always_500(url, payload):
+        """恒返回 500。
+
+        Args:
+            url: 请求地址。
+        payload: 消息体。
+
+        Returns:
+            ``(500, "boom")``。
+        """
+        calls.append(1)
+        return 500, "boom"
+
+    monkeypatch.setattr(pub, "_http_post_once", always_500)
+    status, body = asyncio.run(pub._http_post_json("https://x", {}))
+    assert (status, body) == (500, "boom")
+    assert len(calls) == 3
+
+    async def always_raise(url, payload):
+        """恒抛网络异常。
+
+        Args:
+            url: 请求地址。
+            payload: 消息体。
+
+        Raises:
+            aiohttp.ClientError: 恒抛。
+        """
+        calls.append(1)
+        raise aiohttp.ClientError("net down")
+
+    monkeypatch.setattr(pub, "_http_post_once", always_raise)
+    calls.clear()
+    with pytest.raises(aiohttp.ClientError):
+        asyncio.run(pub._http_post_json("https://x", {}))
+    assert len(calls) == 3
+
+
+def test_publish_daily_digest_file_channel(monkeypatch, tmp_path):
+    """channels=["file"] 零凭据走通全链路：生成日报并落盘。"""
+    monkeypatch.chdir(tmp_path)
+    digest = {"markdown": "# 本地日报", "telegram": "tg", "feishu": {}}
+    monkeypatch.setattr(pub, "generate_daily_digest", lambda **kwargs: digest)
+    results = asyncio.run(publish_daily_digest(date="2026-11-26", channels=["file"]))
+    assert [r.channel for r in results] == ["file"]
+    assert results[0].success is True
+    target = tmp_path / "exports" / "digest-2026-11-26.md"
+    assert Path(results[0].message_id) == target
+    assert target.read_text(encoding="utf-8") == "# 本地日报"

@@ -12,13 +12,20 @@
 - ``TelegramPublisher``：Bot API 发送 MarkdownV2 消息，aiohttp 异步、
   总超时 30 秒。
 - ``FeishuPublisher``：自定义机器人 webhook 发送 interactive 卡片。
+- ``FilePublisher`` / ``publish_file``：把日报落盘为 Markdown（默认
+  ``exports/digest-YYYY-MM-DD.md``），零配置、无网络也能看。
 - ``PublishResult``：单次发布结果（channel / success / message_id / error）。
-- ``publish_daily_digest``：统一异步入口，生成日报并并发推送全渠道。
+- ``publish_daily_digest``：统一异步入口，生成日报并 ``asyncio.gather``
+  并发推送全渠道，失败互不影响。
+
+HTTP 层对 429/5xx/网络错误做指数退避重试（tenacity，至多 3 次），
+重试仍失败才折算 ``PublishResult`` 失败。
 
 环境变量：
 - Telegram：``TELEGRAM_BOT_TOKEN`` 与 ``TELEGRAM_CHAT_ID``（兼容旧名
   ``TELEGRAM_TARGET_CHAT_ID``）。
 - 飞书：``FEISHU_WEBHOOK_URL``。
+- 代理：``HTTPS_PROXY`` 等标准变量（``trust_env`` 生效）。
 """
 
 from __future__ import annotations
@@ -34,6 +41,13 @@ from pathlib import Path
 from typing import Any
 
 import aiohttp
+from tenacity import (
+    RetryCallState,
+    retry,
+    retry_if_exception_type,
+    retry_if_result,
+    stop_after_attempt,
+)
 
 from distribution.formatter import generate_daily_digest
 
@@ -42,17 +56,26 @@ logger = logging.getLogger(__name__)
 __all__ = [
     "BasePublisher",
     "FeishuPublisher",
+    "FilePublisher",
     "PublishResult",
     "PublisherConfigError",
     "TelegramPublisher",
     "build_default_publishers",
     "publish_daily_digest",
+    "publish_file",
 ]
 
 # 单次 HTTP 请求总超时（秒）。
 _TIMEOUT_SECONDS = 30.0
 _TELEGRAM_API_BASE = "https://api.telegram.org"
 _REDACTED = "***"
+
+# 失败重试：至多 3 次，指数退避 base * 2^(n-1)，封顶 _RETRY_MAX_DELAY。
+_RETRY_ATTEMPTS = 3
+_RETRY_BASE_DELAY = 1.0
+_RETRY_MAX_DELAY = 8.0
+# 这些状态码视为暂时性错误（限流 / 网关抖动），值得退避重试。
+_RETRY_STATUSES = frozenset({429, 500, 502, 503, 504})
 
 
 @dataclass(frozen=True)
@@ -134,8 +157,8 @@ class BasePublisher(ABC):
         return text
 
 
-async def _http_post_json(url: str, payload: dict[str, Any]) -> tuple[int, Any]:
-    """POST JSON 并返回状态码与响应体。
+async def _http_post_once(url: str, payload: dict[str, Any]) -> tuple[int, Any]:
+    """单次 POST JSON，不做重试（供重试包装层调用）。
 
     Args:
         url: 请求地址。
@@ -159,6 +182,77 @@ async def _http_post_json(url: str, payload: dict[str, Any]) -> tuple[int, Any]:
         return response.status, body
 
 
+def _retry_wait(retry_state: RetryCallState) -> float:
+    """指数退避策略：``base * 2^(n-1)``，封顶 ``_RETRY_MAX_DELAY``。
+
+    Args:
+        retry_state: tenacity 重试状态。
+
+    Returns:
+        本次重试前的等待秒数。
+    """
+    delay = _RETRY_BASE_DELAY * (2 ** (retry_state.attempt_number - 1))
+    return min(delay, _RETRY_MAX_DELAY)
+
+
+def _is_transient_outcome(outcome: tuple[int, Any]) -> bool:
+    """判断响应状态码是否为暂时性错误。
+
+    Args:
+        outcome: ``_http_post_once`` 的返回值。
+
+    Returns:
+        状态码属于 ``_RETRY_STATUSES`` 时为 ``True``。
+    """
+    return outcome[0] in _RETRY_STATUSES
+
+
+def _retry_error_outcome(retry_state: RetryCallState) -> Any:
+    """重试耗尽时的收尾：返回最后一次结果，最后一次是异常则原样抛出。
+
+    Args:
+        retry_state: tenacity 重试状态。
+
+    Returns:
+        最后一次调用的结果。
+
+    Raises:
+        BaseException: 最后一次调用以异常结束时，抛出该异常。
+    """
+    outcome = retry_state.outcome
+    return outcome.result() if outcome is not None else None
+
+
+@retry(
+    stop=stop_after_attempt(_RETRY_ATTEMPTS),
+    wait=_retry_wait,
+    retry=(
+        retry_if_result(_is_transient_outcome)
+        | retry_if_exception_type((aiohttp.ClientError, TimeoutError, ValueError))
+    ),
+    retry_error_callback=_retry_error_outcome,
+)
+async def _http_post_json(url: str, payload: dict[str, Any]) -> tuple[int, Any]:
+    """POST JSON 并返回状态码与响应体（带指数退避重试）。
+
+    429/5xx/网络错误视为暂时性失败，退避后至多重试 3 次；重试耗尽后
+    返回最后一次响应，或以最后一次异常抛出。
+
+    Args:
+        url: 请求地址。
+        payload: JSON 消息体。
+
+    Returns:
+        ``(status, body)``；``body`` 已按 JSON 解析（可能非 dict）。
+
+    Raises:
+        aiohttp.ClientError: 连接或协议错误（重试耗尽后仍失败）。
+        TimeoutError: 总耗时超过 30 秒（重试耗尽后仍失败）。
+        ValueError: 响应体不是合法 JSON（重试耗尽后仍失败）。
+    """
+    return await _http_post_once(url, payload)
+
+
 class TelegramPublisher(BasePublisher):
     """Telegram Bot API 推送渠道。
 
@@ -166,6 +260,11 @@ class TelegramPublisher(BasePublisher):
     变量 ``TELEGRAM_BOT_TOKEN``、``TELEGRAM_CHAT_ID``（兼容旧名
     ``TELEGRAM_TARGET_CHAT_ID``），缺失时抛出 ``PublisherConfigError``。
     网络请求使用 aiohttp，总超时 30 秒；错误信息中的 token 会被脱敏。
+
+    渠道限制（以官方文档为准）：单条消息 ≤ 4096 字符（formatter 已做
+    截断）；建议单会话 ≈ 1 条/秒、全 bot ≈ 30 条/秒，超限返回 429 并带
+    ``retry_after``，本模块按指数退避重试至多 3 次；鉴权为 URL 中的
+    bot token，注意勿落入日志（本类已脱敏）。
     """
 
     channel = "telegram"
@@ -300,6 +399,11 @@ class FeishuPublisher(BasePublisher):
     发送 interactive 卡片；配置来自构造参数或环境变量
     ``FEISHU_WEBHOOK_URL``，缺失时抛出 ``PublisherConfigError``。
     错误信息中的 webhook URL 会被脱敏。
+
+    渠道限制（以官方文档为准）：自定义机器人 ≈ 100 次/分钟，超限返回
+    非 0 code，本模块按指数退避重试至多 3 次；鉴权在 webhook URL 本身
+    （可另配加签/关键词/IP 白名单），URL 勿落入日志（本类已脱敏）；
+    卡片消息体积较大，注意别超平台单条上限。
     """
 
     channel = "feishu"
@@ -388,11 +492,107 @@ class FeishuPublisher(BasePublisher):
         return text.replace(self._webhook_url, _REDACTED)
 
 
-# 渠道名到构造类的注册表（dict 保序：telegram 在前、feishu 在后）。
+def publish_file(content: str, filename: str | Path) -> Path:
+    """把文本内容写入文件（UTF-8，自动创建父目录，同名覆盖）。
+
+    Args:
+        content: 要写入的文本内容。
+        filename: 目标文件路径。
+
+    Returns:
+        写入后的文件路径。
+
+    Raises:
+        OSError: 目录创建或文件写入失败。
+    """
+    path = Path(filename)
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_text(content, encoding="utf-8")
+    logger.info("[Publisher] file 已写入 %s", path)
+    return path
+
+
+class FilePublisher(BasePublisher):
+    """文件导出渠道：把日报落盘为 Markdown，零凭据、无网络也能看。
+
+    默认写入 ``exports/digest-YYYY-MM-DD.md``（对齐 AGENTS.md：``exports/``
+    为人读派生汇总、非真相源，可随时重建，同名覆盖）。适合 Telegram 未
+    配置时本地预览，或留档后另行分发。渠道限制：无（仅受本地磁盘约束）。
+    成功时 ``message_id`` 为写入文件的绝对路径。
+    """
+
+    channel = "file"
+
+    def __init__(
+        self,
+        output_dir: str | Path = "exports",
+        date: str | datetime.date | None = None,
+    ) -> None:
+        """初始化文件导出渠道。
+
+        Args:
+            output_dir: 输出目录，默认 ``exports``。
+            date: 文件名用的日期；``None`` 表示发送当天，也接受
+                ``"YYYY-MM-DD"`` 字符串或 ``datetime.date`` 对象。
+        """
+        self._output_dir = Path(output_dir)
+        if isinstance(date, datetime.datetime):
+            date = date.date()
+        self._date = date.isoformat() if isinstance(date, datetime.date) else date
+
+    def _target(self) -> Path:
+        """计算目标文件路径。
+
+        Returns:
+            ``{output_dir}/digest-{date}.md``；日期缺省取当天。
+        """
+        day = self._date or datetime.date.today().isoformat()
+        return self._output_dir / f"digest-{day}.md"
+
+    async def send_message(self, message: str) -> PublishResult:
+        """把文本写入当日简报文件。
+
+        Args:
+            message: 纯文本内容（如 formatter 的 ``markdown`` 格式日报）。
+
+        Returns:
+            本次发布结果；成功时 ``message_id`` 为写入文件的绝对路径。
+        """
+        if not isinstance(message, str):
+            return self._failure("FilePublisher 仅接受文本内容")
+        try:
+            path = publish_file(message, self._target())
+        except OSError as exc:
+            return self._failure(str(exc))
+        return PublishResult(
+            channel=self.channel, success=True, message_id=str(path.resolve())
+        )
+
+    async def send_digest(self, digest: dict[str, Any] | str) -> PublishResult:
+        """把日报写入文件：dict 取 ``markdown`` 格式，字符串原样写入。
+
+        Args:
+            digest: 三格式 dict，或无文章时的提示字符串。
+
+        Returns:
+            本次发布结果；成功时 ``message_id`` 为文件路径。
+        """
+        if isinstance(digest, dict):
+            text = digest.get("markdown")
+            if not isinstance(text, str) or not text:
+                return self._failure("日报缺少 markdown 格式内容")
+            return await self.send_message(text)
+        return await self.send_message(str(digest))
+
+
+# 渠道名到构造类的注册表（dict 保序）。
 _CHANNEL_FACTORIES: dict[str, type[BasePublisher]] = {
     "telegram": TelegramPublisher,
     "feishu": FeishuPublisher,
+    "file": FilePublisher,
 }
+# 默认渠道：网络推送（file 是本地导出，需显式点名）。
+_DEFAULT_CHANNELS: tuple[str, ...] = ("telegram", "feishu")
 
 
 def build_default_publishers() -> list[BasePublisher]:
@@ -408,9 +608,9 @@ def build_default_publishers() -> list[BasePublisher]:
         PublisherConfigError: 两个渠道都未配置。
     """
     publishers: list[BasePublisher] = []
-    for factory in _CHANNEL_FACTORIES.values():
+    for name in _DEFAULT_CHANNELS:
         try:
-            publishers.append(factory())
+            publishers.append(_CHANNEL_FACTORIES[name]())
         except PublisherConfigError as exc:
             logger.warning("[Publisher] 跳过未配置的渠道：%s", exc)
     if not publishers:
@@ -420,14 +620,20 @@ def build_default_publishers() -> list[BasePublisher]:
     return publishers
 
 
-def _build_named_publishers(channels: Sequence[str]) -> list[BasePublisher]:
+def _build_named_publishers(
+    channels: Sequence[str],
+    date: str | datetime.date | None = None,
+) -> list[BasePublisher]:
     """按渠道名严格构建推送渠道。
 
     显式点名的渠道配置缺失时直接抛错（fail-fast），不静默跳过——
-    调用方点名了渠道，跳过会造成“以为发了其实没发”。
+    调用方点名了渠道，跳过会造成“以为发了其实没发”。``file`` 渠道
+    会把 ``date`` 传给 ``FilePublisher``，使文件名与日报日期一致。
 
     Args:
-        channels: 渠道名列表，可选 ``"telegram"`` / ``"feishu"``。
+        channels: 渠道名列表，可选 ``"telegram"`` / ``"feishu"`` / ``"file"``。
+        date: 统计日期，透传给 ``FilePublisher`` 命名文件；``None`` 表示
+            发送当天。
 
     Returns:
         与入参同序的渠道实例列表。
@@ -442,7 +648,10 @@ def _build_named_publishers(channels: Sequence[str]) -> list[BasePublisher]:
         if factory is None:
             known = " / ".join(sorted(_CHANNEL_FACTORIES))
             raise PublisherConfigError(f"未知渠道 {name!r}，可选：{known}")
-        publishers.append(factory())
+        if key == "file":
+            publishers.append(FilePublisher(date=date))
+        else:
+            publishers.append(factory())
     return publishers
 
 
@@ -452,6 +661,7 @@ async def publish_daily_digest(
     top_n: int = 5,
     publishers: Sequence[BasePublisher] | None = None,
     channels: Sequence[str] | None = None,
+    articles: Sequence[dict[str, Any]] | None = None,
 ) -> list[PublishResult]:
     """生成当日日报并并发推送到所有渠道。
 
@@ -466,8 +676,11 @@ async def publish_daily_digest(
         top_n: 每个 category 收录的最大条数，默认 5。
         publishers: 目标渠道实例；与 ``channels`` 二选一，都缺省时按
             环境变量构建默认渠道（未配置的跳过并告警）。
-        channels: 按名点播渠道，如 ``["telegram"]``；被点名渠道配置
-            缺失时直接抛错。与 ``publishers`` 互斥。
+        channels: 按名点播渠道，可选 ``"telegram"`` / ``"feishu"`` /
+            ``"file"``，如 ``["telegram"]``；被点名渠道配置缺失时直接
+            抛错。与 ``publishers`` 互斥。
+        articles: 直接给定的文章集（如 ``daily_digest.py`` 质量过滤后
+            的结果）；``None`` 表示从 ``knowledge_dir`` 加载。
 
     Returns:
         与目标渠道一一对应的发布结果列表。
@@ -479,11 +692,13 @@ async def publish_daily_digest(
     """
     if publishers is not None and channels is not None:
         raise ValueError("publishers 与 channels 只能二选一")
-    digest = generate_daily_digest(knowledge_dir=knowledge_dir, date=date, top_n=top_n)
+    digest = generate_daily_digest(
+        knowledge_dir=knowledge_dir, date=date, top_n=top_n, articles=articles
+    )
     if publishers is not None:
         targets = list(publishers)
     elif channels is not None:
-        targets = _build_named_publishers(channels)
+        targets = _build_named_publishers(channels, date=date)
     else:
         targets = build_default_publishers()
     outcomes = await asyncio.gather(
