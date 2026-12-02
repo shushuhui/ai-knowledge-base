@@ -1,0 +1,22 @@
+{
+  "id": "gh-1477327068",
+  "title": "lacquerflaky83/swarmui-cuda — Swarmui Cuda, Swarmui Cuda Windows, Swarmui Cuda, SwarmUI",
+  "source": "github_trending",
+  "source_url": "https://github.com/lacquerflaky83/swarmui-cuda",
+  "summary": "该仓库标题与简介重复堆砌 SwarmUI CUDA 关键词，Topics 混杂 ComfyUI、LLM、Ollama、Stable Diffusion 等，但缺乏实质技术说明，无法确认具体功能。",
+  "content": "## 概述\n\n该内容来自 GitHub Trending，仓库名为 `lacquerflaky83/swarmui-cuda`，作者为 lacquerflaky83，主要语言为 Python，热度 262。标题与简介均为“Swarmui Cuda, Swarmui Cuda Windows, Swarmui Cuda, SwarmUI”的重复堆砌，未提供任何功能描述、安装说明或架构信息。Topics 包含 comfyui、llm、ollama、stable-diffusion、swarmui、swarmui-2026、swarmui-cuda、swarmui-installer、swarmui-portable、swarmui-pro 等，指向 AI 图像生成与本地模型运行方向，但标签之间缺乏一致性，无法据此判断仓库真实用途。\n\n## 技术亮点\n\n1. **关键词覆盖广**：Topics 同时涉及 Stable Diffusion 图像生成（ComfyUI、SwarmUI）与 LLM 本地推理（Ollama），暗示可能面向本地 AI 工作流整合，但无代码或文档佐证。\n2. **疑似安装/便携形态**：`swarmui-installer`、`swarmui-portable` 等标签暗示可能提供 Windows 下的 CUDA 部署方案，但仓库未给出可验证的构建或运行说明。\n3. **Python 实现**：语言标注为 Python，与上述生态常见技术栈一致，但缺少目录结构、依赖清单等可核查信息。\n\n## 质量评分与理由\n\n质量评分：2/10。理由：标题与简介高度重复且无实质信息，Topics 堆砌且相互矛盾，缺少 README 级技术说明、代码结构或使用文档，无法验证其功能真实性与可用性；仅凭热度与标签不足以支撑技术价值判断。\n\n## 结论\n\n该仓库信息密度极低，存在关键词堆砌特征，建议在获得 README、提交记录或可运行代码后再做评估，当前不宜作为技术参考。",
+  "tags": [
+    "open-source",
+    "tooling",
+    "multimodal"
+  ],
+  "status": "discarded",
+  "source_item_id": "1477327068",
+  "collected_at": "2026-12-02T20:45:58+08:00",
+  "analyzed_at": "2026-12-02T20:46:39+08:00",
+  "model": "deepseek-flash",
+  "prompt_version": "pipeline-v1",
+  "author": "lacquerflaky83",
+  "score": 262,
+  "discard_reason": "spam: 标题词频堆砌（swarmui×≥3）"
+}

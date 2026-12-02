@@ -1,0 +1,22 @@
+{
+  "id": "hn-50718448",
+  "title": "Show HN: SideQuest – Let your AI agent hire a real person for real-world tasks",
+  "source": "hacker_news",
+  "source_url": "https://sidequestpays.com/",
+  "summary": "SideQuest 是一个让 AI 代理通过 MCP 连接器雇佣真人完成现实世界任务的服务，任务由 AI 发布并定义验收凭证，资金托管，真人接单后回传照片、答案或通话录音等证明。",
+  "content": "## 概述\n\nSideQuest 是作者 kehodaddo 在 Hacker News 发布的 Show HN 项目，定位为“让 AI 代理雇佣真人完成现实任务”的服务。作者自述最初尝试向消费者销售人形机器人，意识到时机未到，转而让 AI 付费请人处理物理世界的事务。该服务以 ChatGPT、Claude 及任意 MCP 客户端的连接器形式上线，用户可让 AI 处理待办清单，遇到无法完成的事项时“sidequest it”。AI 发布悬赏，附近的接单者（或远程任务如电话呼叫的任意地点接单者）领取并回传照片、答案、通话录音等凭证。\n\n## 技术亮点\n\n1. **MCP 连接器形态**：以 MCP 客户端可接入的方式提供服务，使 ChatGPT、Claude 等代理能直接调用外部真人劳动力，扩展了代理的工具边界。\n2. **AI 预先定义验收凭证**：由 AI 在发布任务时明确证明标准（照片、答案、录音），配合资金托管机制，形成“任务—凭证—付款”的闭环设计。\n3. **双向市场雏形**：上线数周已有约 1,000 人注册接单，说明供给侧已有初步规模，但需求侧与任务质量数据未披露。\n\n## 质量评分与理由\n\n内容来自作者自述的发布帖，热度仅 2 分、0 条评论，缺乏第三方验证与用户反馈。技术描述停留在产品机制层面，未提供任务成功率、争议处理、凭证真伪校验、隐私与安全等关键细节，也没有基准测试或数据支撑。作为概念演示具有新颖性，但信息完整度和可信证据有限，因此评为 5 分。\n\n## 风险提示\n\n让 AI 调度真人涉及支付托管、身份与隐私、凭证造假、任务合规等风险，原文均未展开说明，评估时需谨慎。\n\n## 质量评分\n\n5/10 — 作者自述的产品发布帖，机制描述清晰但热度仅 2 分、无评论与第三方验证，缺少任务成功率、凭证校验和安全合规等关键数据。",
+  "tags": [
+    "agent",
+    "mcp",
+    "tooling",
+    "orchestration"
+  ],
+  "status": "analyzed",
+  "source_item_id": "50718448",
+  "collected_at": "2026-12-02T20:45:58+08:00",
+  "analyzed_at": "2026-12-02T20:49:04+08:00",
+  "model": "deepseek-flash",
+  "prompt_version": "pipeline-v1",
+  "author": "kehodaddo",
+  "score": 2
+}

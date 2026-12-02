@@ -1,0 +1,22 @@
+{
+  "id": "gh-1478409324",
+  "title": "petrelfuse/gonzalomo-sdxl-workflows-local-ai — GonzaLomo SDXL Workflows, GonzaLomo SDXL Workflows Download Free Windows x64, GonzaLomo SDXL Workflows Pro Portable Studio Setup, Gonzalomo Sdxl Workflows Local AI",
+  "source": "github_trending",
+  "source_url": "https://github.com/petrelfuse/gonzalomo-sdxl-workflows-local-ai",
+  "summary": "该仓库标题与简介堆砌下载、免费、便携等关键词，声称提供GonzaLomo SDXL工作流，但未给出具体技术细节、文档或可验证功能，技术信息含量低。",
+  "content": "## 概述\n\n该仓库来自 GitHub Trending，标题为 petrelfuse/gonzalomo-sdxl-workflows-local-ai，简介重复罗列“GonzaLomo SDXL Workflows”“Download Free Windows x64”“Pro Portable Studio Setup”“Local AI”等短语，Topics 包含 ai、download、free、portable、pro、sdxl 等词，主要语言为 Python，热度约 218。\n\n从现有信息看，仓库围绕 SDXL（Stable Diffusion XL）工作流展开，定位为本地 AI 场景下的便携式工作流集合。但简介未说明工作流的具体组成、依赖版本、运行方式或输出效果，也未提供可核实的文档、示例或评测数据。\n\n## 技术亮点\n\n1. **SDXL 工作流主题**：仓库名称与标签指向 SDXL 图像生成工作流，属于本地 AI 生成方向，但未披露节点结构、模型配置或参数细节。\n2. **本地与便携定位**：简介强调 Local AI 与 Portable Studio Setup，暗示面向 Windows x64 的本地部署形态，但缺少安装步骤、环境要求等可验证信息。\n3. **Python 实现**：仓库标注语言为 Python，可能包含脚本或配置代码，但给定信息中无代码内容可供评估。\n\n## 质量评分与理由\n\n质量评分：3/10。\n\n理由：标题和简介高度关键词化，重复堆砌“download”“free”“pro”“portable”等营销式词汇，缺乏对工作流内容、技术架构、使用方法的具体描述；未提供文档、示例输出、依赖说明或评测结果，无法验证其实际功能与可用性。仅凭现有信息，难以判断其为真实技术项目还是以关键词获取流量的仓库。\n\n## 结论\n\n该内容技术信息密度低，建议在获得 README、代码结构或运行示例后再做进一步评估。",
+  "tags": [
+    "llm",
+    "multimodal",
+    "open-source"
+  ],
+  "status": "discarded",
+  "source_item_id": "1478409324",
+  "collected_at": "2026-12-02T20:45:58+08:00",
+  "analyzed_at": "2026-12-02T20:47:07+08:00",
+  "model": "deepseek-flash",
+  "prompt_version": "pipeline-v1",
+  "author": "petrelfuse",
+  "score": 218,
+  "discard_reason": "spam: 软件下载 SEO 堆砌（Download Free）"
+}

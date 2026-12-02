@@ -1,0 +1,20 @@
+{
+  "id": "hn-50719588",
+  "title": "Muse Charm: Meta's $299 AI agent pendant",
+  "source": "hacker_news",
+  "source_url": "https://www.meta.com/ca/muse-charm/",
+  "summary": "Hacker News 条目介绍 Meta 一款名为 Muse Charm 的 AI agent 吊坠，标价 299 美元，附产品页与讨论链接，但正文未提供技术细节。",
+  "content": "## 概述\n\n该内容来自 Hacker News，标题为「Muse Charm: Meta's $299 AI agent pendant」，指向 Meta 官网产品页（meta.com/ca/muse-charm/），并附有 HN 讨论链接。条目热度很低（3 分、1 条评论），简介仅包含链接信息，未给出任何产品规格、架构或功能描述。\n\n## 技术亮点\n\n1. **形态定位**：标题将产品描述为「AI agent pendant」（AI agent 吊坠），属于可穿戴硬件与 agent 结合的形态，但给定信息未说明其交互方式或模型能力。\n2. **价格信息**：标题标明 299 美元，是当前可确认的唯一量化信息，无法据此判断硬件配置或订阅模式。\n3. **信息缺口**：由于正文缺失，无法评估其推理部署、隐私处理或与 Meta AI 生态的集成方式，任何进一步推断都缺乏依据。\n\n## 质量评分与理由\n\n内容本身仅为链接聚合条目，缺少可分析的技术正文，热度与讨论量极低，无法支撑对产品技术能力的实质判断。作为技术知识库素材，其信息密度不足，需补充官方规格或评测后才能形成有效条目。\n\n## 质量评分\n\n3/10",
+  "tags": [
+    "agent",
+    "llm"
+  ],
+  "status": "analyzed",
+  "source_item_id": "50719588",
+  "collected_at": "2026-12-02T20:45:58+08:00",
+  "analyzed_at": "2026-12-02T20:48:13+08:00",
+  "model": "deepseek-flash",
+  "prompt_version": "pipeline-v1",
+  "author": "mgh2",
+  "score": 3
+}

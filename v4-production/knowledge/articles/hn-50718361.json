@@ -1,0 +1,22 @@
+{
+  "id": "hn-50718361",
+  "title": "Show HN: Sully – An assembly line for your code, one agent per ticket",
+  "source": "hacker_news",
+  "source_url": "https://www.sully.build",
+  "summary": "Sully 是一个面向代码开发的代理流水线工具，按工单分配独立代理，将代码任务组织为装配线式流程。",
+  "content": "## 概述\n\nSully 是作者 sulaimanh 在 Hacker News 的 Show HN 板块发布的项目，标题为“Show HN: Sully – An assembly line for your code, one agent per ticket”，项目主页为 https://www.sully.build。从标题与简介可知，其核心定位是把代码开发过程类比为“装配线”，并为每个工单（ticket）分配一个独立的代理（agent）来推进任务。\n\n需要说明的是，给定信息仅包含标题、URL、作者、热度（2 分）与评论数（0），没有更详细的功能描述、架构说明或使用文档，因此以下分析严格基于标题所传达的概念，不对未披露的实现细节做推测。\n\n## 技术亮点\n\n1. **按工单粒度的代理分配**：标题明确提出“one agent per ticket”，即每个工单对应一个代理。这种设计把任务边界与代理实例绑定，便于将开发工作拆分为可并行、可追踪的单元。\n2. **装配线式流程隐喻**：将代码开发组织为“assembly line”，暗示任务会沿固定阶段流转，代理在流水线中承担各自环节的工作，强调流程化与分工。\n3. **面向工程协作的编排思路**：该概念属于代理编排（orchestration）方向，关注如何把多个代理组织进实际开发流程，而非单一对话式助手。\n\n## 质量评分与理由\n\n**评分：4/10**\n\n理由：该项目在概念层面提出了“一工单一代��”的流水线式开发思路，方向与当前代理编排趋势契合；但给定信息仅有标题和链接，缺少功能细节、技术实现、基准测试或使用案例，Hacker News 热度仅 2 分且无评论，可验证的信息量非常有限，难以评估其实际效果与工程质量。因此给予中等偏下的评分，待更多公开材料后再做更准确判断。\n\n## 适用场景\n\n若该工具按标题所述实现，可能适用于需要将开发任务拆分为多个独立工单、并希望由代理自动推进的团队工作流。但由于缺乏文档佐证，实际能力需以项目主页内容为准。",
+  "tags": [
+    "agent",
+    "orchestration",
+    "tooling",
+    "coding-agent"
+  ],
+  "status": "analyzed",
+  "source_item_id": "50718361",
+  "collected_at": "2026-12-02T20:45:58+08:00",
+  "analyzed_at": "2026-12-02T20:49:00+08:00",
+  "model": "deepseek-flash",
+  "prompt_version": "pipeline-v1",
+  "author": "sulaimanh",
+  "score": 2
+}

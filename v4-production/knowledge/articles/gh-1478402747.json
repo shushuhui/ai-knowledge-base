@@ -1,0 +1,22 @@
+{
+  "id": "gh-1478402747",
+  "title": "lintel195/flux-local-ai — Flux, Flux Download Free Windows x64, Flux Pro Portable Studio Setup, Flux Local AI",
+  "source": "github_trending",
+  "source_url": "https://github.com/lintel195/flux-local-ai",
+  "summary": "该仓库标题与简介仅重复 Flux 下载、Windows x64 便携版等关键词，未提供可验证的技术说明、代码结构或使用文档，难以判断其真实功能与质量。",
+  "content": "## 概述\n\n该内容来自 GitHub Trending，仓库为 `lintel195/flux-local-ai`，作者 lintel195，主语言标注为 Python，热度 213。标题与简介高度重复，主要由“Flux”“Download Free Windows x64”“Pro Portable Studio Setup”“Local AI”等关键词堆叠构成，Topics 也以 `download`、`flux-free`、`flux-setup`、`free` 等下载导向词为主。\n\n## 技术亮点\n\n1. **主题指向本地 AI**：名称中出现 “local-ai”，暗示可能涉及本地部署或离线运行方向，但给定信息中没有任何架构、依赖或运行方式说明，无法确认具体技术实现。\n2. **跨平台分发意图**：标题强调 Windows x64 与 Portable 便携版，显示其定位可能偏向开箱即用的分发形态，而非库或框架。\n3. **Python 语言标注**：仓库语言为 Python，但缺少模块划分、入口脚本或依赖清单等可核验信息，无法评估工程完整度。\n\n## 质量评分与理由\n\n**评分：2/10**\n\n理由如下：第一，标题与简介几乎完全由搜索关键词拼接，缺乏对功能边界、适用场景和技术原理的清晰描述；第二，未提供 README 摘要、安装步骤、示例代码或测试信息，无法验证其是否真正实现所述能力；第三，Topics 集中于 download/free/setup 等词，与常见开源项目的技术标签习惯不符，存在以关键词获取曝光的嫌疑；第四，热度 213 不足以作为质量佐证。综合来看，该内容信息密度低、可验证性差，仅能作为待进一步人工核查的线索，不宜直接采信为可靠技术资料。",
+  "tags": [
+    "llm",
+    "open-source",
+    "tooling"
+  ],
+  "status": "discarded",
+  "source_item_id": "1478402747",
+  "collected_at": "2026-12-02T20:45:58+08:00",
+  "analyzed_at": "2026-12-02T20:47:18+08:00",
+  "model": "deepseek-flash",
+  "prompt_version": "pipeline-v1",
+  "author": "lintel195",
+  "score": 213,
+  "discard_reason": "spam: 软件下载 SEO 堆砌（Download Free）"
+}

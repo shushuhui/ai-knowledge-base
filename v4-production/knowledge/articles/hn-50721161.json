@@ -1,0 +1,20 @@
+{
+  "id": "hn-50721161",
+  "title": "Ask HN: What are your favorite agent skills?",
+  "source": "hacker_news",
+  "source_url": "https://news.ycombinator.com/item?id=50721161",
+  "summary": "HN 上一条低热度提问，作者询问用户常用的 agent 技能，并举例 GitHub 上的 skills 仓库，但帖子无评论、无实质技术内容。",
+  "content": "## 概述\n\n该内容来自 Hacker News 的 Ask HN 板块，标题为“What are your favorite agent skills?”，作者 kingkongjaffa。发帖动机是：强模型已能一次性完成部分任务，因此想了解社区当前仍在使用的 agent 技能，并希望获得 GitHub 等链接。帖子仅给出一个示例链接（mattpocock/skills），热度为 2，评论数为 0。\n\n## 技术亮点\n\n1. **关注点明确**：提问聚焦“agent 技能”的实用性与存续性，区分已被强模型一次性解决的能力与仍具价值的技能，体现对 agent 能力边界的观察。\n2. **社区征集导向**：以 Ask HN 形式征集真实使用经验与开源链接，若获得回复可形成技能清单，但当前尚无任何回复。\n3. **示例引用**：仅提供一个 GitHub 仓库作为“好技能”示例，未展开说明其具体实现或效果。\n\n## 质量评分与理由\n\n内容为提问帖，缺乏技术论述、数据、评测或实现细节；评论数为 0，未形成讨论；热度仅 2。其价值主要在于提出一个可讨论的问题，但就知识密度而言非常有限。因此评分偏低。\n\n## 结论\n\n该内容可作为 agent 技能话题的引子，但不构成可引用的技术资料；如需分析具体技能，应进一步查看所引 GitHub 仓库或等待社区回复。\n\n## 质量评分\n\n2/10 — 该帖为无评论、低热度的提问，仅含一个示例链接，缺乏实质技术内容与数据。",
+  "tags": [
+    "agent",
+    "tooling"
+  ],
+  "status": "analyzed",
+  "source_item_id": "50721161",
+  "collected_at": "2026-12-02T20:45:58+08:00",
+  "analyzed_at": "2026-12-02T20:49:17+08:00",
+  "model": "deepseek-flash",
+  "prompt_version": "pipeline-v1",
+  "author": "kingkongjaffa",
+  "score": 2
+}

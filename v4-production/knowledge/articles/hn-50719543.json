@@ -1,0 +1,21 @@
+{
+  "id": "hn-50719543",
+  "title": "Ask HN: How do I get LLM output to be more direct?",
+  "source": "hacker_news",
+  "source_url": "https://news.ycombinator.com/item?id=50719543",
+  "summary": "该 HN 提问者长期用 Claude 或 Codex 做项目与任务规划，因模型输出冗长而疲惫，寻求配置建议让 LLM 回复更直接简洁。帖子热度低，仅 2 分 2 评论，属经验求助而非技术方案。",
+  "content": "## 概述\n\n该内容来自 Hacker News 的 Ask HN 板块，作者 VladVladikoff 描述了自己的实际痛点：近期大量时间用于在写代码前规划项目与任务，常与 Claude 或 Codex 进行多轮长对话，模型输出的冗长内容让他感到疲惫，因此向社区征集配置建议，希望让模型回复更直接、简洁。帖子热度很低（2 分、2 条评论），本质是使用经验求助，而非系统性技术方案或可复现的评测结果。\n\n## 技术亮点\n\n1. **聚焦提示工程的实际痛点**：问题指向 LLM 输出风格控制，属于 prompt-engineering 的典型场景，即通过系统提示、输出格式约束或角色设定减少冗余表达。\n2. **面向编码工作流**：作者使用 Claude 与 Codex 进行编码前的规划对话，说明简洁输出对 coding-agent 类交互效率有直接影响，冗长回复会消耗阅读时间与注意力。\n3. **社区经验型知识**：此类 Ask HN 帖子的价值在于汇集实践者的配置技巧，但本贴评论极少，尚未形成可验证的结论。\n\n## 质量评分与理由\n\n内容真实反映了 LLM 输出冗长这一常见问题，场景具体，但信息量有限：没有提供具体配置、提示词示例或对比结果，评论仅 2 条，缺乏可操作方案与验证数据。作为技术知识条目，其参考价值偏向问题描述而非解决方案，因此评分偏低。\n\n## 结论\n\n该帖适合作为“LLM 输出简洁性控制”问题的需求样本，但若要形成知识库条目，需补充具体的提示工程方法、模型参数设置及效果对比。\n\n## 质量评分\n\n3/10 — 帖子仅为低热度（2 分、2 评论）的使用经验求助，未提供具体配置方案或可验证结果，信息量与可操作性有限。",
+  "tags": [
+    "prompt-engineering",
+    "llm",
+    "coding-agent"
+  ],
+  "status": "analyzed",
+  "source_item_id": "50719543",
+  "collected_at": "2026-12-02T20:45:58+08:00",
+  "analyzed_at": "2026-12-02T20:49:09+08:00",
+  "model": "deepseek-flash",
+  "prompt_version": "pipeline-v1",
+  "author": "VladVladikoff",
+  "score": 2
+}

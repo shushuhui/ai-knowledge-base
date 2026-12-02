@@ -1,0 +1,22 @@
+{
+  "id": "hn-50714432",
+  "title": "Giving an LLM agent 15 tools instead of 3 didn't degrade it (120 runs)",
+  "source": "hacker_news",
+  "source_url": "https://github.com/ai-agenticlife/canary",
+  "summary": "作者在120次运行中对比LLM agent使用3个与15个工具的表现，称工具数量增加未导致性能下降，并发布canary项目。",
+  "content": "## 概述\n\n该内容来自 Hacker News，标题为《Giving an LLM agent 15 tools instead of 3 didn't degrade it (120 runs)》，指向 GitHub 项目 ai-agenticlife/canary。作者 paulgagni 的核心主张是：将 LLM agent 可调用的工具从 3 个扩展到 15 个后，在 120 次运行中未观察到性能退化。该结论针对的是 agent 工具规模扩展这一常见工程顾虑。\n\n## 技术亮点\n\n1. **工具数量扩展的实证对比**：以 3 个工具与 15 个工具为两组条件，累计 120 次运行，直接检验“工具越多、选择越难”的假设。\n2. **可复现的项目载体**：结论以 GitHub 仓库 canary 形式公开，便于他人查看实验设置与运行方式。\n3. **面向 agent 工具编排的实践问题**：关注点落在工具注册与选择层面，而非模型训练本身，对构建工具调用型 agent 有直接参考价值。\n\n## 质量评分与理由\n\n评分：5/10。\n\n理由：该内容提出了一个具体且可检验的问题，并给出了运行次数（120 次）与工具数量对比（3 vs 15）等关键信息，方向具有实践意义。但现有信息仅为标题与简介，缺少任务类型、模型选择、评测指标、成功判定标准及统计显著性等细节，无法判断“未退化”结论的稳健性；Hacker News 热度仅 3 分、0 条评论，社区验证有限。因此评为中等分数，结论需结合仓库内实验细节进一步核实。\n\n## 适用场景\n\n适合关注 agent 工具编排、工具选择策略与 agent 评测方法的研究者和工程师参考，尤其可用于设计工具规模扩展实验时的对照思路。",
+  "tags": [
+    "agent",
+    "tooling",
+    "evaluation",
+    "llm"
+  ],
+  "status": "analyzed",
+  "source_item_id": "50714432",
+  "collected_at": "2026-12-02T20:45:58+08:00",
+  "analyzed_at": "2026-12-02T20:48:09+08:00",
+  "model": "deepseek-flash",
+  "prompt_version": "pipeline-v1",
+  "author": "paulgagni",
+  "score": 3
+}

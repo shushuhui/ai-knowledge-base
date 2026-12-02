@@ -1,0 +1,21 @@
+{
+  "id": "hn-50722108",
+  "title": "Bel-0 is the first end-to-end encrypted LLM",
+  "source": "hacker_news",
+  "source_url": "https://bel.belfortlabs.com/about/how-bel-0-works",
+  "summary": "介绍 Bel-0 端到端加密 LLM 的文章链接，来自 Hacker News，热度仅 2 分、1 条评论，正文内容未提供，无法核实其技术细节。",
+  "content": "## 概述\n\n该条目来自 Hacker News，标题为「Bel-0 is the first end-to-end encrypted LLM」，指向 belfortlabs.com 上关于 Bel-0 工作原理的说明页。条目仅包含标题、URL、作者（cpeterso）与热度信息（2 分、1 条评论），未提供正文、摘要或评论内容。因此本分析只能基于标题所声称的定位展开，无法验证其加密方案、模型架构或实现细节。\n\n## 技术亮点（基于标题推断，待原文核实）\n\n1. **端到端加密与 LLM 结合**：标题声称 Bel-0 是首个端到端加密的 LLM，若属实，意味着推理链路中用户输入与输出对服务方不可见，属于隐私保护方向的新尝试。\n2. **隐私敏感场景的潜在价值**：端到端加密若能与模型推理结合，可能适用于医疗、法务等对数据保密要求高的对话场景。\n3. **社区关注度有限**：仅 2 分、1 条评论，说明该条目在 Hacker News 上未引发讨论，缺乏第三方验证与同行评议信息。\n\n## 质量评分与理由\n\n由于给定信息仅为链接与元数据，缺少技术正文、架构说明、加密协议细节、性能数据与安全分析，无法评估其真实性与工程可行性。标题中的「first」属于未经证实的宣称。综合信息完整度极低，评分偏低。\n\n## 建议\n\n建议补充原文正文、加密方案（如是否采用同态加密、可信执行环境或安全多方计算）、威胁模型与性能开销数据后再做深入评估。\n\n## 质量评分\n\n2/10 — 仅提供标题与链接元数据，无正文与技术细节，热度仅 2 分且无有效讨论，无法验证其端到端加密 LLM 的宣称。",
+  "tags": [
+    "llm",
+    "safety",
+    "inference"
+  ],
+  "status": "analyzed",
+  "source_item_id": "50722108",
+  "collected_at": "2026-12-02T20:45:58+08:00",
+  "analyzed_at": "2026-12-02T20:49:23+08:00",
+  "model": "deepseek-flash",
+  "prompt_version": "pipeline-v1",
+  "author": "cpeterso",
+  "score": 2
+}

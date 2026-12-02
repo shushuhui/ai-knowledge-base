@@ -1,0 +1,22 @@
+{
+  "id": "gh-1477252342",
+  "title": "ganderwalnut81/aider-ai-coding-pro-reset-x64 — Aider AI Coding, Aider AI Coding Download Free Windows x64, Aider AI Coding Pro Portable Setup Studio Edition, Aider AI Coding Reset",
+  "source": "github_trending",
+  "source_url": "https://github.com/ganderwalnut81/aider-ai-coding-pro-reset-x64",
+  "summary": "该仓库标题与简介堆砌“Aider AI Coding”“免费下载”“便携版”“重置”等关键词，指向 Windows x64 下载分发，而非 Aider 官方项目；内容未提供可验证的技术实现或文档，仅凭",
+  "content": "## 概述\n\n该条目来自 GitHub Trending，仓库名为 `ganderwalnut81/aider-ai-coding-pro-reset-x64`，作者为 ganderwalnut81，主语言标注为 Python，热度约 190。标题与简介由大量重复关键词堆叠而成，包括“Aider AI Coding”“Download Free Windows x64”“Pro Portable Setup Studio Edition”“Reset”等，Topics 同样以 `download`、`free`、`portable`、`pro`、`reset` 等词为主。\n\n从给定信息看，该仓库更像是一个以 Aider 名义进行 Windows x64 下载分发的页面，而非 Aider 官方仓库或具备清晰技术文档的工程项目。简介未说明具体功能、架构、依赖或使用方法，也未提供与 Aider 上游项目的关系说明。\n\n## 技术亮点\n\n1. **主题指向明确但信息有限**：标题反复强调 Aider AI Coding 与 Windows x64 便携安装，说明其定位是面向桌面端的下载分发，但给定信息中没有任何实现细节可供评估。\n2. **关键词堆叠特征明显**：标题、简介与 Topics 高度重复“free”“download”“pro”“reset”等词，这种模式常见于以搜索曝光为目的的仓库，而非技术说明。\n3. **缺乏可验证的技术内容**：未提供代码结构、依赖清单、版本说明或与 Aider 官方项目的关联证据，无法判断其是否包含真实可用的编码代理功能。\n\n## 质量评分与理由\n\n质量评分：2/10。\n\n理由：给定信息仅包含关键词堆砌式的标题与简介，没有可验证的技术实现、文档或与 Aider 官方项目的明确关系；同时“免费下载”“重置版”等表述存在分发非官方构建的风险，使用者应优先访问 Aider 官方仓库获取可信版本。",
+  "tags": [
+    "coding-agent",
+    "tooling",
+    "open-source"
+  ],
+  "status": "discarded",
+  "source_item_id": "1477252342",
+  "collected_at": "2026-12-02T20:45:58+08:00",
+  "analyzed_at": "2026-12-02T20:47:40+08:00",
+  "model": "deepseek-flash",
+  "prompt_version": "pipeline-v1",
+  "author": "ganderwalnut81",
+  "score": 190,
+  "discard_reason": "spam: 软件下载 SEO 堆砌（reset-x64）"
+}

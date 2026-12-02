@@ -1,0 +1,23 @@
+{
+  "id": "gh-1477335451",
+  "title": "reeves403/uncensored-fp8 — Local Studio Uncensored Fp8, Uncensored Fp8, Local Studio, Uncensored Fp8",
+  "source": "github_trending",
+  "source_url": "https://github.com/reeves403/uncensored-fp8",
+  "summary": "该仓库为本地运行的 FP8 模型工具，涉及 ComfyUI、Ollama、Stable Diffusion 等，简介重复且信息有限，缺乏技术细节与文档说明。",
+  "content": "## 概述\n\n`reeves403/uncensored-fp8` 是一个来自 GitHub Trending 的 Python 项目，热度约 192。仓库简介为重复的 \"Local Studio Uncensored Fp8, Uncensored Fp8, Local Studio, Uncensored Fp8\"，未提供实质性的功能描述。从 Topics 标签看，项目涉及 comfyui、cuda、llm、local-studio、ollama、stable-diffusion 与 uncensored-fp8，推测与本地部署 FP8 量化模型、图像生成及大模型推理相关。\n\n## 技术亮点\n\n1. **本地化部署方向**：标签包含 local-studio、ollama、comfyui，指向在本地环境中运行模型的工作流，可能整合了推理与图像生成工具链。\n2. **FP8 量化相关**：标题与标签均强调 FP8，暗示项目关注低精度量化以降低显存占用、提升推理效率，但仓库未给出具体实现或基准数据。\n3. **多工具生态覆盖**：同时涉及 LLM 与 Stable Diffusion，覆盖面较广，但缺乏代码结构、安装说明与使用文档的公开信息。\n\n## 质量评分与理由\n\n**评分：3/10**\n\n理由：仓库简介重复堆砌关键词，未提供清晰的功能说明、技术文档或可验证的实现细节；Topics 虽覆盖多个热门方向，但无法据此确认实际功能与质量。作为技术知识库条目，其信息密度低、可复现性不足，仅凭现有信息难以评估其工程价值。建议补充 README、依赖说明与示例后再做深入评估。",
+  "tags": [
+    "llm",
+    "inference",
+    "open-source",
+    "tooling"
+  ],
+  "status": "discarded",
+  "source_item_id": "1477335451",
+  "collected_at": "2026-12-02T20:45:58+08:00",
+  "analyzed_at": "2026-12-02T20:47:36+08:00",
+  "model": "deepseek-flash",
+  "prompt_version": "pipeline-v1",
+  "author": "reeves403",
+  "score": 192,
+  "discard_reason": "spam: 灰产工具引流（uncensored）"
+}

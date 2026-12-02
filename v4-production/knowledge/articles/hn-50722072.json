@@ -1,0 +1,23 @@
+{
+  "id": "hn-50722072",
+  "title": "Show HN: Dial AI Coding Agent",
+  "source": "hacker_news",
+  "source_url": "https://dial.rootatlas.dev/",
+  "summary": "Dial 是一个用 Rust 编写的开源编码代理，面向真实代码仓库，支持编辑检查点与回滚、测试证据展示、本地或托管模型选择、可选命令沙箱及运行中任务引导，采用 MIT 许可并跨平台运行。",
+  "content": "## 概述\n\nDial 是一个面向真实代码仓库的开源编码代理（coding agent），使用 Rust 编写，采用 MIT 许可证，可在 Windows、macOS 和 Linux 上运行。作者的核心诉求是让代理的改动“易于检查、易于撤销”，而不是只追求自动化速度。该内容来自 Hacker News 的 Show HN 帖子，热度为 4，暂无评论，属于早期项目展示。\n\n## 技术亮点\n\n1. **检查点式编辑与回滚**：Dial 对改动做 checkpoint，用户可以逐项检查并选择保留或还原文件，且该能力在重启后仍然有效。这直接回应了编码代理在真实仓库中“改完难审查、难回退”的痛点。\n\n2. **以证据支撑“完成”**：代理在宣告任务完成前会运行相关测试，并在对话记录中展示所执行的命令与结果，使完成状态可验证，而非仅凭模型自述。\n\n3. **模型与执行环境的可选性**：支持通过 MLX、llama.cpp/GGUF、Ollama、LM Studio 使用本地模型，也可接入托管服务商；同时提供可选的 OS 级命令沙箱和审批级别配置，用于控制代理自主程度。此外，用户可在任务运行中发送消息以重定向当前任务或排队后续指令。\n\n## 质量评分与理由\n\n**评分：6/10**\n\n从已披露信息看，Dial 的设计方向明确，检查点回滚、测试证据、本地模型支持和沙箱审批都是编码代理落地时的关键工程问题，Rust 实现与跨平台、MIT 许可也利于采用。但当前信息仅为项目自述，缺少基准测试、性能数据、与其他代理的对比以及社区反馈（0 条评论、4 点热度），无法验证其实际效果与稳定性。因此评为中等偏上、有待验证的分数。",
+  "tags": [
+    "coding-agent",
+    "open-source",
+    "tooling",
+    "llm",
+    "safety"
+  ],
+  "status": "analyzed",
+  "source_item_id": "50722072",
+  "collected_at": "2026-12-02T20:45:58+08:00",
+  "analyzed_at": "2026-12-02T20:48:05+08:00",
+  "model": "deepseek-flash",
+  "prompt_version": "pipeline-v1",
+  "author": "Dialdev",
+  "score": 4
+}

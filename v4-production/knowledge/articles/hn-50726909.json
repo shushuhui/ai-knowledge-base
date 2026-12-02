@@ -1,0 +1,21 @@
+{
+  "id": "hn-50726909",
+  "title": "Neckbeard – New coding/review agent with some fun tricks",
+  "source": "hacker_news",
+  "source_url": "https://neckbeard.tech/",
+  "summary": "Hacker News 上发布的一款名为 Neckbeard 的编码与代码审查 agent，标题称其带有一些有趣技巧，但帖子热度仅 3 分、1 条评论，页面未提供具体技术细节。",
+  "content": "## 概述\n\n该内容来自 Hacker News，标题为「Neckbeard – New coding/review agent with some fun tricks」，指向 https://neckbeard.tech/，作者为 idonegoofd。从标题看，这是一个面向编码（coding）与代码审查（review）的 agent 产品，并宣称包含一些「有趣的技巧」。但给定信息中仅有标题、链接、作者和热度数据（3 分、1 条评论），没有功能说明、架构描述、基准测试结果或开源信息，因此无法对其技术实现做实质判断。\n\n## 技术亮点\n\n1. **定位明确**：标题直接点明 coding/review 双重用途，属于当前 agent 工具中较常见的「编码 + 审查」组合方向。\n2. **宣称有特色技巧**：标题提到「some fun tricks」，暗示产品在交互或工作流上有差异化设计，但具体内容未在给定信息中展开。\n3. **社区可见度低**：仅 3 分、1 条评论，说明该发布在 Hacker News 上尚未形成讨论，缺乏第三方验证或反馈。\n\n## 质量评分与理由\n\n**评分：3/10**\n\n理由：内容仅为一个产品发布标题和链接，缺少可验证的技术细节、文档摘要、性能数据或社区讨论。虽然主题（coding agent）本身具有关注价值，但现有信息不足以支撑对其实用性、创新性或工程质量的评估。若后续能获取其官网文档、演示或用户反馈，评分可相应上调。\n\n## 建议\n\n如需进一步分析，应抓取 neckbeard.tech 页面正文及 HN 评论区内容，重点确认其支持的模型、审查流程、是否开源、是否有 benchmark 数据等关键信息。",
+  "tags": [
+    "coding-agent",
+    "agent",
+    "tooling"
+  ],
+  "status": "analyzed",
+  "source_item_id": "50726909",
+  "collected_at": "2026-12-02T20:45:58+08:00",
+  "analyzed_at": "2026-12-02T20:48:25+08:00",
+  "model": "deepseek-flash",
+  "prompt_version": "pipeline-v1",
+  "author": "idonegoofd",
+  "score": 3
+}
