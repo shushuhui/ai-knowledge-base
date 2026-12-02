@@ -1,0 +1,22 @@
+{
+  "id": "hn-50719147",
+  "title": "Show HN: Sandprobe – what can a hijacked AI agent reach from its sandbox?",
+  "source": "hacker_news",
+  "source_url": "https://github.com/summationai/sandprobe",
+  "summary": "Sandprobe 是一个用于探测被劫持 AI agent 从沙箱内可访问哪些资源的开源工具，聚焦 agent 沙箱隔离边界与安全风险。",
+  "content": "## 概述\n\nSandprobe 是作者 rcdexta 在 Hacker News 的 Show HN 板块发布的开源项目，标题为「what can a hijacked AI agent reach from its sandbox?」。项目关注一个具体的安全问题：当 AI agent 被劫持（例如通过提示注入或工具滥用）后，它从自身沙箱环境中究竟能触达哪些外部资源。该问题直接关系到 agent 部署时的隔离边界是否可靠。\n\n## 技术亮点\n\n1. **以攻击者视角评估沙箱**：项目不是验证沙箱「是否启用」，而是模拟被劫持后的 agent 去探测可达范围，更贴近真实威胁模型。\n2. **面向 agent 安全实践**：将沙箱隔离从抽象配置问题转化为可观测的探测结果，有助于开发者判断网络、文件系统等边界的实际暴露面。\n3. **开源可复用**：以 GitHub 仓库形式发布，便于团队在自建 agent 运行环境中复用探测思路。\n\n## 质量评分与理由\n\n现有信息仅包含标题、仓库链接与热度（10 分、0 评论），缺少 README 细节、探测方法、覆盖范围与实测数据，无法验证其技术深度与有效性。项目主题具有现实安全价值，但可评估的信息量有限，因此评分偏保守。\n\n## 质量评分\n\n6/10",
+  "tags": [
+    "agent",
+    "safety",
+    "open-source",
+    "tooling"
+  ],
+  "status": "analyzed",
+  "source_item_id": "50719147",
+  "collected_at": "2026-12-02T20:36:27+08:00",
+  "analyzed_at": "2026-12-02T20:37:23+08:00",
+  "model": "deepseek-flash",
+  "prompt_version": "pipeline-v1",
+  "author": "rcdexta",
+  "score": 10
+}

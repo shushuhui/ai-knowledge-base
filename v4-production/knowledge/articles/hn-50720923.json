@@ -1,0 +1,20 @@
+{
+  "id": "hn-50720923",
+  "title": "Google's plan to turn Search into a 'personal knowledge agent'",
+  "source": "hacker_news",
+  "source_url": "https://www.businessinsider.com/google-search-ai-personal-knowledge-agent-vision-2026-11",
+  "summary": "该内容为 Hacker News 上的一则链接帖，指向 Business Insider 关于 Google 计划将搜索转变为“个人知识 agent”的报道，帖子本身仅含标题、链接与简介，未提供技术细",
+  "content": "## 概述\n\n该条目来自 Hacker News，标题为“Google's plan to turn Search into a 'personal knowledge agent'”，指向 Business Insider 的一篇报道。帖子正文仅包含文章链接、评论链接、6 点热度和 2 条评论，未附带任何技术方案、架构说明或数据。因此本分析只能基于标题与简介所传达的信息，无法评估其技术实现细节。\n\n## 技术亮点\n\n1. **产品方向**：标题表明 Google 有意将搜索从“检索结果列表”演进为面向个人的知识 agent，强调个性化与代理式交互。\n2. **信息形态**：该内容属于新闻报道类二手信息，而非一手技术文档，适合作为行业动态线索，不适合作为技术实现依据。\n3. **社区信号**：Hacker News 上仅 6 点、2 条评论，讨论热度很低，尚不足以反映社区对该方向的技术共识或争议。\n\n## 质量评分与理由\n\n内容信息量有限：仅有标题和链接，缺少可验证的技术细节、数据或方法描述，无法支撑深入的技术分析。作为行业动态线索有一定参考价值，但作为技术知识条目质量偏低。\n\n## 质量评分\n\n4/10",
+  "tags": [
+    "agent",
+    "llm"
+  ],
+  "status": "analyzed",
+  "source_item_id": "50720923",
+  "collected_at": "2026-12-02T20:36:27+08:00",
+  "analyzed_at": "2026-12-02T20:37:36+08:00",
+  "model": "deepseek-flash",
+  "prompt_version": "pipeline-v1",
+  "author": "nopakos",
+  "score": 6
+}
