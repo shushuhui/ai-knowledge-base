@@ -3,8 +3,10 @@
 提供三重保护机制：
 
 - :meth:`CostGuard.record`：逐次记录各节点 LLM 调用的 Token 用量与成本。
-- :meth:`CostGuard.check`：接近预算时返回预警，超出预算时抛出
-  :class:`BudgetExceededError`。
+- :meth:`CostGuard.check`：接近预算时返回预警；超出总预算 ``budget_yuan``
+  或每日预算 ``daily_budget`` 时抛出 :class:`BudgetExceededError`，
+  当日调用次数超过 ``max_calls`` 熔断上限时抛出
+  :class:`CallLimitExceededError`。
 - :meth:`CostGuard.get_report` / :meth:`CostGuard.save_report`：按节点汇总
   成本并落盘为 JSON。
 
@@ -37,6 +39,7 @@ DEFAULT_REPORT_PATH = (
 
 __all__ = [
     "BudgetExceededError",
+    "CallLimitExceededError",
     "CostGuard",
     "CostRecord",
 ]
@@ -51,13 +54,45 @@ class BudgetExceededError(RuntimeError):
         usage_ratio: 已用预算比例。
     """
 
-    def __init__(self, total_cost: float, budget: float) -> None:
+    def __init__(
+        self,
+        total_cost: float,
+        budget: float,
+        message: str | None = None,
+    ) -> None:
         self.total_cost = total_cost
         self.budget = budget
         self.usage_ratio = total_cost / budget if budget > 0 else math.inf
         super().__init__(
-            f"预算超限：已花费 {total_cost:.4f} 元，"
-            f"超出预算 {budget:.4f} 元（已用 {self.usage_ratio:.1%}）"
+            message
+            or (
+                f"预算超限：已花费 {total_cost:.4f} 元，"
+                f"超出预算 {budget:.4f} 元（已用 {self.usage_ratio:.1%}）"
+            )
+        )
+
+
+class CallLimitExceededError(BudgetExceededError):
+    """当日 LLM 调用次数超过熔断上限时抛出。
+
+    继承 :class:`BudgetExceededError`，既有捕获预算超限的调用方
+    无需改动即可同时拦截调用次数熔断。
+
+    Attributes:
+        calls: 当日已发生的调用次数。
+        max_calls: 调用次数熔断上限。
+    """
+
+    def __init__(self, calls: int, max_calls: int) -> None:
+        self.calls = calls
+        self.max_calls = max_calls
+        super().__init__(
+            float(calls),
+            float(max_calls),
+            message=(
+                f"调用次数熔断：当日已调用 {calls} 次，"
+                f"超过上限 {max_calls} 次（已用 {calls / max_calls:.1%}）"
+            ),
         )
 
 
@@ -128,8 +163,14 @@ def _parse_token_count(usage: Mapping[str, Any], key: str) -> int:
 class CostGuard:
     """多 Agent LLM 调用预算守卫。
 
+    三重熔断：总预算 ``budget_yuan``、每日预算 ``daily_budget``
+    与每日调用次数 ``max_calls``。每日计数按 ``Asia/Shanghai``
+    自然日滚动，跨日自动清零。
+
     Args:
         budget_yuan: 总预算（元），必须大于 0。
+        daily_budget: 每日预算（元），必须大于 0；``None`` 表示不限。
+        max_calls: 每日调用次数熔断上限，必须大于 0；``None`` 表示不限。
         alert_threshold: 预警阈值，已用比例达到该值时状态为 ``warning``，
             取值范围 ``(0, 1]``。
         input_price_per_million: 输入 Token 单价（元 / 百万 Token）。
@@ -137,23 +178,35 @@ class CostGuard:
 
     Raises:
         ValueError: 任一参数越界。
+        TypeError: ``max_calls`` 不是整数。
     """
 
     def __init__(
         self,
         budget_yuan: float = 1.0,
+        daily_budget: float | None = None,
+        max_calls: int | None = None,
         alert_threshold: float = 0.8,
         input_price_per_million: float = 1.0,
         output_price_per_million: float = 2.0,
     ) -> None:
         if budget_yuan <= 0:
             raise ValueError("budget_yuan 必须大于 0")
+        if daily_budget is not None and daily_budget <= 0:
+            raise ValueError("daily_budget 必须大于 0")
+        if max_calls is not None:
+            if isinstance(max_calls, bool) or not isinstance(max_calls, int):
+                raise TypeError("max_calls 必须是整数")
+            if max_calls <= 0:
+                raise ValueError("max_calls 必须大于 0")
         if not 0 < alert_threshold <= 1:
             raise ValueError("alert_threshold 必须位于 (0, 1] 区间")
         if input_price_per_million < 0 or output_price_per_million < 0:
             raise ValueError("Token 单价不能为负数")
 
         self.budget_yuan = float(budget_yuan)
+        self.daily_budget = float(daily_budget) if daily_budget is not None else None
+        self.max_calls = max_calls
         self.alert_threshold = float(alert_threshold)
         self.input_price_per_million = float(input_price_per_million)
         self.output_price_per_million = float(output_price_per_million)
@@ -162,7 +215,28 @@ class CostGuard:
         self.total_prompt_tokens = 0
         self.total_completion_tokens = 0
         self.total_cost_yuan = 0.0
+        self._day = datetime.now(SHANGHAI_TZ).date().isoformat()
+        self.daily_cost_yuan = 0.0
+        self.daily_calls = 0
         self._lock = threading.Lock()
+
+    def _roll_day(self) -> None:
+        """跨自然日时清零每日计数。
+
+        调用方须已持有 ``self._lock``。
+        """
+        today = datetime.now(SHANGHAI_TZ).date().isoformat()
+        if today != self._day:
+            logger.info(
+                "每日成本计数清零：%s -> %s（昨日 %.4f 元 / %d 次）",
+                self._day,
+                today,
+                self.daily_cost_yuan,
+                self.daily_calls,
+            )
+            self._day = today
+            self.daily_cost_yuan = 0.0
+            self.daily_calls = 0
 
     def _calculate_cost(self, prompt_tokens: int, completion_tokens: int) -> float:
         """按单价计算一次调用的成本。
@@ -217,10 +291,13 @@ class CostGuard:
         )
 
         with self._lock:
+            self._roll_day()
             self.records.append(record)
             self.total_prompt_tokens += prompt_tokens
             self.total_completion_tokens += completion_tokens
             self.total_cost_yuan += cost_yuan
+            self.daily_cost_yuan += cost_yuan
+            self.daily_calls += 1
             total_cost = self.total_cost_yuan
 
         logger.debug(
@@ -235,48 +312,80 @@ class CostGuard:
         )
         return record
 
-    def _status_for(self, total_cost: float) -> tuple[str, float]:
-        """根据累计成本推导状态与已用比例。
+    def _status_for(
+        self,
+        total_cost: float,
+        daily_cost: float,
+    ) -> tuple[str, float, float]:
+        """根据累计成本与当日成本推导状态与已用比例。
 
         Args:
             total_cost: 累计成本（元）。
+            daily_cost: 当日成本（元）。
 
         Returns:
-            ``(status, usage_ratio)``，status 为 ``ok`` / ``warning`` /
-            ``exceeded``。
+            ``(status, usage_ratio, daily_usage_ratio)``，status 为
+            ``ok`` / ``warning`` / ``exceeded``，取总预算与日预算
+            两个维度中更严重的一侧。
         """
         usage_ratio = total_cost / self.budget_yuan
-        if total_cost > self.budget_yuan:
-            return "exceeded", usage_ratio
-        if usage_ratio >= self.alert_threshold:
-            return "warning", usage_ratio
-        return "ok", usage_ratio
+        daily_ratio = (
+            daily_cost / self.daily_budget if self.daily_budget is not None else 0.0
+        )
+        exceeded = total_cost > self.budget_yuan or (
+            self.daily_budget is not None and daily_cost > self.daily_budget
+        )
+        if exceeded:
+            return "exceeded", usage_ratio, daily_ratio
+        if max(usage_ratio, daily_ratio) >= self.alert_threshold:
+            return "warning", usage_ratio, daily_ratio
+        return "ok", usage_ratio, daily_ratio
 
     def check(self) -> dict[str, Any]:
-        """检查当前预算状态。
+        """检查当前预算与调用次数熔断状态。
 
         Returns:
             包含 ``status``、``total_cost``、``budget``、``usage_ratio``
             与 ``message`` 的字典；status 为 ``ok`` 或 ``warning``。
+            另含 ``daily_cost``、``daily_budget``、``daily_usage_ratio``、
+            ``daily_calls`` 与 ``max_calls`` 每日维度字段。
 
         Raises:
-            BudgetExceededError: 累计成本已超出预算。
+            BudgetExceededError: 累计成本或当日成本已超出预算。
+            CallLimitExceededError: 当日调用次数已超过熔断上限
+                （:class:`BudgetExceededError` 的子类）。
         """
         with self._lock:
+            self._roll_day()
             total_cost = self.total_cost_yuan
+            daily_cost = self.daily_cost_yuan
+            daily_calls = self.daily_calls
 
-        status, usage_ratio = self._status_for(total_cost)
-        if status == "exceeded":
+        if total_cost > self.budget_yuan:
             raise BudgetExceededError(total_cost, self.budget_yuan)
-        if status == "warning":
-            message = (
-                f"预算预警：已使用 {usage_ratio:.1%}"
-                f"（{total_cost:.4f}/{self.budget_yuan:.2f} 元）"
+        if self.daily_budget is not None and daily_cost > self.daily_budget:
+            raise BudgetExceededError(
+                daily_cost,
+                self.daily_budget,
+                message=(
+                    f"日预算超限：今日已花费 {daily_cost:.4f} 元，"
+                    f"超出日预算 {self.daily_budget:.4f} 元"
+                    f"（已用 {daily_cost / self.daily_budget:.1%}）"
+                ),
             )
-        else:
-            message = (
-                f"预算正常：已使用 {usage_ratio:.1%}"
-                f"（{total_cost:.4f}/{self.budget_yuan:.2f} 元）"
+        if self.max_calls is not None and daily_calls > self.max_calls:
+            raise CallLimitExceededError(daily_calls, self.max_calls)
+
+        status, usage_ratio, daily_ratio = self._status_for(total_cost, daily_cost)
+        label = "预警" if status == "warning" else "正常"
+        message = (
+            f"预算{label}：已使用 {usage_ratio:.1%}"
+            f"（{total_cost:.4f}/{self.budget_yuan:.2f} 元）"
+        )
+        if self.daily_budget is not None:
+            message += (
+                f"；今日 {daily_cost:.4f}/{self.daily_budget:.2f} 元"
+                f"（{daily_ratio:.1%}），{daily_calls} 次调用"
             )
         return {
             "status": status,
@@ -284,19 +393,29 @@ class CostGuard:
             "budget": self.budget_yuan,
             "usage_ratio": usage_ratio,
             "message": message,
+            "daily_cost": daily_cost,
+            "daily_budget": self.daily_budget,
+            "daily_usage_ratio": daily_ratio,
+            "daily_calls": daily_calls,
+            "max_calls": self.max_calls,
         }
 
     def get_report(self) -> dict[str, Any]:
         """生成按节点分组的成本报告。
 
         Returns:
-            含全局汇总、状态与 ``nodes`` 分组统计的字典。
+            含全局汇总、状态与 ``nodes`` 分组统计的字典；
+            另含 ``daily_budget_yuan``、``daily_cost_yuan``、
+            ``daily_calls`` 与 ``max_calls`` 每日维度字段。
         """
         with self._lock:
+            self._roll_day()
             records = list(self.records)
             total_prompt_tokens = self.total_prompt_tokens
             total_completion_tokens = self.total_completion_tokens
             total_cost = self.total_cost_yuan
+            daily_cost = self.daily_cost_yuan
+            daily_calls = self.daily_calls
 
         nodes: dict[str, dict[str, Any]] = {}
         for record in records:
@@ -316,7 +435,7 @@ class CostGuard:
             node["total_tokens"] += record.total_tokens
             node["cost_yuan"] += record.cost_yuan
 
-        status, usage_ratio = self._status_for(total_cost)
+        status, usage_ratio, daily_ratio = self._status_for(total_cost, daily_cost)
         return {
             "generated_at": datetime.now(SHANGHAI_TZ).isoformat(timespec="seconds"),
             "budget_yuan": self.budget_yuan,
@@ -328,6 +447,11 @@ class CostGuard:
             "total_cost_yuan": total_cost,
             "usage_ratio": usage_ratio,
             "status": status,
+            "daily_budget_yuan": self.daily_budget,
+            "daily_cost_yuan": daily_cost,
+            "daily_usage_ratio": daily_ratio,
+            "daily_calls": daily_calls,
+            "max_calls": self.max_calls,
             "nodes": nodes,
         }
 
@@ -419,6 +543,65 @@ def _verify_warning_threshold() -> None:
     logger.info("预警阈值触发通过：%s", status["message"])
 
 
+def _verify_daily_budget_exceeded() -> None:
+    """验证超出日预算时 check 抛出 BudgetExceededError。"""
+    guard = CostGuard(
+        budget_yuan=10.0,
+        daily_budget=0.001,
+        input_price_per_million=1.0,
+        output_price_per_million=2.0,
+    )
+    guard.record("analyzer", {"prompt_tokens": 2_000, "completion_tokens": 0})
+
+    try:
+        guard.check()
+    except BudgetExceededError as exc:
+        assert not isinstance(exc, CallLimitExceededError), type(exc)
+        assert exc.budget == 0.001, exc.budget
+        assert "日预算" in str(exc), exc
+        logger.info("日预算熔断检测通过：%s", exc)
+    else:
+        raise AssertionError("check() 未在日预算超限时抛出 BudgetExceededError")
+
+
+def _verify_max_calls_exceeded() -> None:
+    """验证超过每日调用上限时 check 抛出 CallLimitExceededError。"""
+    guard = CostGuard(budget_yuan=10.0, max_calls=2)
+    for _ in range(3):
+        guard.record("analyzer", {"prompt_tokens": 10, "completion_tokens": 0})
+
+    try:
+        guard.check()
+    except CallLimitExceededError as exc:
+        assert isinstance(exc, BudgetExceededError), type(exc)
+        assert exc.calls == 3, exc.calls
+        assert exc.max_calls == 2, exc.max_calls
+        logger.info("调用次数熔断检测通过：%s", exc)
+    else:
+        raise AssertionError("check() 未在调用次数超限时抛出 CallLimitExceededError")
+
+
+def _verify_daily_rollover() -> None:
+    """验证跨自然日后每日计数清零而总累计不变。"""
+    guard = CostGuard(budget_yuan=10.0, daily_budget=1.0, max_calls=5)
+    guard.record("analyzer", {"prompt_tokens": 1_000, "completion_tokens": 500})
+
+    guard._day = "2000-01-01"  # noqa: SLF001  # 自检内模拟跨日
+    guard.record("analyzer", {"prompt_tokens": 1_000, "completion_tokens": 500})
+
+    assert guard.daily_calls == 1, guard.daily_calls
+    expected_daily = 1_000 / TOKEN_UNIT * 1.0 + 500 / TOKEN_UNIT * 2.0
+    assert math.isclose(guard.daily_cost_yuan, expected_daily, rel_tol=1e-12), (
+        guard.daily_cost_yuan
+    )
+    assert guard.total_cost_yuan > guard.daily_cost_yuan, guard.total_cost_yuan
+    logger.info(
+        "每日计数清零验证通过：daily=%.6f 元 total=%.6f 元",
+        guard.daily_cost_yuan,
+        guard.total_cost_yuan,
+    )
+
+
 def _verify_report_and_save() -> None:
     """验证按节点分组报告与 JSON 落盘。"""
     guard = CostGuard(budget_yuan=1.0)
@@ -454,6 +637,9 @@ def main() -> int:
     _verify_cost_tracking()
     _verify_budget_exceeded()
     _verify_warning_threshold()
+    _verify_daily_budget_exceeded()
+    _verify_max_calls_exceeded()
+    _verify_daily_rollover()
     _verify_report_and_save()
     logger.info("全部成本守卫测试通过")
     return 0

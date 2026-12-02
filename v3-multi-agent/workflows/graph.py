@@ -216,6 +216,13 @@ def _report_cost() -> None:
         report["usage_ratio"] * 100,
         report["total_calls"],
     )
+    logger.info(
+        "[Cost] 今日 %.4f 元 / %d 次调用（日预算 %s 元，max_calls %s）",
+        report.get("daily_cost_yuan", 0.0),
+        report.get("daily_calls", 0),
+        report.get("daily_budget_yuan"),
+        report.get("max_calls"),
+    )
     for node_name, stats in sorted((report.get("nodes") or {}).items()):
         logger.info(
             "[Cost] node=%s calls=%d tokens=%d cost=%.4f 元",

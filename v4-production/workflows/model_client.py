@@ -34,10 +34,11 @@ from pipeline.model_client import (
     Usage,
 )
 from pipeline.model_client import quick_chat as _pipeline_chat
-from tests.cost_guard import BudgetExceededError, CostGuard
+from tests.cost_guard import BudgetExceededError, CallLimitExceededError, CostGuard
 
 __all__ = [
     "BudgetExceededError",
+    "CallLimitExceededError",
     "CostGuard",
     "LLMCallError",
     "LLMConfigurationError",
@@ -54,17 +55,67 @@ _cost_guard: CostGuard | None = None
 _cost_guard_lock = threading.Lock()
 
 
+def _env_positive_float(name: str, default: str) -> float:
+    """读取为正浮点数的环境变量。
+
+    Args:
+        name: 环境变量名。
+        default: 变量缺失时使用的默认值（字符串）。
+
+    Returns:
+        大于 0 的浮点值。
+
+    Raises:
+        ValueError: 变量不是数字或不为正数。
+    """
+    raw = os.getenv(name, default).strip()
+    try:
+        value = float(raw)
+    except ValueError as exc:
+        raise ValueError(f"{name} 必须是数字，当前为 {raw!r}") from exc
+    if value <= 0:
+        raise ValueError(f"{name} 必须大于 0，当前为 {raw!r}")
+    return value
+
+
+def _env_positive_int(name: str, default: str) -> int:
+    """读取为正整数的环境变量。
+
+    Args:
+        name: 环境变量名。
+        default: 变量缺失时使用的默认值（字符串）。
+
+    Returns:
+        大于 0 的整数值。
+
+    Raises:
+        ValueError: 变量不是整数或不为正数。
+    """
+    raw = os.getenv(name, default).strip()
+    try:
+        value = int(raw)
+    except ValueError as exc:
+        raise ValueError(f"{name} 必须是整数，当前为 {raw!r}") from exc
+    if value <= 0:
+        raise ValueError(f"{name} 必须大于 0，当前为 {raw!r}")
+    return value
+
+
 def get_cost_guard() -> CostGuard:
     """获取全局 :class:`CostGuard` 单例（懒加载）。
 
-    首次调用时从环境变量 ``BUDGET_YUAN`` 读取预算并创建实例，默认
-    ``1.0`` 元；后续调用复用同一实例。双重检查加锁保证并发安全。
+    首次调用时从环境变量读取三重熔断配置并创建实例，后续调用复用
+    同一实例。双重检查加锁保证并发安全：
+
+    - ``BUDGET_YUAN``：总预算（元），默认 ``1.0``。
+    - ``DAILY_BUDGET_YUAN``：每日预算（元），默认 ``1.0``。
+    - ``MAX_CALLS``：每日调用次数熔断上限，默认 ``300``。
 
     Returns:
         进程级共享的预算守卫。
 
     Raises:
-        ValueError: ``BUDGET_YUAN`` 不是数字或不为正数。
+        ValueError: 任一环境变量不是数字、不是整数或不为正数。
     """
     global _cost_guard
     if _cost_guard is None:
@@ -77,19 +128,27 @@ def get_cost_guard() -> CostGuard:
                     raise ValueError(
                         f"BUDGET_YUAN 必须是数字，当前为 {raw_budget!r}"
                     ) from exc
-                _cost_guard = CostGuard(budget_yuan=budget_yuan)
+                daily_budget = _env_positive_float("DAILY_BUDGET_YUAN", "1.0")
+                max_calls = _env_positive_int("MAX_CALLS", "300")
+                _cost_guard = CostGuard(
+                    budget_yuan=budget_yuan,
+                    daily_budget=daily_budget,
+                    max_calls=max_calls,
+                )
     return _cost_guard
 
 
 def _record_cost(node_name: str, response: LLMResponse) -> None:
-    """记录一次调用成本，并在总成本超预算时抛出异常。
+    """记录一次调用成本，并在预算或调用次数超限时抛出异常。
 
     Args:
         node_name: 发起调用的流水线节点名。
         response: 底层客户端返回的响应，含用量与模型名。
 
     Raises:
-        BudgetExceededError: 累计成本已超出预算。
+        BudgetExceededError: 累计成本或当日成本已超出预算。
+        CallLimitExceededError: 当日调用次数超过熔断上限
+            （:class:`BudgetExceededError` 的子类）。
     """
     guard = get_cost_guard()
     guard.record(
@@ -122,7 +181,9 @@ def chat(
 
     Raises:
         LLMError: 配置缺失或调用失败。
-        BudgetExceededError: 本次调用后累计成本超出预算。
+        BudgetExceededError: 本次调用后累计成本或当日成本超出预算。
+        CallLimitExceededError: 当日调用次数超过熔断上限
+            （:class:`BudgetExceededError` 的子类）。
     """
     response = _pipeline_chat(prompt, system=system, temperature=temperature)
     _record_cost(node_name, response)
@@ -177,7 +238,9 @@ def chat_json(
     Raises:
         LLMError: 配置缺失或调用失败。
         ValueError: 响应不是合法 JSON 对象。
-        BudgetExceededError: 本次调用后累计成本超出预算。
+        BudgetExceededError: 本次调用后累计成本或当日成本超出预算。
+        CallLimitExceededError: 当日调用次数超过熔断上限
+            （:class:`BudgetExceededError` 的子类）。
     """
     text, usage = chat(
         prompt,
