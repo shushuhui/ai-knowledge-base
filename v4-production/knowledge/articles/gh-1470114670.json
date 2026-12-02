@@ -10,12 +10,13 @@
     "tooling",
     "framework"
   ],
-  "status": "analyzed",
+  "status": "discarded",
   "source_item_id": "1470114670",
   "collected_at": "2026-11-27T22:08:41+08:00",
   "analyzed_at": "2026-11-27T22:09:09+08:00",
   "model": "deepseek-flash",
   "prompt_version": "pipeline-v1",
   "author": "Lukcla3889",
-  "score": 345
+  "score": 345,
+  "discard_reason": "spam: 仿冒 Postman 品牌的引流仓库"
 }

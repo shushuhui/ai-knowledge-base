@@ -10,12 +10,13 @@
     "llm",
     "tooling"
   ],
-  "status": "analyzed",
+  "status": "discarded",
   "source_item_id": "1473710831",
   "collected_at": "2026-11-29T00:29:37+08:00",
   "analyzed_at": "2026-11-29T00:30:09+08:00",
   "model": "deepseek-flash",
   "prompt_version": "pipeline-v1",
   "author": "Birubhai1964",
-  "score": 211
+  "score": 211,
+  "discard_reason": "spam: 空壳 EdTech 引流仓库（含作弊工具标签）"
 }

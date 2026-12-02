@@ -10,12 +10,13 @@
     "llm",
     "tooling"
   ],
-  "status": "analyzed",
+  "status": "discarded",
   "source_item_id": "1473769186",
   "collected_at": "2026-11-29T00:29:37+08:00",
   "analyzed_at": "2026-11-29T00:30:13+08:00",
   "model": "deepseek-flash",
   "prompt_version": "pipeline-v1",
   "author": "Ndarrr07",
-  "score": 211
+  "score": 211,
+  "discard_reason": "spam: 免费 API 链接农场，关键词堆砌"
 }

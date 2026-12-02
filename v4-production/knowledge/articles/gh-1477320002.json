@@ -9,12 +9,13 @@
     "tooling",
     "open-source"
   ],
-  "status": "analyzed",
+  "status": "discarded",
   "source_item_id": "1477320002",
   "collected_at": "2026-12-01T04:38:26+08:00",
   "analyzed_at": "2026-12-01T04:39:36+08:00",
   "model": "deepseek-flash",
   "prompt_version": "pipeline-v1",
   "author": "memoize48507",
-  "score": 241
+  "score": 241,
+  "discard_reason": "spam: 盗版商业软件分发引流"
 }

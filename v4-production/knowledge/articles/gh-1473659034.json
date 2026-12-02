@@ -8,12 +8,13 @@
   "tags": [
     "tooling"
   ],
-  "status": "analyzed",
+  "status": "discarded",
   "source_item_id": "1473659034",
   "collected_at": "2026-11-29T00:29:37+08:00",
   "analyzed_at": "2026-11-29T00:30:00+08:00",
   "model": "deepseek-flash",
   "prompt_version": "pipeline-v1",
   "author": "khalilur14103026",
-  "score": 211
+  "score": 211,
+  "discard_reason": "spam: 加密货币推广，主题标签堆砌"
 }

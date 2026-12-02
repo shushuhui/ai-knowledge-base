@@ -10,12 +10,13 @@
     "open-source",
     "tooling"
   ],
-  "status": "analyzed",
+  "status": "discarded",
   "source_item_id": "1469305410",
   "collected_at": "2026-11-27T22:08:41+08:00",
   "analyzed_at": "2026-11-27T22:10:02+08:00",
   "model": "deepseek-flash",
   "prompt_version": "pipeline-v1",
   "author": "TekihiXac52",
-  "score": 66
+  "score": 66,
+  "discard_reason": "spam: 「无过滤」AI 聊天灰产工具，预编译便携包引流"
 }

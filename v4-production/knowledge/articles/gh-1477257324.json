@@ -11,12 +11,13 @@
     "tooling",
     "inference"
   ],
-  "status": "analyzed",
+  "status": "discarded",
   "source_item_id": "1477257324",
   "collected_at": "2026-12-01T04:38:26+08:00",
   "analyzed_at": "2026-12-01T04:39:32+08:00",
   "model": "deepseek-flash",
   "prompt_version": "pipeline-v1",
   "author": "Kirkh805",
-  "score": 249
+  "score": 249,
+  "discard_reason": "spam: 软件下载 SEO 引流"
 }

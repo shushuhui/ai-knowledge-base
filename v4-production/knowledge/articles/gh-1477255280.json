@@ -11,12 +11,13 @@
     "open-source",
     "tooling"
   ],
-  "status": "analyzed",
+  "status": "discarded",
   "source_item_id": "1477255280",
   "collected_at": "2026-12-01T04:38:26+08:00",
   "analyzed_at": "2026-12-01T04:39:55+08:00",
   "model": "deepseek-flash",
   "prompt_version": "pipeline-v1",
   "author": "gateway5508",
-  "score": 216
+  "score": 216,
+  "discard_reason": "spam: 软件下载 SEO 引流（关键词堆砌无实质内容）"
 }

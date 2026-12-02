@@ -10,12 +10,13 @@
     "open-source",
     "multimodal"
   ],
-  "status": "analyzed",
+  "status": "discarded",
   "source_item_id": "1472246337",
   "collected_at": "2026-11-27T22:08:41+08:00",
   "analyzed_at": "2026-11-27T22:10:10+08:00",
   "model": "deepseek-flash",
   "prompt_version": "pipeline-v1",
   "author": "matsumoto4039",
-  "score": 66
+  "score": 66,
+  "discard_reason": "spam: 关键词堆砌的工具引流仓库"
 }

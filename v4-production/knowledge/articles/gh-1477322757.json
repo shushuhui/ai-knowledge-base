@@ -9,12 +9,13 @@
     "open-source",
     "tooling"
   ],
-  "status": "analyzed",
+  "status": "discarded",
   "source_item_id": "1477322757",
   "collected_at": "2026-12-01T04:38:26+08:00",
   "analyzed_at": "2026-12-01T04:39:52+08:00",
   "model": "deepseek-flash",
   "prompt_version": "pipeline-v1",
   "author": "rebecca36334",
-  "score": 217
+  "score": 217,
+  "discard_reason": "spam: 软件下载 SEO 引流"
 }

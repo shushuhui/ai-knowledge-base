@@ -11,12 +11,13 @@
     "open-source",
     "orchestration"
   ],
-  "status": "analyzed",
+  "status": "discarded",
   "source_item_id": "1472250435",
   "collected_at": "2026-11-27T22:08:41+08:00",
   "analyzed_at": "2026-11-27T22:10:14+08:00",
   "model": "deepseek-flash",
   "prompt_version": "pipeline-v1",
   "author": "dxu1570",
-  "score": 66
+  "score": 66,
+  "discard_reason": "spam: 多 AI 服务会话轮换灰产工具"
 }
