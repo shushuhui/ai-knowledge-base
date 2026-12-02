@@ -1,0 +1,21 @@
+{
+  "id": "hn-50718361",
+  "title": "Show HN: Sully – An assembly line for your code, one agent per ticket",
+  "source": "hacker_news",
+  "source_url": "https://www.sully.build",
+  "summary": "Sully 是一个面向代码开发的 Show HN 项目，其核心思路是为每个工单分配一个 agent，把代码开发组织成类似流水线的流程。当前仅有标题和链接，缺少技术细节与讨论。",
+  "content": "## 概述\n\nSully 是作者 sulaimanh 在 Hacker News 的 Show HN 板块发布的项目，标题为“Show HN: Sully – An assembly line for your code, one agent per ticket”，项目地址为 https://www.sully.build。从标题可以推断，该项目试图把软件开发流程类比为装配线：每个工单（ticket）对应一个 agent，由 agent 负责推进该工单相关的代码工作。这一表述指向多 agent 编排与工单驱动开发的结合，但给定信息中只有标题、链接和热度数据，没有具体架构、实现方式或使用说明。\n\n## 技术亮点\n\n1. **工单粒度的 agent 划分**：标题明确提出“one agent per ticket”，即按工单分配 agent，而不是让单个 agent 处理整个代码库。这种划分方式可能有助于隔离任务上下文、降低单个 agent 的复杂度。\n2. **流水线式开发隐喻**：“assembly line for your code”暗示项目关注开发流程的组织与串联，可能涉及任务排队、分派和结果汇总等编排能力。\n3. **面向实际开发场景**：项目以代码开发为对象，属于 coding-agent 方向的应用探索。\n\n需要说明的是，以上亮点仅基于标题措辞推断，给定信息未提供任何可验证的功能描述、性能数据或架构文档。\n\n## 质量评分与理由\n\n**评分：3/10**\n\n理由：该项目目前只有标题和链接，热度为 2 分、评论数为 0，缺少技术细节、文档说明和社区讨论，无法评估其实现质量与实际效果。标题所表达的思路有一定方向性，但不足以支撑更高的评分。\n\n## 局限\n\n由于缺少正文内容，本分析无法确认 Sully 的具体功能、支持的模型、工单系统集成方式以及是否开源，建议读者直接访问项目链接获取一手信息。",
+  "tags": [
+    "agent",
+    "coding-agent",
+    "orchestration"
+  ],
+  "status": "analyzed",
+  "source_item_id": "50718361",
+  "collected_at": "2026-12-02T13:13:31+08:00",
+  "analyzed_at": "2026-12-02T13:16:17+08:00",
+  "model": "deepseek-flash",
+  "prompt_version": "pipeline-v1",
+  "author": "sulaimanh",
+  "score": 2
+}

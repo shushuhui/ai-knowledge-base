@@ -1,0 +1,21 @@
+{
+  "id": "hn-50707775",
+  "title": "Hanare – AI memory with no LLM on the server (90.8% on LoCoMo)",
+  "source": "hacker_news",
+  "source_url": "https://hanare.ai/",
+  "summary": "Hanare 是一款服务端不运行 LLM 的 AI 记忆产品，宣称在 LoCoMo 基准上达到 90.8%。来源为 Hacker News，热度仅 2 分、0 评论，缺乏技术细节与社区验证。",
+  "content": "## 概述\n\nHanare 是来自 Hacker News 的一个项目，标题为「Hanare – AI memory with no LLM on the server (90.8% on LoCoMo)」，指向 https://hanare.ai/。其核心主张有两点：一是 AI 记忆功能在服务端不依赖 LLM 运行；二是在 LoCoMo 基准上取得 90.8% 的成绩。当前条目热度仅 2 分、0 条评论，除标题与简介外没有可获取的技术细节。\n\n## 技术亮点\n\n1. **服务端无 LLM 的记忆架构**：标题明确强调服务端不运行 LLM，暗示记忆的存储、检索或组织可能依赖非生成式方法（如向量检索、结构化索引或规则化处理），从而降低推理成本与延迟。但具体实现机制未在给定信息中说明。\n\n2. **LoCoMo 基准成绩**：宣称在 LoCoMo 上达到 90.8%。LoCoMo 是面向长对话记忆的评测基准，该数字若成立，说明其在长程对话记忆任务上具备一定竞争力。不过缺少评测配置、对比基线等细节，无法判断可比性。\n\n3. **产品化导向**：以独立站点形式发布，定位为可直接使用的 AI 记忆产品，而非纯研究论文，体现出工程落地意图。\n\n## 质量评分与理由\n\n**评分：4/10**\n\n理由：该条目仅有标题和一句简介，缺少架构说明、评测方法、数据规模、对比实验等关键技术信息；Hacker News 热度仅 2 分且无评论，社区验证几乎为零。90.8% 的基准成绩属于自述性声明，无法核实。作为技术知识条目，信息密度与可信度均偏低，但主题（无 LLM 的服务端记忆）具有一定探索价值，故给予中等偏下评分。\n\n## 局限\n\n无法从给定信息确认其记忆表示方式、检索算法、LoCoMo 评测的具体设置，以及与 RAG 或向量数据库方案的差异。建议后续补充官方文档或论文后再做深入评估。",
+  "tags": [
+    "llm",
+    "rag",
+    "evaluation"
+  ],
+  "status": "analyzed",
+  "source_item_id": "50707775",
+  "collected_at": "2026-12-02T13:13:31+08:00",
+  "analyzed_at": "2026-12-02T13:16:00+08:00",
+  "model": "deepseek-flash",
+  "prompt_version": "pipeline-v1",
+  "author": "hanare_ai",
+  "score": 2
+}

@@ -1,0 +1,20 @@
+{
+  "id": "hn-50720923",
+  "title": "Google's plan to turn Search into a 'personal knowledge agent'",
+  "source": "hacker_news",
+  "source_url": "https://www.businessinsider.com/google-search-ai-personal-knowledge-agent-vision-2026-11",
+  "summary": "文章讨论谷歌将搜索转型为个人知识代理的计划，属于产品愿景类报道，HN热度仅6分、2条评论，缺乏技术细节与数据支撑。",
+  "content": "## 概述\n\n本文来自 Hacker News，标题为《Google's plan to turn Search into a 'personal knowledge agent'》，指向 Business Insider 的一篇报道，讨论谷歌将搜索引擎演进为“个人知识代理”的愿景。从给定信息看，内容属于产品战略/行业动态类报道，而非技术实现文档；HN 热度仅 6 分、2 条评论，社区关注度较低。\n\n## 技术亮点\n\n1. **搜索形态演进方向**：标题层面提出将搜索从“检索链接”转向“个人知识代理”，暗示以代理形态承载个性化知识获取，但给定信息未披露具体架构、模型或交互设计。\n2. **代理化产品定位**：内容涉及 agent 概念在搜索产品中的应用设想，可作为观察大厂将 LLM 代理能力嵌入既有入口的行业信号。\n3. **信息有限，需谨慎引用**：由于仅有标题与简介，无法核实其技术路线、数据来源或评测结果，任何具体功能描述均缺乏依据。\n\n## 质量评分与理由\n\n质量评分：4/10。\n\n理由：该条目为新闻标题级信息，缺少可验证的技术细节、实验数据或开源实现；HN 热度与评论数均很低，说明社区讨论有限。其价值主要在于行业趋势线索，而非可复用的技术知识。若需深入分析，应获取原文全文并核实谷歌官方信息。\n\n## 使用建议\n\n建议将其作为“搜索 + agent”趋势的背景材料，不作为技术方案依据；引用前需补充原文与官方来源。",
+  "tags": [
+    "agent",
+    "llm"
+  ],
+  "status": "analyzed",
+  "source_item_id": "50720923",
+  "collected_at": "2026-12-02T13:13:31+08:00",
+  "analyzed_at": "2026-12-02T13:15:22+08:00",
+  "model": "deepseek-flash",
+  "prompt_version": "pipeline-v1",
+  "author": "nopakos",
+  "score": 6
+}

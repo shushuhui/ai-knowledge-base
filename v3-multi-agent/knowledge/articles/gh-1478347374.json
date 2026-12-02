@@ -1,0 +1,21 @@
+{
+  "id": "gh-1478347374",
+  "title": "vistagrove86/cherry-studio-llm-local-ai — Cherry LLM, Cherry LLM Download Free Windows x64, Cherry LLM Pro Portable Studio Setup, Cherry Llm Local AI",
+  "source": "github_trending",
+  "source_url": "https://github.com/vistagrove86/cherry-studio-llm-local-ai",
+  "summary": "该仓库标题与简介堆砌“Cherry LLM 免费下载、Windows x64、便携版安装”等关键词，Topics 多为下载类词，缺乏具体技术说明，无法确认实际功能与实现。",
+  "content": "## 概述\n\n该内容来自 GitHub Trending，仓库名为 `vistagrove86/cherry-studio-llm-local-ai`，语言标注为 Python，热度 197。标题与简介由大量重复关键词构成，如“Cherry LLM Download Free Windows x64”“Cherry LLM Pro Portable Studio Setup”“Cherry Llm Local AI”，Topics 也集中在 `cherry-llm-download`、`cherry-llm-free`、`cherry-llm-portable`、`download` 等下载与安装类词汇。\n\n## 技术亮点\n\n1. **关键词堆砌而非技术描述**：标题、简介和 Topics 高度重复，未提供架构、模型支持范围、运行方式或依赖说明，难以判断其与本地 LLM 客户端 Cherry Studio 的实际关系。\n2. **缺乏可验证信息**：给定信息中没有 README 摘要、版本号、许可证或代码结构说明，无法确认“Pro”“Portable”等表述对应的具体能力。\n3. **潜在风险信号**：以“免费下载”“便携版安装”为核心卖点、且仓库名模仿知名项目，属于需要谨慎对待的分发型仓库特征，但仅凭现有信息不能下定论。\n\n## 质量评分与理由\n\n质量评分：2/10。理由：内容仅有关键词式标题与简介，缺少任何可验证的技术细节、功能说明或文档线索，无法据此评估其工程价值；同时下载导向的命名方式提示需进一步核实来源可信度。建议在获得 README、提交记录与许可证信息后再做判断。",
+  "tags": [
+    "llm",
+    "open-source",
+    "tooling"
+  ],
+  "status": "analyzed",
+  "source_item_id": "1478347374",
+  "collected_at": "2026-12-02T13:13:31+08:00",
+  "analyzed_at": "2026-12-02T13:14:56+08:00",
+  "model": "deepseek-flash",
+  "prompt_version": "pipeline-v1",
+  "author": "vistagrove86",
+  "score": 197
+}

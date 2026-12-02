@@ -1,0 +1,22 @@
+{
+  "id": "hn-50714432",
+  "title": "Giving an LLM agent 15 tools instead of 3 didn't degrade it (120 runs)",
+  "source": "hacker_news",
+  "source_url": "https://github.com/ai-agenticlife/canary",
+  "summary": "作者在120次运行中对比LLM agent使用3个与15个工具的表现，称工具数量增加未导致性能下降，并发布GitHub项目canary。",
+  "content": "## 概述\n\n该内容来自 Hacker News，标题为《Giving an LLM agent 15 tools instead of 3 didn't degrade it (120 runs)》，指向 GitHub 项目 ai-agenticlife/canary。作者 paulgagni 声称通过 120 次运行对比了 LLM agent 在 3 个工具与 15 个工具两种配置下的表现，结论是工具数量增加并未造成性能退化。该帖热度较低（3 分、0 条评论），且给定信息中未包含实验设计、任务类型、模型选择、指标定义或原始数据等细节。\n\n## 技术亮点\n\n1. **工具规模与 agent 性能的实证对比**：以 120 次运行作为样本量，直接比较 3 工具与 15 工具两种配置，针对的是 agent 工具编排中常见的“工具过多会稀释模型注意力”的担忧。\n2. **可复现的开源载体**：结论以 GitHub 仓库 canary 形式发布，便于他人查看实现与复现实验，符合开源工具项目的传播方式。\n3. **对工具编排实践的提示**：若结论成立，则意味着在合理设计下，扩展 agent 可用工具集不一定带来性能代价，对 tooling 与 orchestration 设计有参考价值。\n\n## 质量评分与理由\n\n评分：5/10。\n\n理由：选题切中 agent 工具编排的实际问题，且给出了运行次数与开源仓库，具备一定可验证性；但给定信息仅有标题与链接，缺少任务集、基线、评价指标、统计显著性与失败案例分析，120 次运行的具体构成也不清楚，结论目前只能视为作者单方声明，证据强度有限。此外 Hacker News 热度仅 3 分、无评论，尚未经过社区检验。因此评为中等偏下、有待补充细节的实证性内容。\n\n## 建议补充\n\n若要提升可信度，应说明所用模型与版本、任务分布、工具定义差异、成功率的置信区间，以及 15 工具配置下是否出现工具误选或调用链变长等副作用。",
+  "tags": [
+    "agent",
+    "tooling",
+    "evaluation",
+    "open-source"
+  ],
+  "status": "analyzed",
+  "source_item_id": "50714432",
+  "collected_at": "2026-12-02T13:13:31+08:00",
+  "analyzed_at": "2026-12-02T13:15:36+08:00",
+  "model": "deepseek-flash",
+  "prompt_version": "pipeline-v1",
+  "author": "paulgagni",
+  "score": 3
+}

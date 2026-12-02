@@ -1,0 +1,21 @@
+{
+  "id": "hn-50719543",
+  "title": "Ask HN: How do I get LLM output to be more direct?",
+  "source": "hacker_news",
+  "source_url": "https://news.ycombinator.com/item?id=50719543",
+  "summary": "HN 用户询问如何让 Claude、Codex 等 LLM 输出更直接简洁，以减少冗长对话带来的阅读负担，并征求配置建议。",
+  "content": "## 概述\n\n该帖来自 Hacker News 的 Ask HN 板块，作者 VladVladikoff 描述了自己在写代码前用 Claude 或 Codex 反复规划项目与任务的经历。由于模型回复冗长（作者称之为“verbal diarrhea”），他感到疲惫，希望社区分享配置方法，让 LLM 输出更直接、简洁。帖子热度较低（2 分、2 条评论），内容以提问为主，未提供具体技术方案或数据。\n\n## 技术亮点\n\n1. **真实工作流痛点**：聚焦“规划阶段”与模型长对话的交互成本，反映 LLM 在编码辅助场景中的输出风格问题。\n2. **配置导向的诉求**：作者明确寻求“configuration”层面的建议，而非模型替换，指向提示词或系统配置对输出简洁性的影响。\n3. **跨模型适用**：同时提及 Claude 与 Codex，说明该问题不局限于单一模型。\n\n## 质量评分与理由\n\n内容为社区提问，缺乏可验证的解决方案、实验数据或系统化分析，信息密度有限；但问题描述具体，对 LLM 输出风格优化有参考价值。综合评为 4 分。\n\n## 质量评分\n\n4/10 — 帖子是真实用户提问，描述了 LLM 输出冗长的具体痛点，但未提供解决方案、数据或技术细节，信息量有限。",
+  "tags": [
+    "llm",
+    "prompt-engineering",
+    "coding-agent"
+  ],
+  "status": "analyzed",
+  "source_item_id": "50719543",
+  "collected_at": "2026-12-02T13:13:31+08:00",
+  "analyzed_at": "2026-12-02T13:16:25+08:00",
+  "model": "deepseek-flash",
+  "prompt_version": "pipeline-v1",
+  "author": "VladVladikoff",
+  "score": 2
+}

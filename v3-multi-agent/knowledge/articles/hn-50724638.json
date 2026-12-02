@@ -1,0 +1,22 @@
+{
+  "id": "hn-50724638",
+  "title": "Show HN: Compunity – Windows Search on Steroids (Local AI)",
+  "source": "hacker_news",
+  "source_url": "https://compunity.ai/",
+  "summary": "Compunity 是一款本地 AI 文件搜索工具，将 Windows 文件索引进向量数据库，支持自然语言查询文件位置与内容，作者在 Hacker News 发布，热度较低。",
+  "content": "## 概述\n\nCompunity 是作者 MasihMinawal 在 Hacker News 的 Show HN 板块发布的一款本地 AI 文件搜索工具，定位为“Windows Search on Steroids”。根据简介，它通过一个小型本地 AI 模型把所有文件写入向量数据库（vectordb），让用户可以用自然语言提问，例如“我的文件 x 在哪里”“x 去年夏天做了什么”。项目强调本地运行，未提及云端依赖。\n\n## 技术亮点\n\n1. **本地 AI + 向量检索**：将文件内容索引进向量数据库，用自然语言替代传统关键词搜索，属于 RAG 思路在桌面文件管理上的应用。\n2. **隐私导向的本地化**：简介强调“small local AI”，暗示推理在本地完成，适合对文件隐私敏感的用户。\n3. **自然语言交互**：查询方式贴近日常表达，降低了文件检索的使用门槛。\n\n## 质量评分与理由\n\n当前可获取的信息仅为一段简短的发布简介，缺少技术架构、模型选型、索引规模、性能数据、开源许可等关键细节；Hacker News 热度仅 3 分、1 条评论，社区验证不足。简介中夹杂“dead internet theory”等与产品无关的调侃，信息密度较低。因此内容具备一定产品创意，但技术严谨性和可验证性有限，评分偏低。\n\n## 局限\n\n无法确认其向量数据库实现、嵌入模型、文件格式支持范围及实际检索准确率，需进一步查看官网或代码仓库才能做出更可靠评估。\n\n## 质量评分\n\n4/10 — 仅有简短发布简介，缺少架构、性能与开源等可验证细节，HN 热度仅 3 分，社区反馈极少。",
+  "tags": [
+    "rag",
+    "vector-database",
+    "llm",
+    "tooling"
+  ],
+  "status": "analyzed",
+  "source_item_id": "50724638",
+  "collected_at": "2026-12-02T13:13:31+08:00",
+  "analyzed_at": "2026-12-02T13:15:52+08:00",
+  "model": "deepseek-flash",
+  "prompt_version": "pipeline-v1",
+  "author": "MasihMinawal",
+  "score": 3
+}

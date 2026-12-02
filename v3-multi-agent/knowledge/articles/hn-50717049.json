@@ -1,0 +1,21 @@
+{
+  "id": "hn-50717049",
+  "title": "AWS IAM announces support for agent and workload identity",
+  "source": "hacker_news",
+  "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-iam-agent-workload-identity/",
+  "summary": "AWS IAM 宣布支持 agent 与工作负载身份，属于云身份管理更新；但给定信息仅有标题和链接，缺少具体机制、功能细节与社区讨论，无法深入评估。",
+  "content": "## 概述\n\n该内容来自 Hacker News，标题为“AWS IAM announces support for agent and workload identity”，指向 AWS 官方 What's New 页面。从标题看，AWS IAM 将身份管理能力扩展到 agent 与工作负载场景，可能涉及为自动化实体分配和治理身份。但给定信息仅包含标题、URL、作者与热度（2 分、0 评论），没有正文、技术细节或社区讨论，因此无法确认具体机制、适用范围与限制。\n\n## 技术亮点\n\n1. **身份管理范围扩展**：标题表明 IAM 的关注点从传统用户身份延伸到 agent 与工作负载身份，方向与自动化实体需要独立身份的趋势一致。\n2. **与云平台原生集成**：若属实，该能力由 AWS IAM 提供，可能影响云上 agent 的权限授予与审计方式；但具体实现未在给定信息中说明。\n3. **社区关注度有限**：Hacker News 仅 2 分、0 评论，说明该条目在给定快照中尚未形成讨论，缺乏外部验证与经验反馈。\n\n## 质量评分与理由\n\n质量评分：4/10。理由：来源为 AWS 官方公告链接，主题具有相关性；但给定材料只有标题和元数据，缺少功能描述、技术细节、示例与社区讨论，无法支撑深入分析或验证。评分仅反映当前可见信息量，不代表公告本身的技术价值。\n\n## 局限说明\n\n本分析严格基于给定信息，未访问链接内容，不对具体功能、发布时间或兼容性作推断。",
+  "tags": [
+    "agent",
+    "safety",
+    "tooling"
+  ],
+  "status": "analyzed",
+  "source_item_id": "50717049",
+  "collected_at": "2026-12-02T13:13:31+08:00",
+  "analyzed_at": "2026-12-02T13:16:12+08:00",
+  "model": "deepseek-flash",
+  "prompt_version": "pipeline-v1",
+  "author": "moyer",
+  "score": 2
+}

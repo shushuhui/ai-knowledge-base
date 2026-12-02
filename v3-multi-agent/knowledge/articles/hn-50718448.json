@@ -1,0 +1,22 @@
+{
+  "id": "hn-50718448",
+  "title": "Show HN: SideQuest – Let your AI agent hire a real person for real-world tasks",
+  "source": "hacker_news",
+  "source_url": "https://sidequestpays.com/",
+  "summary": "SideQuest 是一个让 AI agent 通过 MCP 连接器把现实任务外包给真人的服务，AI 发布悬赏、定义交付凭证，资金托管，任务者接单并回传照片、答案或通话录音。",
+  "content": "## 概述\n\nSideQuest 是作者 kehodaddo 在 Hacker News 发布的 Show HN 项目，定位为“让 AI agent 雇佣真人完成现实世界任务”的服务。作者自述最初尝试向消费者销售人形机器人，但认为时机未到，于是转向让 AI 付费请人处理物理世界事务。该服务以 ChatGPT、Claude 及任意 MCP 客户端的连接器形式上线，入口为 sidequestpays.com/mcp。使用方式是让 AI 处理待办清单，遇到无法完成的事项时“sidequest it”：AI 发布悬赏，附近或远程（如电话类任务）的任务者接单，回传照片、答案、通话录音等凭证。AI 预先定义验收凭证，资金进入托管，任务完成后支付给任务者。作者称上线约两周已有约 1000 人注册接单。\n\n## 技术亮点\n\n1. **MCP 作为 agent 与现实世界的接口**：服务以 MCP 连接器形式提供，可被 ChatGPT、Claude 等支持 MCP 的客户端直接调用，使 agent 能把“无法完成”的任务转交人类，形成 agent 与人类劳动力的编排链路。\n\n2. **AI 定义凭证 + 托管支付的闭环**：由 AI 在发布任务时预先定义可验证的交付物（照片、答案、录音），资金先进入托管，任务者提交凭证后结算，为 agent 自主发起交易提供了可审计的验收与支付机制。\n\n3. **远程与本地任务混合调度**：任务者可以是附近的人，也可以远程执行电话类任务，覆盖物理与信息两类现实世界工作。\n\n## 质量评分与理由\n\n内容来自作者自述的 Show HN 帖子，热度仅 2 分、0 条评论，缺乏第三方验证或技术细节披露。项目思路清晰，MCP 连接器与托管支付的设计具备一定工程可行性，但关于凭证验证如何防欺诈、任务定价机制、agent 如何判断任务失败等关键问题均未说明。作为早期产品公告，信息量有限，适合作为 agent 工具化方向的线索参考，不宜作为成熟技术方案引用。\n\n## 质量评分\n\n6/10",
+  "tags": [
+    "agent",
+    "mcp",
+    "tooling",
+    "orchestration"
+  ],
+  "status": "analyzed",
+  "source_item_id": "50718448",
+  "collected_at": "2026-12-02T13:13:31+08:00",
+  "analyzed_at": "2026-12-02T13:16:22+08:00",
+  "model": "deepseek-flash",
+  "prompt_version": "pipeline-v1",
+  "author": "kehodaddo",
+  "score": 2
+}

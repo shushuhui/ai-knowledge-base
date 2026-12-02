@@ -1,0 +1,21 @@
+{
+  "id": "hn-50724017",
+  "title": "Code-driven AI illustrations are more useful than images from image models",
+  "source": "hacker_news",
+  "source_url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+  "summary": "文章讨论用代码生成 AI 插图比图像模型生成的图片更实用，HN 热度 65、32 条评论，属观点性技术讨论。",
+  "content": "## 概述\n\n本文来自 Simon Willison 的博客，经 Hacker News 转载讨论（65 分、32 条评论）。核心观点是：由代码驱动的 AI 插图（即让模型生成 SVG、HTML/CSS 或绘图代码来产出图形）在实际使用中比图像生成模型直接输出的位图更有价值。文章属于经验性观点分享，而非带基准测试的实证研究。\n\n## 技术亮点\n\n1. **可编辑与可复现**：代码形式的插图是文本，可版本控制、diff、参数化调整，便于在文档与网页中复用和迭代。\n2. **精确控制与轻量交付**：矢量或代码渲染结果清晰、体积小，且能精确控制布局、配色与标注，避免位图模型的细节漂移。\n3. **与开发工作流契合**：插图直接进入代码仓库与构建流程，便于自动化生成和一致性维护。\n\n## 质量评分与理由\n\n内容观点清晰、实践导向强，对使用 LLM 辅助制图的开发者有参考价值；但文章为个人经验总结，缺少定量对比、可复现实验与系统评测，论据以案例和主观判断为主。综合信息密度与严谨性，评为 6 分。\n\n## 适用场景\n\n适合技术文档、博客配图、示意图与架构图等需要精确控制和后续修改的场景；对追求照片级写实图像的场景则不适用。\n\n## 质量评分\n\n6/10 — 观点清晰且具实践参考价值，但属个人经验分享，缺少定量对比与可复现评测。",
+  "tags": [
+    "llm",
+    "tooling",
+    "prompt-engineering"
+  ],
+  "status": "analyzed",
+  "source_item_id": "50724017",
+  "collected_at": "2026-12-02T13:13:31+08:00",
+  "analyzed_at": "2026-12-02T13:15:08+08:00",
+  "model": "deepseek-flash",
+  "prompt_version": "pipeline-v1",
+  "author": "gmays",
+  "score": 65
+}

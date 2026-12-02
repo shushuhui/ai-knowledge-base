@@ -1,0 +1,21 @@
+{
+  "id": "hn-50723077",
+  "title": "HarnessBoard: A living tracker of AI coding agent and model prices",
+  "source": "hacker_news",
+  "source_url": "https://harnessboard.dev/",
+  "summary": "HarnessBoard 是一个持续更新的追踪器，汇总 AI 编程智能体与模型的价格信息，由 wilcaldrich 发布在 Hacker News，当前热度较低。",
+  "content": "## 概述\n\nHarnessBoard（https://harnessboard.dev/）是一个“living tracker”，即持续更新的追踪工具，用于汇总 AI 编程智能体（coding agent）及相关模型的价格信息。该条目来自 Hacker News，作者为 wilcaldrich，提交时获得 3 分、0 条评论，热度较低。\n\n从标题与简介可确认的核心信息有限：它聚焦于“AI coding agent and model prices”，定位为价格追踪器。简介仅包含文章链接与评论链接，未提供具体定价数据、覆盖的模型清单、更新机制或技术实现细节。\n\n## 技术亮点\n\n1. **价格追踪定位**：标题明确指向 AI 编程智能体与模型的价格对比，这类信息对选择编码工具的用户具有实用价值。\n2. **持续更新机制**：以“living tracker”自述，强调动态维护而非一次性静态列表，但具体更新频率与数据来源未在给定信息中说明。\n3. **社区曝光**：通过 Hacker News 发布，具备社区讨论入口，不过当前评论数为 0，尚未形成讨论。\n\n## 质量评分与理由\n\n质量评分：4/10。\n\n理由：该条目提供了明确的主题定位与可访问链接，但给定信息中缺少具体价格数据、覆盖范围、更新方式与技术细节，且社区热度极低（3 分、0 评论），难以据此评估其准确性与实用性。作为信息线索有价值，作为技术内容则深度不足。\n\n## 局限说明\n\n本分析仅基于标题、简介与热度等元数据，未对网站内容做进一步核实，因此不对其数据准确性作任何断言。",
+  "tags": [
+    "coding-agent",
+    "tooling",
+    "llm"
+  ],
+  "status": "analyzed",
+  "source_item_id": "50723077",
+  "collected_at": "2026-12-02T13:13:31+08:00",
+  "analyzed_at": "2026-12-02T13:15:48+08:00",
+  "model": "deepseek-flash",
+  "prompt_version": "pipeline-v1",
+  "author": "wilcaldrich",
+  "score": 3
+}

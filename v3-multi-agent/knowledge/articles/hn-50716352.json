@@ -1,0 +1,20 @@
+{
+  "id": "hn-50716352",
+  "title": "What Counts as an Algorithmic Secret in LLM Research?",
+  "source": "hacker_news",
+  "source_url": "https://sebastianraschka.com/blog/2026/algorithmic-secrets-in-llm-research.html",
+  "summary": "文章探讨LLM研究中何为算法秘密，讨论公开研究与商业保密边界，涉及可复现性与透明度。",
+  "content": "## 概述\n\n本文由 Sebastian Raschka 撰写，发表于其个人博客，讨论大语言模型（LLM）研究中“算法秘密”的界定问题。文章围绕研究与商业之间的边界展开，探讨哪些技术细节应被视为需要保密的算法秘密，哪些属于可公开讨论的研究内容。\n\n## 技术亮点\n\n1. **概念界定**：文章尝试厘清“算法秘密”在 LLM 研究语境下的含义，区分模型架构、训练方法、数据配方等不同层面的信息，并讨论其公开与否的影响。\n\n2. **透明度与可复现性**：文章涉及研究透明度与可复现性的关系，讨论保密做法对学术复现和社区协作可能产生的影响。\n\n3. **研究与商业的张力**：文章分析学术开放传统与商业竞争需求之间的张力，探讨在 LLM 领域如何平衡公开研究与知识产权保护。\n\n## 质量评分与理由\n\n**评分：6/10**\n\n理由：文章选题具有讨论价值，涉及 LLM 研究中的透明度与保密边界问题，作者为知名技术博主，内容具备一定参考意义。但给定信息中仅有标题与简介，缺乏具体论证细节、数据或案例支撑，无法评估其论证深度与原创性；同时该内容在 Hacker News 上热度仅为 2 分、评论数为 0，社区关注度较低。综合信息完整度与影响力，给予中等评分。\n\n## 说明\n\n由于仅提供标题、URL 与简介，以上分析基于有限信息，未对文章具体论点、案例与结论进行推断。",
+  "tags": [
+    "llm",
+    "open-source"
+  ],
+  "status": "analyzed",
+  "source_item_id": "50716352",
+  "collected_at": "2026-12-02T13:13:31+08:00",
+  "analyzed_at": "2026-12-02T13:16:08+08:00",
+  "model": "deepseek-flash",
+  "prompt_version": "pipeline-v1",
+  "author": "ModelForge",
+  "score": 2
+}

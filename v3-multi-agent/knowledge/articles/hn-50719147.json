@@ -1,0 +1,22 @@
+{
+  "id": "hn-50719147",
+  "title": "Show HN: Sandprobe – what can a hijacked AI agent reach from its sandbox?",
+  "source": "hacker_news",
+  "source_url": "https://github.com/summationai/sandprobe",
+  "summary": "Sandprobe 是一个用于探测被劫持 AI agent 从沙箱内可访问哪些资源的工具，以 Show HN 形式发布，热度较低，暂无评论。",
+  "content": "## 概述\n\nSandprobe 是作者 rcdexta 在 Hacker News 的 Show HN 板块发布的一个开源项目，仓库地址为 github.com/summationai/sandprobe。从标题看，其核心问题是：当一个 AI agent 被劫持（hijacked）后，它从自身沙箱环境中究竟能触达哪些外部资源。该问题直接关联 agent 运行时的隔离边界与攻击面评估。\n\n## 技术亮点\n\n1. **以攻击者视角评估沙箱边界**：项目关注点不是常规功能测试，而是假设 agent 已被控制后，探测其可访问的网络、文件或服务范围，属于 agent 安全评估思路。\n2. **面向 agent 运行环境**：针对 AI agent 的沙箱隔离场景设计，可用于检验部署配置是否暴露过多可达资源。\n3. **开源可复用**：以 GitHub 仓库形式公开，便于其他团队在自身 agent 部署中参考或复用探测方法。\n\n## 质量评分与理由\n\n当前可获取的信息仅为标题、仓库链接与热度数据（9 分、0 条评论），缺少 README 细节、实现方式、支持平台与实测结果等关键内容，因此无法深入评估其技术完备性与有效性。基于现有事实，该项目提出了一个有实际价值的安全探测问题，但公开讨论度低、信息有限，评分偏中等。\n\n## 局限\n\n由于未提供具体实现与使用说明，本文不对其功能范围作进一步推断。\n\n## 质量评分\n\n5/10 — 项目提出有价值的 agent 沙箱可达性探测问题且已开源，但仅有标题与链接信息，热度 9 分、无评论，缺乏实现细节与验证数据。",
+  "tags": [
+    "agent",
+    "safety",
+    "open-source",
+    "tooling"
+  ],
+  "status": "analyzed",
+  "source_item_id": "50719147",
+  "collected_at": "2026-12-02T13:13:31+08:00",
+  "analyzed_at": "2026-12-02T13:15:14+08:00",
+  "model": "deepseek-flash",
+  "prompt_version": "pipeline-v1",
+  "author": "rcdexta",
+  "score": 9
+}
