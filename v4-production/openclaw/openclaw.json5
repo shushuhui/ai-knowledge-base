@@ -1,0 +1,144 @@
+// openclaw.json5 — 知识库助手 Bot 的 OpenClaw 配置模板
+//
+// 用法：填好占位符后复制到 OpenClaw 配置目录（Windows / WSL 同理）：
+//   cp openclaw/openclaw.json5 ~/.openclaw/openclaw.json5
+// 若你的 OpenClaw 只认 openclaw.json，复制改名时需去掉 // 注释与尾逗号。
+//
+// 红线（AGENTS.md §9.1）：密钥只用占位符或环境变量引用，绝不提交真实值。
+// 若当前 OpenClaw 版本不展开 ${ENV} 占位符，请在部署机上直接填值（勿提交），
+// 或用 `openclaw wizard` 托管到密钥库（auth.profiles，见文件末尾注释）。
+//
+// 占位符与 v4-production/.env 的对应关系（见 v4 AGENTS.md §8）：
+//   ${TELEGRAM_BOT_TOKEN}    TELEGRAM_BOT_TOKEN
+//   ${LLM_API_KEY}           LLM_API_KEY
+//   ${LLM_BASE_URL}          LLM_BASE_URL
+//   ${OPENCLAW_GATEWAY_TOKEN} 自定义强随机串，仅本机 Gateway 认证用
+{
+  // ── 网关：本地回环 + token 认证 ──
+  "gateway": {
+    "mode": "local",
+    "bind": "loopback",
+    "port": 18789,
+    "auth": {
+      "mode": "token",
+      "token": "${OPENCLAW_GATEWAY_TOKEN}"
+    },
+    "tailscale": {
+      "mode": "off"
+    }
+  },
+
+  // ── Agent：知识库助手（行为见 openclaw/AGENTS.md、openclaw/SOUL.md） ──
+  // workspace 必须指向本 openclaw/ 目录的绝对路径：
+  // Agent 靠它定位 AGENTS.md / knowledge/ / skills/，填错就"失忆"。
+  // 部署到其它机器时改成实际路径（如 /opt/ai-kb/v4-production/openclaw）。
+  "agents": {
+    "defaults": {
+      "workspace": "D:\\ai-knowledge-base\\v4-production\\openclaw",
+      "models": {
+        "deepseek/deepseek-v4-pro": {
+          "alias": "DeepSeek"
+        }
+      },
+      "model": {
+        // @deepseek:default 对应文件末尾 auth.profiles 的密钥档案
+        "primary": "deepseek/deepseek-v4-pro@deepseek:default"
+      }
+    },
+    "entries": {
+      "main": {
+        "name": "main",
+        "workspace": "D:\\ai-knowledge-base\\v4-production\\openclaw",
+        "identity": {
+          "name": "知识库助手"
+        }
+      }
+    }
+  },
+
+  // ── 模型：DeepSeek 主力，凭据走 .env（LLM_*） ──
+  "models": {
+    "mode": "merge",
+    "providers": {
+      "deepseek": {
+        "api": "openai-completions",
+        "baseUrl": "${LLM_BASE_URL}",
+        "apiKey": "${LLM_API_KEY}",
+        // 留空则用 agents.defaults.models 的别名表（deepseek-v4-pro）
+        "models": []
+      }
+    }
+  },
+
+  // ── 密钥档案：供 models/agents 以 @deepseek:default 引用 ──
+  // 值可先在部署机手动填入；更稳妥的做法是 openclaw wizard 托管。
+  "auth": {
+    "profiles": {
+      "deepseek:default": {
+        "provider": "deepseek",
+        "mode": "api_key"
+      }
+    }
+  },
+
+  // ── 渠道：Telegram ──
+  "channels": {
+    "telegram": {
+      "enabled": true,
+      "botToken": "${TELEGRAM_BOT_TOKEN}",
+      // owner 的 Telegram 数字 user id（getUpdates 里的 from.id），勿提交真实值
+      "ownerAllowFrom": ["<owner-telegram-user-id>"],
+      // 大陆出口需要 HTTP 代理（与 DEPLOY.md 的 HTTPS_PROXY 同因）；
+      // HK / 海外地域删除本行即可
+      "proxy": "http://127.0.0.1:7897",
+      // 群聊白名单与 @ 提及要求按需配置：
+      // "groups": { "<group-id>": { "requireMention": true } }
+    }
+  },
+
+  // ── 插件开关：Telegram 渠道 + DeepSeek 模型 ──
+  "plugins": {
+    "entries": {
+      "telegram": {
+        "enabled": true
+      },
+      "deepseek": {
+        "enabled": true
+      }
+    }
+  },
+
+  // ── 工具与能力：messaging 场景仅开 Read（见 openclaw/AGENTS.md 头注） ──
+  "tools": {
+    "profile": "full",
+    "alsoAllow": ["read"],
+    "web": {
+      "search": {
+        "provider": "deepseek",
+        "enabled": true
+      }
+    }
+  },
+
+  // ── 其它开关 ──
+  "memory": {
+    "search": {
+      "provider": "none"
+    }
+  },
+  "hooks": {
+    "internal": {
+      "entries": {
+        "session-memory": {
+          "enabled": false
+        }
+      }
+    }
+  },
+  "telemetry": {
+    "enabled": false
+  }
+
+  // skills/ 目录自动发现（daily-digest / top-rated），无需在此声明；
+  // wizard / meta / lastRun* 等运行状态字段由 `openclaw wizard` 自行维护，勿手写。
+}
