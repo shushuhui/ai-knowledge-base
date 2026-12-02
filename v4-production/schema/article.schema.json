@@ -1,0 +1,198 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://ai-knowledge-base.local/schema/article.schema.json",
+  "title": "KnowledgeArticle",
+  "description": "结构化知识条目，存储于 knowledge/articles/<id>.json。状态机：analyzed → reviewed → published，任意阶段可 discarded（raw 是原始文件概念，不属于本 schema）。",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "id",
+    "title",
+    "source",
+    "source_url",
+    "summary",
+    "tags",
+    "status",
+    "source_item_id",
+    "collected_at"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^(hn|gh)-[0-9]+$",
+      "description": "全局唯一标识：hn-<HN item id> 或 gh-<GitHub repo id>。"
+    },
+    "title": {
+      "type": "string",
+      "minLength": 1,
+      "description": "条目标题（保留原文）。"
+    },
+    "source": {
+      "type": "string",
+      "enum": ["github_trending", "hacker_news"]
+    },
+    "source_url": {
+      "type": "string",
+      "format": "uri",
+      "pattern": "^https?://",
+      "description": "原始链接，必须指向真实存在的页面。"
+    },
+    "summary": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 100,
+      "description": "AI 生成的一句话中文摘要，≤100 字。"
+    },
+    "content": {
+      "type": "string",
+      "minLength": 200,
+      "description": "AI 生成的详细分析正文（Markdown）。"
+    },
+    "tags": {
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 5,
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+      },
+      "description": "小写 kebab-case 标签，须来自 knowledge/tags.yaml 受控词表。"
+    },
+    "status": {
+      "type": "string",
+      "enum": ["analyzed", "reviewed", "published", "discarded"]
+    },
+    "author": {
+      "type": "string",
+      "minLength": 1
+    },
+    "score": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "热度指标：GitHub star 数或 HN 分数。"
+    },
+    "source_item_id": {
+      "type": "string",
+      "pattern": "^[0-9]+$",
+      "description": "来源侧稳定数字 ID，去重主键；须与 id 后缀一致。"
+    },
+    "collected_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "last_seen_at": {
+      "type": "string",
+      "format": "date-time",
+      "description": "该条目最近一次再次上榜的时间。"
+    },
+    "analyzed_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "reviewed_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "published_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "discard_reason": {
+      "type": "string",
+      "minLength": 1
+    },
+    "model": {
+      "type": "string",
+      "minLength": 1,
+      "description": "产出 content 的模型标识，用于可复现与计费。"
+    },
+    "prompt_version": {
+      "type": "string",
+      "minLength": 1,
+      "description": "分析提示词版本标识。"
+    },
+    "channels": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "enum": ["telegram", "feishu"]
+      },
+      "description": "目标分发渠道；published 时非空。"
+    },
+    "deliveries": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "telegram": { "$ref": "#/$defs/delivery" },
+        "feishu": { "$ref": "#/$defs/delivery" }
+      },
+      "description": "各渠道分发结果，用于幂等与部分失败重试。"
+    }
+  },
+  "$defs": {
+    "delivery": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["status"],
+      "properties": {
+        "status": {
+          "type": "string",
+          "enum": ["pending", "success", "failed"]
+        },
+        "message_id": {
+          "type": "string"
+        },
+        "at": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "error": {
+          "type": "string"
+        }
+      }
+    }
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": { "status": { "enum": ["analyzed", "reviewed", "published"] } },
+        "required": ["status"]
+      },
+      "then": {
+        "required": ["content", "analyzed_at", "model", "prompt_version"]
+      }
+    },
+    {
+      "if": {
+        "properties": { "status": { "enum": ["reviewed", "published"] } },
+        "required": ["status"]
+      },
+      "then": {
+        "required": ["reviewed_at"]
+      }
+    },
+    {
+      "if": {
+        "properties": { "status": { "const": "published" } },
+        "required": ["status"]
+      },
+      "then": {
+        "required": ["published_at", "channels", "deliveries"],
+        "properties": {
+          "channels": { "minItems": 1 }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": { "status": { "const": "discarded" } },
+        "required": ["status"]
+      },
+      "then": {
+        "required": ["discard_reason"]
+      }
+    }
+  ]
+}

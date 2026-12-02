@@ -1,0 +1,47 @@
+# 非敏感运行时配置。密钥一律通过环境变量注入（见 .env.example）。
+# 环境变量优先于本文件，例如 LLM_MODEL 会覆盖 [llm].primary_model。
+
+[pipeline]
+timezone = "Asia/Shanghai"
+schedule = "0 7 * * *"      # cron：每天 07:00 运行一次
+items_per_source = 30       # 每个来源单次最多分析条数
+total_daily_cap = 60        # 全局每日分析上限，用于封顶成本
+max_retries = 3
+
+[collect.github_trending]
+enabled = true
+lookback_days = 7           # Search API：created:> 近 N 天
+topics = ["llm", "ai", "agent", "rag", "machine-learning"]
+
+[collect.hacker_news]
+enabled = true
+top_n = 30
+
+[collect.rss]
+enabled = true
+# 默认使用 Hacker News RSS；条目链接须含 item?id=<数字> 才能满足数据契约。
+feeds = [
+    "https://hnrss.org/newest?q=AI",
+    "https://hnrss.org/newest?q=LLM",
+    "https://hnrss.org/newest?q=agent",
+]
+
+[llm]
+primary_model = "deepseek-chat"   # DeepSeek 主模型，可被 LLM_MODEL 覆盖
+fallback_model = "qwen-plus"      # 主模型失败时降级
+temperature = 0.2
+max_retries = 3
+
+[gate]
+summary_max_chars = 100
+content_min_chars = 200
+tags_min = 1
+tags_max = 5
+require_reachable_url = true
+
+[storage]
+index_path = "knowledge/index.sqlite"
+
+[alerts]
+channel = "telegram"        # telegram / feishu / none
+fail_threshold = 1          # 单次运行失败条目超过该值即告警

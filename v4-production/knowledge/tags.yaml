@@ -1,0 +1,24 @@
+# 受控标签词表：分析 Agent 只允许从中选取标签（1–5 个，小写 kebab-case）。
+# 新增标签请显式在此追加，避免同义漂移。中文概念请映射到下列英文规范标签。
+tags:
+  - agent
+  - benchmark
+  - coding-agent
+  - dataset
+  - embedding
+  - evaluation
+  - fine-tuning
+  - framework
+  - inference
+  - llm
+  - mcp
+  - multimodal
+  - open-source
+  - orchestration
+  - prompt-engineering
+  - rag
+  - reasoning
+  - safety
+  - tooling
+  - training
+  - vector-database

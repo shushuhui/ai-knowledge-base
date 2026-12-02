@@ -36,7 +36,7 @@ for _search_path in (_SCRIPT_DIR, _REPO_ROOT):
     if str(_search_path) not in sys.path:
         sys.path.insert(0, str(_search_path))
 
-from model_client import (
+from model_client import (  # noqa: E402
     LLMConfigurationError,
     LLMError,
     LLMProvider,
@@ -44,7 +44,9 @@ from model_client import (
     create_provider,
     tracker,
 )
-from src.schema.validate import (
+
+from spam_filter import detect_spam  # noqa: E402
+from src.schema.validate import (  # noqa: E402
     SchemaValidationError,
     validate_article,
     validate_raw_record,
@@ -816,7 +818,7 @@ def _normalize_tags(raw_tags: Any, text: str, vocabulary: set[str]) -> list[str]
     if not tags:
         tags = _infer_tags(text, vocabulary)
     if not tags:
-        fallback = "llm" if "llm" in vocabulary else min(vocabulary)
+        fallback = "llm" if "llm" in vocabulary else sorted(vocabulary)[0]
         tags = [fallback]
     return tags[:5]
 
@@ -935,7 +937,8 @@ def _build_analysis_messages(
         "",
         "输出字段：",
         "- summary：中文摘要，不超过 100 字；",
-        "- content：Markdown 正文，含概述、2-3 个技术亮点、质量评分与理由，至少 200 字；",
+        "- content：Markdown 正文，含概述、2-3 个技术亮点、"
+        "质量评分与理由，至少 200 字；",
         "- quality_score：1-10 的整数；",
         "- score_reason：一句基于事实的评分理由；",
         "- tags：1-5 个标签，只能从受控词表选择。",
@@ -1109,6 +1112,11 @@ def _organize(
         if article_id in seen:
             logger.info("跳过重复条目：%s", article_id)
             continue
+        spam_reason = detect_spam(article)
+        if spam_reason:
+            article["status"] = "discarded"
+            article["discard_reason"] = spam_reason
+            logger.info("spam 拦截：%s（%s）", article_id, spam_reason)
         try:
             validate_article(article)
         except SchemaValidationError as exc:

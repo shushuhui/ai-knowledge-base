@@ -1,0 +1,7 @@
+# 采集流水线 CI 依赖（daily-collect-v4 工作流用）。
+# 运行时镜像依赖见 requirements.txt（digest 专用，勿混）。
+# 版本锁定为本机 .venv 实测跑通的组合。
+httpx==0.28.1
+pyyaml==6.0.4
+jsonschema==4.26.0
+python-dotenv==1.2.4
