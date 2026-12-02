@@ -1,0 +1,10 @@
+{
+  "智能体": ["agent", "智能代理"],
+  "多智能体": ["multi-agent", "多代理"],
+  "大模型": ["llm", "大语言模型", "large language model"],
+  "检索增强": ["rag"],
+  "提示词": ["prompt"],
+  "微调": ["finetune", "fine-tune"],
+  "编排": ["orchestration"],
+  "推理": ["inference"]
+}

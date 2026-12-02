@@ -10,12 +10,18 @@
 - ``KnowledgeSearchEngine``：关键词 / 标签 / 日期范围过滤的条目检索，
   关键词命中按加权相关度排序（标题 > 摘要 / 标签 > 正文）。
 - ``format_search_results``：把搜索结果渲染为纯文本。
+- 同义词扩展：``synonyms.json`` 自动扩展查询词（「智能体」↔「agent」）。
+- ``SearchHistory``：查询 / 点击历史，JSONL 追加到
+  ``~/.knowledge_bot_history.jsonl``。
+- 重排（可选）：``LLMReranker`` 让 LLM 从规则 top 10 挑选 top 5；
+  ``LocalReranker`` 用 bge-reranker-base 本地打分排序。
 - ``SubscriptionManager``：用户订阅增删查，可选 JSON 文件持久化。
 - ``PermissionManager``：READ / WRITE / DELETE 三级权限控制。
-- ``KnowledgeBot``：整合以上组件的统一入口 ``handle_message``。
+- ``KnowledgeBot``：整合以上组件的统一入口 ``handle_message``，
+  搜索结果默认每页 5 条，``/next`` 按用户级查询状态翻页。
 
-权限约定：搜索 / 今日 / 热榜 / 帮助只需 READ；订阅与退订需要 WRITE；
-DELETE 保留给未来的内容删除类操作。
+权限约定：搜索 / 今日 / 热榜 / 翻页 / 帮助只需 READ；订阅与退订需要
+WRITE；DELETE 保留给未来的内容删除类操作。
 
 用法示例::
 
@@ -28,10 +34,11 @@ from __future__ import annotations
 import json
 import logging
 import re
+from collections.abc import Callable
 from datetime import date, datetime, timedelta, timezone
 from enum import Enum, IntEnum
 from pathlib import Path
-from typing import ClassVar
+from typing import Any, ClassVar, Protocol
 
 logger = logging.getLogger(__name__)
 
@@ -61,6 +68,7 @@ class Intent(Enum):
     BROWSE_TOP = "top"
     SUBSCRIBE = "subscribe"
     UNSUBSCRIBE = "unsubscribe"
+    NEXT = "next"
     HELP = "help"
     UNKNOWN = "unknown"
 
@@ -73,6 +81,8 @@ _COMMAND_INTENTS: dict[str, Intent] = {
     "top": Intent.BROWSE_TOP,
     "subscribe": Intent.SUBSCRIBE,
     "unsubscribe": Intent.UNSUBSCRIBE,
+    "next": Intent.NEXT,
+    "more": Intent.NEXT,
     "help": Intent.HELP,
     "start": Intent.HELP,
 }
@@ -86,6 +96,7 @@ _KEYWORD_RULES: tuple[tuple[re.Pattern[str], Intent], ...] = (
     (re.compile(r"订阅"), Intent.SUBSCRIBE),
     (re.compile(r"今天|今日|简报|日报"), Intent.BROWSE_TODAY),
     (re.compile(r"热门|热搜|排行|榜单|\btop\b", re.IGNORECASE), Intent.BROWSE_TOP),
+    (re.compile(r"下一页|翻页|看更多|\bmore\b", re.IGNORECASE), Intent.NEXT),
     (re.compile(r"帮助|怎么用|怎么操作"), Intent.HELP),
     (
         re.compile(r"搜索|查询|查找|查一下|找一下|搜一下|搜搜|找找|查查|搜|找"),
@@ -180,6 +191,91 @@ def _relevance(article: dict, words: list[str]) -> float:
     return score
 
 
+def _load_synonym_groups(path: Path) -> dict[str, set[str]]:
+    """加载同义词表并计算对称扩展组。
+
+    ``synonyms.json`` 格式为 ``{"词": ["同义词", ...]}``；同组词条互相
+    扩展（对称闭包），只需维护单向条目。文件缺失或损坏时记警告并按
+    无同义词运行。
+
+    Args:
+        path: 同义词文件路径。
+
+    Returns:
+        词条 → 同组全部词条（含自身）的映射；无同义词时为空映射。
+    """
+    if not path.is_file():
+        return {}
+    try:
+        raw = json.loads(path.read_text(encoding="utf-8"))
+    except (OSError, json.JSONDecodeError) as exc:
+        logger.warning("无法读取同义词表 %s: %s，按无同义词运行", path, exc)
+        return {}
+    if not isinstance(raw, dict):
+        logger.warning("同义词表 %s 应为 JSON 对象，按无同义词运行", path)
+        return {}
+    adjacency: dict[str, set[str]] = {}
+    for key, values in raw.items():
+        if not isinstance(values, list):
+            continue
+        term = str(key).lower()
+        neighbors = {str(value).lower() for value in values}
+        adjacency.setdefault(term, set()).update(neighbors)
+        for neighbor in neighbors:
+            adjacency.setdefault(neighbor, set()).add(term)
+    groups: dict[str, set[str]] = {}
+    for term in adjacency:
+        component: set[str] = set()
+        stack = [term]
+        while stack:
+            current = stack.pop()
+            if current in component:
+                continue
+            component.add(current)
+            stack.extend(adjacency[current] - component)
+        groups[term] = component
+    return groups
+
+
+def _parse_search_params(
+    params: str,
+) -> tuple[str, list[str], date | None, date | None]:
+    """解析搜索参数中的过滤键与关键词。
+
+    支持 ``tag:标签``、``after:YYYY-MM-DD``、``before:YYYY-MM-DD``，
+    其余文本作为关键词。
+
+    Args:
+        params: 意图识别产出的参数字符串。
+
+    Returns:
+        ``(keyword, tags, date_from, date_to)``。
+
+    Raises:
+        ValueError: 日期格式非法（应为 YYYY-MM-DD）。
+    """
+    tags: list[str] = []
+    date_from: date | None = None
+    date_to: date | None = None
+    for match in _FILTER_TOKEN_RE.finditer(params):
+        key, value = match.group(1).lower(), match.group(2)
+        if key == "tag":
+            tags.append(value)
+        else:
+            try:
+                parsed = date.fromisoformat(value)
+            except ValueError:
+                raise ValueError(
+                    f"日期「{value}」格式不对，应为 YYYY-MM-DD。"
+                ) from None
+            if key == "after":
+                date_from = parsed
+            else:
+                date_to = parsed
+    keyword = _FILTER_TOKEN_RE.sub(" ", params).strip()
+    return keyword, tags, date_from, date_to
+
+
 class KnowledgeSearchEngine:
     """基于 ``knowledge/articles/*.json`` 的知识条目搜索引擎。
 
@@ -187,11 +283,17 @@ class KnowledgeSearchEngine:
     检索在内存中完成，适合单机知识库规模；不写入、不修改任何数据。
     """
 
-    def __init__(self, articles_dir: str | Path) -> None:
-        """初始化搜索引擎并加载条目。
+    def __init__(
+        self,
+        articles_dir: str | Path,
+        synonyms_path: str | Path | None = None,
+    ) -> None:
+        """初始化搜索引擎并加载条目与同义词表。
 
         Args:
             articles_dir: 知识条目目录，如 ``knowledge/articles``。
+            synonyms_path: 同义词文件 ``synonyms.json`` 路径；缺省自动在
+                条目目录的上级查找 ``synonyms.json``，不存在则不扩展。
 
         Raises:
             FileNotFoundError: 目录不存在。
@@ -199,6 +301,9 @@ class KnowledgeSearchEngine:
         self._articles_dir = Path(articles_dir)
         self._articles: list[dict] = []
         self.reload()
+        if synonyms_path is None:
+            synonyms_path = self._articles_dir.parent / "synonyms.json"
+        self._synonyms = _load_synonym_groups(Path(synonyms_path))
 
     @property
     def articles_dir(self) -> Path:
@@ -208,7 +313,8 @@ class KnowledgeSearchEngine:
     def reload(self) -> int:
         """重新加载全部知识条目。
 
-        解析失败的文件记录警告并跳过，不中断整体加载。
+        解析失败的文件记录警告并跳过，不中断整体加载；``status``
+        为 ``discarded`` 的条目视为已清理，不参与任何检索。
 
         Returns:
             成功加载的条目数量。
@@ -226,11 +332,32 @@ class KnowledgeSearchEngine:
             except (OSError, json.JSONDecodeError) as exc:
                 logger.warning("跳过无法解析的条目文件 %s: %s", path, exc)
                 continue
-            if isinstance(data, dict):
+            if isinstance(data, dict) and data.get("status") != "discarded":
                 articles.append(data)
         self._articles = articles
         logger.info("已加载 %d 条知识条目", len(articles))
         return len(articles)
+
+    def expand_query(self, query: str) -> list[str]:
+        """把查询串扩展为含同义词的词条列表。
+
+        同义词按 ``synonyms.json`` 的对称扩展组计算：同组词条互相扩展。
+
+        Args:
+            query: 原始查询串，空格分隔。
+
+        Returns:
+            原词在前、同义词在后的去重词条列表；无同义词时等于原词列表。
+        """
+        words = [word.lower() for word in query.split() if word.strip()]
+        expanded: list[str] = []
+        seen: set[str] = set()
+        for word in words:
+            for term in [word, *sorted(self._synonyms.get(word, set()))]:
+                if term not in seen:
+                    seen.add(term)
+                    expanded.append(term)
+        return expanded
 
     def search(
         self,
@@ -238,9 +365,12 @@ class KnowledgeSearchEngine:
         tags: list[str] | None = None,
         date_from: date | None = None,
         date_to: date | None = None,
-        limit: int = 20,
+        limit: int | None = 20,
     ) -> list[dict]:
         """按关键词、标签与日期范围检索知识条目（加权排序）。
+
+        关键词自动做同义词扩展（见 ``expand_query``），扩展词与原词同等
+        参与匹配与加权。
 
         Args:
             keyword: 空格分隔的关键词，大小写不敏感，匹配标题 / 摘要 /
@@ -248,7 +378,7 @@ class KnowledgeSearchEngine:
             tags: 标签列表，需全部命中（AND 语义）。
             date_from: ``collected_at`` 起始日期（含当天）。
             date_to: ``collected_at`` 结束日期（含当天）。
-            limit: 返回条数上限。
+            limit: 返回条数上限；``None`` 表示不限条数。
 
         Returns:
             知识条目字典列表。带关键词时按加权相关度倒序（标题 3 分、
@@ -256,7 +386,7 @@ class KnowledgeSearchEngine:
             ``collected_at`` 倒序；无关键词时按 ``collected_at`` 倒序。
         """
         wanted_tags = {tag.strip().lower() for tag in (tags or []) if tag.strip()}
-        words = [word.lower() for word in keyword.split() if word.strip()]
+        words = self.expand_query(keyword)
         results = [
             article
             for article in self._articles
@@ -273,6 +403,8 @@ class KnowledgeSearchEngine:
             )
         else:
             results.sort(key=lambda item: item.get("collected_at") or "", reverse=True)
+        if limit is None:
+            return results
         return results[: max(limit, 0)]
 
     def today(self, ref: date | None = None) -> list[dict]:
@@ -553,6 +685,214 @@ class PermissionManager:
             )
 
 
+#: 重排器参与的候选条数（规则匹配 top N）。
+RERANK_CANDIDATES = 10
+
+_RERANK_PROMPT = (
+    "你是搜索结果重排器。请根据与用户查询的相关性，从下列候选条目中"
+    "挑选最相关的 {top_n} 条，并按相关性从高到低排序。\n"
+    "只输出被选中条目的序号（从 1 开始），用空格分隔，例如：3 1 2。\n\n"
+    "用户查询：{query}\n\n候选条目：\n{items}"
+)
+
+
+class Reranker(Protocol):
+    """重排器接口：查询 + 候选列表 → 重排（或挑选）后的子集。"""
+
+    def rerank(self, query: str, candidates: list[dict]) -> list[dict]:
+        """按查询相关性重排候选条目。
+
+        Args:
+            query: 用户查询。
+            candidates: 候选知识条目列表。
+
+        Returns:
+            重排后的条目列表（可以是候选的子集）。
+        """
+        ...
+
+
+class LLMReranker:
+    """LLM 二次重排：规则 top N → 模型挑选 top_n 条。
+
+    注入 ``complete``（提示词进、模型文本出）即可工作，不绑定具体 SDK。
+    接项目自带客户端::
+
+        from pipeline.model_client import quick_chat
+        reranker = LLMReranker(lambda p: quick_chat(p, max_tokens=64).content)
+    """
+
+    def __init__(self, complete: Callable[[str], str], top_n: int = 5) -> None:
+        """初始化 LLM 重排器。
+
+        Args:
+            complete: 提示词进、模型文本出的调用函数。
+            top_n: 让模型挑选的条目条数。
+        """
+        self._complete = complete
+        self._top_n = top_n
+
+    def rerank(self, query: str, candidates: list[dict]) -> list[dict]:
+        """让 LLM 从候选中挑选最相关的 top_n 条。
+
+        Args:
+            query: 用户查询。
+            candidates: 候选知识条目列表。
+
+        Returns:
+            LLM 挑选并排序后的子集；输出无法解析时记警告并回退原顺序。
+        """
+        items = "\n".join(
+            f"{index}. {item.get('title') or item.get('id') or ''}"
+            f" — {str(item.get('summary', ''))[:80]}"
+            for index, item in enumerate(candidates, start=1)
+        )
+        prompt = _RERANK_PROMPT.format(top_n=self._top_n, query=query, items=items)
+        text = self._complete(prompt)
+        picked: list[dict] = []
+        seen: set[int] = set()
+        for token in re.findall(r"\d+", text):
+            index = int(token)
+            if index in seen or not 1 <= index <= len(candidates):
+                continue
+            seen.add(index)
+            picked.append(candidates[index - 1])
+            if len(picked) >= self._top_n:
+                break
+        if not picked:
+            logger.warning("LLM 重排输出无法解析，回退规则排序: %r", text[:100])
+            return list(candidates)
+        return picked
+
+
+class LocalReranker:
+    """本地轻量重排：bge-reranker-base 交叉编码器打分排序。
+
+    首次调用时加载模型（需 ``sentence-transformers``，CPU 即可运行），
+    之后驻留内存复用。全部候选按得分倒序返回。
+    """
+
+    def __init__(self, model_name: str = "BAAI/bge-reranker-base") -> None:
+        """初始化本地重排器。
+
+        Args:
+            model_name: Hugging Face 模型名或本地模型路径。
+        """
+        self._model_name = model_name
+        self._model: Any = None
+
+    def _load(self) -> Any:
+        """懒加载交叉编码器模型。
+
+        Returns:
+            已加载的 CrossEncoder 实例。
+
+        Raises:
+            RuntimeError: 未安装 ``sentence-transformers``。
+        """
+        if self._model is None:
+            try:
+                from sentence_transformers import CrossEncoder
+            except ImportError as exc:
+                raise RuntimeError(
+                    "LocalReranker 需要 sentence-transformers，"
+                    "请先安装：uv pip install sentence-transformers"
+                ) from exc
+            logger.info("加载本地重排模型 %s", self._model_name)
+            self._model = CrossEncoder(self._model_name)
+        return self._model
+
+    def rerank(self, query: str, candidates: list[dict]) -> list[dict]:
+        """按交叉编码器相关性得分重排候选条目。
+
+        Args:
+            query: 用户查询。
+            candidates: 候选知识条目列表。
+
+        Returns:
+            全部候选按得分倒序的新列表。
+        """
+        model = self._load()
+        pairs = [
+            (query, f"{item.get('title', '')} {item.get('summary', '')}")
+            for item in candidates
+        ]
+        scores = model.predict(pairs)
+        ranked = sorted(zip(candidates, scores), key=lambda pair: pair[1], reverse=True)
+        return [item for item, _score in ranked]
+
+
+class SearchHistory:
+    """查询 / 点击历史，JSONL 追加记录。
+
+    每行一个事件：``{"ts", "event", "user_id", ...}``。查询事件带
+    ``query`` 与 ``results``（命中数，用于找低命中率查询）；点击事件带
+    ``article_id``。写入失败仅记日志，不影响主流程。
+    """
+
+    def __init__(self, path: str | Path | None = None) -> None:
+        """初始化历史记录。
+
+        Args:
+            path: JSONL 文件路径；缺省为 ``~/.knowledge_bot_history.jsonl``。
+        """
+        self._path = (
+            Path(path) if path else Path.home() / ".knowledge_bot_history.jsonl"
+        )
+
+    @property
+    def path(self) -> Path:
+        """历史文件路径。"""
+        return self._path
+
+    def record_query(self, user_id: str, query: str, results: int) -> None:
+        """记录一次搜索查询。
+
+        Args:
+            user_id: 用户标识。
+            query: 查询串。
+            results: 命中条数。
+        """
+        self._append(
+            {
+                "event": "query",
+                "user_id": user_id,
+                "query": query,
+                "results": results,
+            }
+        )
+
+    def record_click(self, user_id: str, article_id: str, query: str = "") -> None:
+        """记录一次结果点击。
+
+        Args:
+            user_id: 用户标识。
+            article_id: 被点击的知识条目 id。
+            query: 来源查询串（可选）。
+        """
+        self._append(
+            {
+                "event": "click",
+                "user_id": user_id,
+                "article_id": article_id,
+                "query": query,
+            }
+        )
+
+    def _append(self, payload: dict) -> None:
+        """追加一行事件；失败仅记录错误。
+
+        Args:
+            payload: 事件字段，写入时自动补 ``ts`` 时间戳。
+        """
+        event = {"ts": datetime.now(PROJECT_TZ).isoformat(), **payload}
+        try:
+            with self._path.open("a", encoding="utf-8") as handle:
+                handle.write(json.dumps(event, ensure_ascii=False) + "\n")
+        except OSError as exc:
+            logger.error("搜索历史写入失败 %s: %s", self._path, exc)
+
+
 class KnowledgeBot:
     """整合搜索、订阅与权限控制的知识库交互入口。
 
@@ -567,6 +907,7 @@ class KnowledgeBot:
         Intent.SEARCH: Permission.READ,
         Intent.BROWSE_TODAY: Permission.READ,
         Intent.BROWSE_TOP: Permission.READ,
+        Intent.NEXT: Permission.READ,
         Intent.HELP: Permission.READ,
         Intent.SUBSCRIBE: Permission.WRITE,
         Intent.UNSUBSCRIBE: Permission.WRITE,
@@ -578,6 +919,10 @@ class KnowledgeBot:
         articles_dir: str | Path = DEFAULT_ARTICLES_DIR,
         subscriptions_path: str | Path | None = None,
         permission_manager: PermissionManager | None = None,
+        history_path: str | Path | None = None,
+        synonyms_path: str | Path | None = None,
+        page_size: int = 5,
+        reranker: Reranker | None = None,
     ) -> None:
         """初始化知识库机器人。
 
@@ -586,10 +931,38 @@ class KnowledgeBot:
             subscriptions_path: 订阅持久化文件路径；为 ``None`` 时仅存内存。
             permission_manager: 自定义权限管理器；缺省新建
                 ``PermissionManager()``（默认 READ）。
+            history_path: 搜索历史文件路径；缺省为
+                ``~/.knowledge_bot_history.jsonl``。
+            synonyms_path: 同义词文件路径；缺省自动在条目目录上级查找
+                ``synonyms.json``。
+            page_size: 搜索结果每页条数，``/next`` 翻页用。
+            reranker: 搜索重排器（如 ``LLMReranker`` / ``LocalReranker``）；
+                缺省不重排，按规则加权序返回。
+
+        Raises:
+            ValueError: ``page_size`` 小于 1。
         """
-        self.search_engine = KnowledgeSearchEngine(articles_dir)
+        if page_size < 1:
+            raise ValueError("page_size 必须为正整数")
+        self.search_engine = KnowledgeSearchEngine(
+            articles_dir, synonyms_path=synonyms_path
+        )
         self.subscription_manager = SubscriptionManager(subscriptions_path)
         self.permission_manager = permission_manager or PermissionManager()
+        self.history = SearchHistory(history_path)
+        self._page_size = page_size
+        self._reranker = reranker
+        self._search_state: dict[str, dict] = {}
+
+    def record_click(self, user_id: str, article_id: str, query: str = "") -> None:
+        """记录用户对搜索结果的点击（供平台回调调用）。
+
+        Args:
+            user_id: 用户标识。
+            article_id: 被点击的知识条目 id。
+            query: 来源查询串（可选）。
+        """
+        self.history.record_click(user_id, article_id, query=query)
 
     def handle_message(self, user_id: str, text: str) -> str:
         """处理一条用户消息并返回回复文本（统一入口）。
@@ -624,6 +997,8 @@ class KnowledgeBot:
             return self._handle_today(user_id, params)
         if intent is Intent.BROWSE_TOP:
             return self._handle_top(user_id, params)
+        if intent is Intent.NEXT:
+            return self._handle_next(user_id, params)
         if intent is Intent.SUBSCRIBE:
             return self._handle_subscribe(user_id, params)
         if intent is Intent.UNSUBSCRIBE:
@@ -635,44 +1010,119 @@ class KnowledgeBot:
         )
 
     def _handle_search(self, user_id: str, params: str) -> str:
-        """处理搜索请求。
+        """处理搜索请求（第一页），并记录查询历史。
 
         支持过滤键：``tag:标签``、``after:YYYY-MM-DD``、``before:YYYY-MM-DD``，
-        其余文本作为关键词。
+        其余文本作为关键词。搜索条件按用户记录，供 ``/next`` 翻页。
 
         Args:
-            user_id: 用户标识（用于日志追踪）。
+            user_id: 用户标识。
             params: 意图识别产出的参数字符串。
 
         Returns:
-            搜索结果列表文本；无结果或参数非法时返回对应提示。
+            第一页结果文本；无结果或参数非法时返回对应提示。
         """
         logger.debug("用户 %s 搜索: %r", user_id, params)
-        tags: list[str] = []
-        date_from: date | None = None
-        date_to: date | None = None
-        for match in _FILTER_TOKEN_RE.finditer(params):
-            key, value = match.group(1).lower(), match.group(2)
-            if key == "tag":
-                tags.append(value)
-            else:
-                try:
-                    parsed = date.fromisoformat(value)
-                except ValueError:
-                    return f"日期「{value}」格式不对，应为 YYYY-MM-DD。"
-                if key == "after":
-                    date_from = parsed
-                else:
-                    date_to = parsed
-        keyword = _FILTER_TOKEN_RE.sub(" ", params).strip()
+        try:
+            keyword, tags, date_from, date_to = _parse_search_params(params)
+        except ValueError as exc:
+            return str(exc)
+        page, has_more, total = self._search_page(
+            keyword, tags, date_from, date_to, offset=0
+        )
+        self._search_state[user_id] = {
+            "keyword": keyword,
+            "tags": tags,
+            "date_from": date_from,
+            "date_to": date_to,
+            "offset": 0,
+        }
+        self.history.record_query(user_id, query=params, results=total)
+        return self._render_page(page, keyword, has_more)
+
+    def _handle_next(self, user_id: str, params: str) -> str:
+        """处理翻页请求，沿用用户上次的搜索条件。
+
+        Args:
+            user_id: 用户标识。
+            params: 意图识别产出的参数字符串（当前未使用）。
+
+        Returns:
+            下一页结果文本；无搜索记录或已翻完时返回对应提示。
+        """
+        logger.debug("用户 %s 翻页: %r", user_id, params)
+        state = self._search_state.get(user_id)
+        if state is None:
+            return "还没有搜索记录，请先搜索：/search <关键词>。"
+        offset = state["offset"] + self._page_size
+        page, has_more, _total = self._search_page(
+            state["keyword"],
+            state["tags"],
+            state["date_from"],
+            state["date_to"],
+            offset=offset,
+        )
+        if not page:
+            return "没有更多结果了。"
+        state["offset"] = offset
+        return self._render_page(page, state["keyword"], has_more)
+
+    def _search_page(
+        self,
+        keyword: str,
+        tags: list[str],
+        date_from: date | None,
+        date_to: date | None,
+        offset: int,
+    ) -> tuple[list[dict], bool, int]:
+        """按过滤条件取一页搜索结果。
+
+        Args:
+            keyword: 关键词（已含同义词扩展前的原文）。
+            tags: 标签列表。
+            date_from: 起始日期。
+            date_to: 结束日期。
+            offset: 页起始偏移（条数）。
+
+        Returns:
+            ``(page, has_more, total)``：本页条目、是否还有下一页、命中总数。
+        """
         results = self.search_engine.search(
             keyword=keyword,
             tags=tags,
             date_from=date_from,
             date_to=date_to,
-            limit=5,
+            limit=None,
         )
-        return format_search_results(results, query=keyword)
+        if self._reranker is not None and keyword and results:
+            candidates = results[:RERANK_CANDIDATES]
+            try:
+                reranked = self._reranker.rerank(keyword, candidates)
+            except (RuntimeError, ValueError, OSError) as exc:
+                # 重排是增强能力，失败（LLM 报错 / 模型缺失 / 输出异常）
+                # 回退规则排序，不阻断搜索。LLMError 继承自 RuntimeError。
+                logger.warning("重排失败，回退规则排序: %s", exc)
+            else:
+                results = reranked + results[RERANK_CANDIDATES:]
+        page = results[offset : offset + self._page_size]
+        return page, len(results) > offset + self._page_size, len(results)
+
+    @staticmethod
+    def _render_page(page: list[dict], keyword: str, has_more: bool) -> str:
+        """渲染一页结果并附带翻页提示。
+
+        Args:
+            page: 本页知识条目。
+            keyword: 回显用查询词。
+            has_more: 是否还有下一页。
+
+        Returns:
+            渲染后的多行文本。
+        """
+        text = format_search_results(page, query=keyword)
+        if has_more:
+            text += "\n发送 /next 查看更多。"
+        return text
 
     def _handle_today(self, user_id: str, params: str) -> str:
         """处理今日简报请求，返回当天采集的知识条目。
@@ -749,6 +1199,7 @@ class KnowledgeBot:
             " — 搜索知识条目\n"
             "/today — 查看今日简报\n"
             "/top [N] — 查看热门条目（默认 5 条）\n"
+            "/next — 查看下一页搜索结果\n"
             "/subscribe <主题> — 订阅主题（需要 WRITE 权限）\n"
             "/unsubscribe <主题> — 退订主题\n"
             "/help — 显示本帮助\n"
