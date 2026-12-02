@@ -35,18 +35,10 @@
 ## 2. 快速开始
 
 ```bash
-# 1. 克隆仓库
-git clone https://github.com/shushuhui/ai-knowledge-base.git
-cd ai-knowledge-base/v4-production
-
-# 2. 配置密钥
-cp .env.example .env
-# 编辑 .env：Telegram / 飞书 / LLM 密钥（清单见 v4-production/AGENTS.md §8）
-
-# 3. 跑起来
-docker compose up --build
-# 构建镜像并试跑一次日报推送（镜像 CMD = daily_digest.py），
-# Telegram 收到日报即成功
+git clone https://github.com/YOUR_USERNAME/ai-knowledge-base.git
+cd ai-knowledge-base
+cp .env.example .env   # 编辑 .env 填入 API Key
+docker compose up -d
 ```
 
 定时调度、大陆地域代理出海、镜像回滚见 [`v4-production/DEPLOY.md`](v4-production/DEPLOY.md)。
