@@ -1,0 +1,14 @@
+# 密钥与运行态永不进镜像
+.env
+.git
+.github
+logs/
+exports/
+__pycache__/
+*.pyc
+openclaw/
+tests/
+scripts/
+workflows/
+patterns/
+hooks/

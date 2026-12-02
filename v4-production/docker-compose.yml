@@ -1,0 +1,21 @@
+# 部署用 compose:镜像带版本 tag,日志轮转 10m×3。
+# 一次性批处理(daily_digest),不常驻;调度由外部 cron 触发:
+#   docker compose run --rm digest python daily_digest.py [--date YYYY-MM-DD]
+services:
+  digest:
+    image: ai-knowledge-base:${IMAGE_TAG:-latest}
+    build:
+      context: .
+    container_name: ai-knowledge-base
+    env_file: .env
+    environment:
+      - TZ=Asia/Shanghai
+    volumes:
+      - ./knowledge:/app/knowledge
+      - ./logs:/app/logs
+    restart: "no"
+    logging:
+      driver: json-file
+      options:
+        max-size: "10m"
+        max-file: "3"
