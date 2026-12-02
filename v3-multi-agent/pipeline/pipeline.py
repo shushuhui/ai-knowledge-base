@@ -45,6 +45,7 @@ from model_client import (  # noqa: E402
     tracker,
 )
 
+from spam_filter import detect_spam  # noqa: E402
 from src.schema.validate import (  # noqa: E402
     SchemaValidationError,
     validate_article,
@@ -1111,6 +1112,11 @@ def _organize(
         if article_id in seen:
             logger.info("跳过重复条目：%s", article_id)
             continue
+        spam_reason = detect_spam(article)
+        if spam_reason:
+            article["status"] = "discarded"
+            article["discard_reason"] = spam_reason
+            logger.info("spam 拦截：%s（%s）", article_id, spam_reason)
         try:
             validate_article(article)
         except SchemaValidationError as exc:
