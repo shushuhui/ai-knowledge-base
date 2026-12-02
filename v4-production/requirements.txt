@@ -1,0 +1,6 @@
+# 运行时依赖，与 Dockerfile 配套（pip install -r requirements.txt）。
+# 版本锁定为本机 .venv 实测跑通的组合，升级时先改这里再重建镜像，
+# 禁止在 Dockerfile 里内联裸包名（无版本号 = 构建不可复现）。
+aiohttp==3.14.5
+python-dotenv==1.2.4
+tenacity==9.2.1
