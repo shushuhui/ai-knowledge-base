@@ -10,12 +10,13 @@
     "open-source",
     "tooling"
   ],
-  "status": "analyzed",
+  "status": "discarded",
   "source_item_id": "1478347374",
   "collected_at": "2026-12-02T13:13:31+08:00",
   "analyzed_at": "2026-12-02T13:14:56+08:00",
   "model": "deepseek-flash",
   "prompt_version": "pipeline-v1",
   "author": "vistagrove86",
-  "score": 197
+  "score": 197,
+  "discard_reason": "spam: 软件下载 SEO 引流（Download Free 堆砌）"
 }

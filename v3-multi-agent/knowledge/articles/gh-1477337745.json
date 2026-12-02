@@ -11,12 +11,13 @@
     "open-source",
     "inference"
   ],
-  "status": "analyzed",
+  "status": "discarded",
   "source_item_id": "1477337745",
   "collected_at": "2026-12-02T13:13:31+08:00",
   "analyzed_at": "2026-12-02T13:14:53+08:00",
   "model": "deepseek-flash",
   "prompt_version": "pipeline-v1",
   "author": "Jeffereyn163",
-  "score": 208
+  "score": 208,
+  "discard_reason": "spam: 软件下载 SEO 引流"
 }
