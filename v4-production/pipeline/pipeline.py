@@ -36,7 +36,9 @@ for _search_path in (_SCRIPT_DIR, _REPO_ROOT):
     if str(_search_path) not in sys.path:
         sys.path.insert(0, str(_search_path))
 
-from model_client import (
+from spam_filter import detect_spam
+
+from pipeline.model_client import (
     LLMConfigurationError,
     LLMError,
     LLMProvider,
@@ -44,8 +46,6 @@ from model_client import (
     create_provider,
     tracker,
 )
-from spam_filter import detect_spam
-
 from src.schema.validate import (
     SchemaValidationError,
     validate_article,
@@ -73,6 +73,8 @@ _DEFAULT_TEMPERATURE = 0.2
 _DEFAULT_MAX_RETRIES = 3
 # MiMo 等推理模型先产出 reasoning_content 再写正文，上限需给推理留余量。
 _ANALYSIS_MAX_TOKENS = 4000
+# 分析结果解析/校验失败后，带纠正提示重新生成的额外次数。
+_ANALYSIS_REPAIR_ATTEMPTS = 2
 _HTTP_TIMEOUT_SECONDS = 30.0
 _PROMPT_VERSION = "pipeline-v1"
 _USER_AGENT = "ai-knowledge-base-pipeline/0.1"
@@ -867,7 +869,11 @@ def _normalize_quality_score(value: Any) -> int:
 
 
 def _parse_analysis_response(raw: str) -> Mapping[str, Any]:
-    """从 LLM 响应中提取 JSON 对象。
+    """从 LLM 响应中提取第一个可解析的 JSON 对象。
+
+    允许响应带有 Markdown 代码块或前后说明文字：从每个 ``{`` 起用
+    ``raw_decode`` 尝试解析，忽略尾部多余文本。语法错误抛出
+    :class:`PipelineError`，交由上层带纠正提示重试。
 
     Args:
         raw: LLM 返回文本。
@@ -876,23 +882,28 @@ def _parse_analysis_response(raw: str) -> Mapping[str, Any]:
         解析后的 JSON 对象。
 
     Raises:
-        PipelineError: 未找到 JSON 或解析失败。
+        PipelineError: 未找到 JSON 对象或全部候选解析失败。
     """
     text = raw.strip()
     if text.startswith("```"):
         text = re.sub(r"^```(?:json)?\s*", "", text, flags=re.IGNORECASE)
         text = re.sub(r"\s*```$", "", text)
+    decoder = json.JSONDecoder()
     start = text.find("{")
-    end = text.rfind("}")
-    if start < 0 or end <= start:
+    if start < 0:
         raise PipelineError("LLM 响应中没有 JSON 对象")
-    try:
-        data = json.loads(text[start : end + 1])
-    except json.JSONDecodeError as exc:
-        raise PipelineError(f"LLM 响应 JSON 解析失败: {exc}") from exc
-    if not isinstance(data, dict):
+    last_error: json.JSONDecodeError | None = None
+    while start >= 0:
+        try:
+            data, _ = decoder.raw_decode(text, start)
+        except json.JSONDecodeError as exc:
+            last_error = exc
+            start = text.find("{", start + 1)
+            continue
+        if isinstance(data, dict):
+            return data
         raise PipelineError("LLM 响应 JSON 不是对象")
-    return data
+    raise PipelineError(f"LLM 响应 JSON 解析失败: {last_error}")
 
 
 def _compose_content(data: Mapping[str, Any], quality_score: int) -> str:
@@ -972,6 +983,98 @@ def _build_analysis_messages(
     ]
 
 
+def _build_repair_message(error: str) -> dict[str, str]:
+    """构造要求重新输出合法 JSON 的纠正提示。
+
+    Args:
+        error: 上一次解析或校验失败的原因。
+
+    Returns:
+        追加到对话末尾的 user 消息。
+    """
+    return {
+        "role": "user",
+        "content": (
+            f"你上一次的输出无法使用（错误：{error}）。请重新输出分析结果："
+            "只输出一个合法 JSON 对象，不要代码块与说明文字；"
+            "字符串内的双引号必须转义，不要尾逗号，数字不要加引号。"
+        ),
+    }
+
+
+def _analyze_one(
+    item: CollectedItem,
+    provider: LLMProvider,
+    vocabulary: set[str],
+    settings: PipelineSettings,
+) -> AnalyzedItem | None:
+    """分析单条内容，解析或校验失败时带纠正提示重试。
+
+    每次重试会把上一次的模型输出与错误原因一并回传，要求重新生成；
+    最多重试 :data:`_ANALYSIS_REPAIR_ATTEMPTS` 次。
+
+    Args:
+        item: 采集条目。
+        provider: LLM 提供商。
+        vocabulary: 受控标签词表。
+        settings: 运行配置。
+
+    Returns:
+        分析成功的条目；LLM 调用失败或重试耗尽时返回 ``None``。
+    """
+    messages = _build_analysis_messages(item, vocabulary)
+    for attempt in range(_ANALYSIS_REPAIR_ATTEMPTS + 1):
+        try:
+            response = chat_with_retry(
+                provider,
+                messages,
+                temperature=settings.temperature,
+                max_tokens=_ANALYSIS_MAX_TOKENS,
+                max_retries=settings.max_retries,
+            )
+        except LLMError as exc:
+            logger.error("分析失败，跳过 %s：%s", item.source_url, exc)
+            return None
+        try:
+            data = _parse_analysis_response(response.content)
+            summary = _normalize_summary(data.get("summary"))
+            quality_score = _normalize_quality_score(
+                data.get("quality_score", data.get("score"))
+            )
+            tag_text = " ".join(
+                [item.title, item.description, json.dumps(item.raw, ensure_ascii=False)]
+            )
+            tags = _normalize_tags(data.get("tags"), tag_text, vocabulary)
+            content = _compose_content(data, quality_score)
+        except PipelineError as exc:
+            if attempt < _ANALYSIS_REPAIR_ATTEMPTS:
+                logger.warning(
+                    "分析结果非法（%s），%s 第 %d/%d 次纠正重试",
+                    exc,
+                    item.source_url,
+                    attempt + 1,
+                    _ANALYSIS_REPAIR_ATTEMPTS,
+                )
+                messages = [
+                    *messages,
+                    {"role": "assistant", "content": response.content},
+                    _build_repair_message(str(exc)),
+                ]
+                continue
+            logger.error("分析结果非法，跳过 %s：%s", item.source_url, exc)
+            return None
+        return AnalyzedItem(
+            item=item,
+            summary=summary,
+            content=content,
+            tags=tuple(tags),
+            quality_score=quality_score,
+            model=response.model,
+            analyzed_at=_now_iso(),
+        )
+    return None
+
+
 def _analyze_items(
     items: Sequence[CollectedItem],
     provider: LLMProvider,
@@ -992,43 +1095,9 @@ def _analyze_items(
     analyzed: list[AnalyzedItem] = []
     for index, item in enumerate(items, start=1):
         logger.info("分析 %d/%d：%s", index, len(items), item.title)
-        messages = _build_analysis_messages(item, vocabulary)
-        try:
-            response = chat_with_retry(
-                provider,
-                messages,
-                temperature=settings.temperature,
-                max_tokens=_ANALYSIS_MAX_TOKENS,
-                max_retries=settings.max_retries,
-            )
-        except LLMError as exc:
-            logger.error("分析失败，跳过 %s：%s", item.source_url, exc)
-            continue
-        try:
-            data = _parse_analysis_response(response.content)
-            summary = _normalize_summary(data.get("summary"))
-            quality_score = _normalize_quality_score(
-                data.get("quality_score", data.get("score"))
-            )
-            tag_text = " ".join(
-                [item.title, item.description, json.dumps(item.raw, ensure_ascii=False)]
-            )
-            tags = _normalize_tags(data.get("tags"), tag_text, vocabulary)
-            content = _compose_content(data, quality_score)
-        except PipelineError as exc:
-            logger.error("分析结果非法，跳过 %s：%s", item.source_url, exc)
-            continue
-        analyzed.append(
-            AnalyzedItem(
-                item=item,
-                summary=summary,
-                content=content,
-                tags=tuple(tags),
-                quality_score=quality_score,
-                model=response.model,
-                analyzed_at=_now_iso(),
-            )
-        )
+        result = _analyze_one(item, provider, vocabulary, settings)
+        if result is not None:
+            analyzed.append(result)
     logger.info("分析完成：%d/%d 条成功", len(analyzed), len(items))
     return analyzed
 
