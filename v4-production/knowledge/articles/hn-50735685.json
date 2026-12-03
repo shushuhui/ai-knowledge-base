@@ -1,0 +1,22 @@
+{
+  "id": "hn-50735685",
+  "title": "Tor adopts Agent guidelines for LLM assisted contribution",
+  "source": "hacker_news",
+  "source_url": "https://gitlab.torproject.org/tpo/core/tor/-/blob/main/doc/HACKING/AgentPlanningWorkflow.md",
+  "summary": "Tor 项目在其代码仓库中引入 Agent 规划工作流文档，为 LLM 辅助的代码贡献制定规范，标志着隐私软件项目开始正式接纳 AI 参与开发流程。",
+  "content": "## 概述\n该内容指向 Tor 项目 core/tor 仓库中的 `doc/HACKING/AgentPlanningWorkflow.md` 文件，标题表明 Tor 项目针对 LLM 辅助贡献采用了 Agent 相关指南。它属于开发者流程文档（HACKING 目录），旨在为 AI 编码代理参与 Tor 项目开发提供规划与协作规范。需注意，所提供信息仅包含标题、链接与 Hacker News 元数据，正文细节未给出，因此无法确认指南的具体条款。\n\n## 技术亮点\n- **Agent 辅助开发流程制度化**：将 LLM 编码代理的贡献纳入正式 HACKING 文档，说明大型隐私基础设施项目开始为 agent 参与设定边界与工作流，这与业界 coding agent 流程化趋势一致。\n- **规划工作流（Planning Workflow）导向**：文件名强调 AgentPlanningWorkflow，暗示对 agent 的规划阶段、任务拆分或提交流程提出要求，而非仅给出简单提示词模板。\n- **隐私敏感项目的工程治理案例**：Tor 作为安全敏感代码库，其对 LLM 贡献的态度对其他开源项目具有参考意义。\n\n## 质量评分与理由\n当前材料仅为文档链接与元数据（热度 2、0 条评论），缺少文档正文、实践效果与社区讨论，无法验证实际内容深度，故评分偏低。若补充文档全文与实际采用效果，评价可提升。\n\n## 质量评分\n\n3/10 — 仅有标题与指向 GitLab 文档的链接，热度 2、评论 0，缺少文档正文与实施细节，信息量有限。",
+  "tags": [
+    "agent",
+    "coding-agent",
+    "open-source",
+    "tooling"
+  ],
+  "status": "analyzed",
+  "source_item_id": "50735685",
+  "collected_at": "2026-12-03T12:00:35+08:00",
+  "analyzed_at": "2026-12-03T12:09:59+08:00",
+  "model": "mimo-v2.6-pro",
+  "prompt_version": "pipeline-v1",
+  "author": "rustyhancock",
+  "score": 2
+}

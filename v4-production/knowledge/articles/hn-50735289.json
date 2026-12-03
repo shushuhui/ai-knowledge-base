@@ -1,0 +1,22 @@
+{
+  "id": "hn-50735289",
+  "title": "Show HN: Sample-incident-response-agent, open-source AI agent from AWS CIRT",
+  "source": "hacker_news",
+  "source_url": "https://github.com/aws-samples/sample-incident-response-agent",
+  "summary": "AWS CIRT 在 GitHub 开源了示例事件响应 AI 代理（sample-incident-response-agent），用于安全事件响应场景，可通过 Show HN 与 GitHub 仓库",
+  "content": "## 概述\n该项目为 AWS 网络事件响应团队（CIRT）发布的开源示例 AI 代理，定位是辅助安全事件响应流程。从 Hacker News 的 Show HN 提交来看，主要内容是指向 GitHub 仓库（aws-samples/sample-incident-response-agent）的链接，正文未附带架构说明、实验结果或使用细节，评论数为 0，热度仅 2 分，社区反馈尚未形成。\n\n## 技术亮点\n1. **来源可信**：出自 AWS 官方 aws-samples 组织，代表一线云安全响应团队的实践思路，而非个人玩具项目。\n2. **场景聚焦**：面向事件响应（incident response）这一明确的安全运维场景，属于把 agent 落地到工具化、自动化工作流的典型案例。\n3. **开源可审计**：代码公开托管于 GitHub，便于安全从业者审查其行为边界与集成方式。\n\n## 质量评分与理由\n现有材料仅为标题、链接与基础元数据，缺少架构、能力边界、基准测试与实际效果的可验证信息，无法评估其技术深度与实用性；但项目来源权威、主题明确，仍有一定参考价值，故给出中等偏下评分。\n\n## 质量评分\n\n5/10 — 项目来自 AWS CIRT 官方且开源可信，但给出的内容仅为链接与元数据，缺少技术细节、评测数据与社区讨论。",
+  "tags": [
+    "agent",
+    "open-source",
+    "safety",
+    "tooling"
+  ],
+  "status": "analyzed",
+  "source_item_id": "50735289",
+  "collected_at": "2026-12-03T12:00:35+08:00",
+  "analyzed_at": "2026-12-03T12:09:46+08:00",
+  "model": "mimo-v2.6-pro",
+  "prompt_version": "pipeline-v1",
+  "author": "dozercat",
+  "score": 2
+}

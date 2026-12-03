@@ -1,0 +1,20 @@
+{
+  "id": "hn-50735274",
+  "title": "How we secure Figma's multiplayer agent platform",
+  "source": "hacker_news",
+  "source_url": "https://www.figma.com/blog/how-we-secure-figmas-multiplayer-agent-platform/",
+  "summary": "Figma 工程博客文章标题指向其多人协作（multiplayer）agent 平台的安全实践，但当前仅有标题与 Hacker News 元数据，无正文内容可供验证具体技术方案。",
+  "content": "## 概述\n\n本文来源为 Hacker News（作者 paulproteus），标题为《How we secure Figma's multiplayer agent platform》，指向 Figma 官方博客上一篇介绍其多人协作 agent 平台安全实践的文章。需要强调的是，当前可获得的信息仅包括标题、链接与热度元数据（20 分、1 条评论），并未包含文章正文，因此以下分析严格限定在标题所揭示的主题范围内，不对具体安全机制做任何推测性描述。\n\n## 技术亮点（基于标题可推知的主题范围）\n\n1. **多人协作 agent 平台的安全问题域**：标题中的 \"multiplayer\" 与 \"agent\" 组合表明，该平台涉及多个用户与 AI agent 在同一协作环境中并行操作，这类场景下的安全设计通常需要处理权限隔离、会话一致性与操作归属等议题——但文中具体方案未经正文验证。\n2. **生产级平台的安全实践分享**：来自 Figma 官方博客（figma.com/blog），通常意味着由内部工程团队撰写、面向实际生产系统的工程实践总结，可信度来源明确。\n3. **内容可获取性不足**：未提供正文、架构图或代码，无法评估其是否包含可复现的方法、数据或基准结果。\n\n## 质量评分与理由\n\n**6/10**。选题切中 agent 安全这一热点且来源为一手工程博客，具有潜在价值；但当前分析材料缺少正文，无法验证技术深度、细节完整性与可复现性，热度（20 分、1 条评论）也显示社区讨论有限。",
+  "tags": [
+    "agent",
+    "safety"
+  ],
+  "status": "analyzed",
+  "source_item_id": "50735274",
+  "collected_at": "2026-12-03T12:00:35+08:00",
+  "analyzed_at": "2026-12-03T12:07:19+08:00",
+  "model": "mimo-v2.6-pro",
+  "prompt_version": "pipeline-v1",
+  "author": "paulproteus",
+  "score": 20
+}

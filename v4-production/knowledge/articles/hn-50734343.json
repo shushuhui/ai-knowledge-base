@@ -1,0 +1,20 @@
+{
+  "id": "hn-50734343",
+  "title": "Agent Enabled Marketplace",
+  "source": "hacker_news",
+  "source_url": "https://artificialbanking.app/",
+  "summary": "Hacker News 上的“Agent Enabled Marketplace”条目，指向 artificialbanking.app 站点，热度仅 2 分、0 评论，未提供任何技术细节或功能说明，",
+  "content": "## 概述\n\n该条目来自 Hacker News，标题为 **Agent Enabled Marketplace**，由用户 momoexpress 提交，指向站点 https://artificialbanking.app/。条目附带的简介仅包含原文链接、评论区链接、2 分热度和 0 条评论，未提供任何技术说明、架构描述、功能列表或背景资料。\n\n## 技术亮点（基于现有信息的观察）\n\n1. **产品定位线索**：标题“Agent Enabled Marketplace”表明该项目与 agent（智能体）驱动的市场/交易平台相关，但从给出的材料中无法确认其具体能力、实现方式或使用的大模型。\n2. **技术细节缺失**：内容中没有提及任何模型、框架、推理方式、API 设计、数据集或评测指标，因此无法对其技术路线做任何有依据的判断。\n3. **社区关注度低**：该条目当前仅获得 2 分、0 条评论，说明在提交时社区反响有限，未产生可供分析的讨论内容。\n\n## 质量评分与理由\n\n**质量评分：2/10**\n\n**理由**：给定材料除标题与链接外几乎不含任何可分析的技术信息，既无实现细节也无用户反馈，无法完成实质性技术评估；同时极低的热度（2 分、0 评论）也表明缺乏社区验证。本分析仅基于已有信息，未对该站点实际功能做任何推测。",
+  "tags": [
+    "agent",
+    "tooling"
+  ],
+  "status": "analyzed",
+  "source_item_id": "50734343",
+  "collected_at": "2026-12-03T12:00:35+08:00",
+  "analyzed_at": "2026-12-03T12:09:14+08:00",
+  "model": "mimo-v2.6-pro",
+  "prompt_version": "pipeline-v1",
+  "author": "momoexpress",
+  "score": 2
+}

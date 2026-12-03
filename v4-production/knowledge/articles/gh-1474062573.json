@@ -1,0 +1,23 @@
+{
+  "id": "gh-1474062573",
+  "title": "jaronhonda387-design/coregold-usdt-vcc-google-workspace-mcp-cli-agent-billing-guide — On November 26, 2026, Google mandated that AI agents connecting to Google Workspace use official MCP servers or the Workspace CLI while introducing usage dashboards and upcoming Scaled tier billing—here is how developers configure clean, capped payment rails for Google Cloud and agent workflows.",
+  "source": "github_trending",
+  "source_url": "https://github.com/jaronhonda387-design/coregold-usdt-vcc-google-workspace-mcp-cli-agent-billing-guide",
+  "summary": "该仓库声称介绍2026年11月Google强制AI智能体使用官方MCP服务器或Workspace CLI后，开发者如何为Google Cloud及智能体工作流配置限额支付通道，但标题堆砌无关关键词，信",
+  "content": "## 概述\n\n该内容来源于 GitHub Trending，标题为 `jaronhonda387-design/coregold-usdt-vcc-google-workspace-mcp-cli-agent-billing-guide`。其宣称 Google 于 2026 年 11 月 26 日要求连接 Google Workspace 的 AI 智能体必须使用官方 MCP 服务器或 Workspace CLI，并引入用量仪表盘与 Scaled 层级计费；据此指导开发者配置带额度上限的支付通道。\n\n## 技术亮点（基于描述推断）\n\n- **MCP 与 CLI 接入合规**：涉及 MCP 协议与 Google Workspace CLI 的官方接入路径，属于智能体工具集成方向。\n- **用量与计费治理**：提及用量仪表盘和分层计费，关注智能体工作流的成本控制与限额。\n- **支付通道配置**：声称提供 Google Cloud 与智能体流程的限额支付方案。\n\n## 质量评分与理由\n\n**评分：2/10**\n\n该仓库标题严重堆砌无关关键词（coregold、usdt、vcc 等），topics（apple、coregold、ustd）与内容高度不匹配，呈现出典型的 SEO 引流/垃圾仓库特征；所述日期（2026 年 11 月 26 日）为未来事件，无法核实；简介与标题完全重复，未提供任何技术细节、代码说明或数据支撑，可信度与技术价值均较低。",
+  "tags": [
+    "agent",
+    "mcp",
+    "tooling",
+    "orchestration"
+  ],
+  "status": "discarded",
+  "source_item_id": "1474062573",
+  "collected_at": "2026-12-03T12:00:35+08:00",
+  "analyzed_at": "2026-12-03T12:06:36+08:00",
+  "model": "mimo-v2.6-pro",
+  "prompt_version": "pipeline-v1",
+  "author": "jaronhonda387-design",
+  "score": 71,
+  "discard_reason": "spam: 灰产/推广关键词（coregold）"
+}

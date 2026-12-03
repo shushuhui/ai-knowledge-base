@@ -1,0 +1,20 @@
+{
+  "id": "hn-50732639",
+  "title": "Show HN: Agent debugger – easy way to review (and compare) agent logs",
+  "source": "hacker_news",
+  "source_url": "https://agentdebugger.sh/",
+  "summary": "Agent debugger 是一款可视化审查与对比 agent 日志的工具，解决 agent 行为不符预期时难以排查日志的痛点，无需登录，提供样例日志与对比功能，作者征求实际用例反馈。",
+  "content": "## 概述\nAgent debugger（agentdebugger.sh）是作者 shahbazac 在 HN 发布的工具，起因是自己构建的 agent 行为不符合预期，而逐条审查日志非常痛苦。该工具专注于 agent 日志的可视化审查与对比，无需注册登录即可使用，并提供样例日志与样例对比演示，作者正在收集真实使用场景的反馈。\n\n## 技术亮点\n- **日志审查与对比能力**：核心价值在于降低 agent 执行日志的排查成本，支持单次日志审查与不同运行结果之间的对比，便于定位行为差异来源。\n- **零门槛使用**：无需登录、提供可直接体验的样例数据，符合 HN Show 的轻量自助验证模式，便于快速评估适用性。\n- **聚焦真实痛点**：问题源自作者自身开发 agent 时的实际困扰，并已获得他人正向反馈，需求背景清晰。\n\n## 质量评分与理由\n当前内容仅有 HN 发布帖的自述介绍（热度 2，0 条评论），缺少技术架构、实现细节、性能数据或用户验证信息，功能描述较为概括，因此评分偏低。\n\n## 质量评分\n\n3/10 — 仅有发布帖自述，无技术架构、实现细节或第三方评论验证，信息量有限。",
+  "tags": [
+    "agent",
+    "tooling"
+  ],
+  "status": "analyzed",
+  "source_item_id": "50732639",
+  "collected_at": "2026-12-03T12:00:35+08:00",
+  "analyzed_at": "2026-12-03T12:08:59+08:00",
+  "model": "mimo-v2.6-pro",
+  "prompt_version": "pipeline-v1",
+  "author": "shahbazac",
+  "score": 2
+}

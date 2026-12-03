@@ -1,0 +1,23 @@
+{
+  "id": "gh-1474681810",
+  "title": "dualverse-ai/pocketrl — Train LLMs with RLVR cheaply: 7B RL on one RTX 5090, 27B on four.",
+  "source": "github_trending",
+  "source_url": "https://github.com/dualverse-ai/pocketrl",
+  "summary": "pocketrl 是一个低成本 RLVR 训练框架，可在单张 RTX 5090 上对 7B 模型做强化学习训练，四卡训练 27B 模型，主打显存高效与推理能力提升。",
+  "content": "## 概述\npocketrl（dualverse-ai）是一个面向大语言模型的 RLVR（可验证奖励强化学习）训练工具，核心目标是降低 RL 训练门槛：单张 RTX 5090 即可完成 7B 模型的强化学习训练，四张卡可扩展到 27B 模型。项目以 Python 与 PyTorch 实现，围绕 GRPO 算法构建训练流程，并以 Qwen 等模型为典型用例，面向数学等可验证任务提升推理能力。\n\n## 技术亮点\n1. **低成本与显存高效**：在单消费级 GPU 上实现 7B 规模的 RL 训练，明显低于通常需要多卡集群的 RL 训练成本，适合个人研究者与小团队。\n2. **GRPO 算法支持**：基于 GRPO 这一无需价值网络的策略优化方法，减少训练开销，契合可验证奖励场景（如数学解题）。\n3. **可扩展到 27B**：通过多卡扩展支持更大模型，说明其显存优化与分布式训练设计具备一定工程完成度。\n\n## 质量评分与理由\n项目出现在 GitHub Trending（热度 109），主题标签明确（fine-tuning、grpo、reinforcement-learning、memory-efficient 等），定位清晰且与当前 RLVR 热点高度契合。但提供的信息仅为简介与标签，缺少基准对比、训练曲线、显存占用实测等量化结果，因此评分 7/10。",
+  "tags": [
+    "framework",
+    "fine-tuning",
+    "reasoning",
+    "llm",
+    "training"
+  ],
+  "status": "analyzed",
+  "source_item_id": "1474681810",
+  "collected_at": "2026-12-03T12:00:35+08:00",
+  "analyzed_at": "2026-12-03T12:03:59+08:00",
+  "model": "mimo-v2.6-pro",
+  "prompt_version": "pipeline-v1",
+  "author": "dualverse-ai",
+  "score": 109
+}

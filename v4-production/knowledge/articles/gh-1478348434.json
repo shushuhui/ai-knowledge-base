@@ -1,0 +1,23 @@
+{
+  "id": "gh-1478348434",
+  "title": "sawmatrix/ultimate-vocal-remover-uvr5-local-ai — Ultimate Vocal Remover UVR5, Ultimate Vocal Remover UVR5 Download Free Windows x64, Ultimate Vocal Remover UVR5 Pro Portable Studio Setup, Ultimate Vocal Remover Uvr5 Local AI",
+  "source": "github_trending",
+  "source_url": "https://github.com/sawmatrix/ultimate-vocal-remover-uvr5-local-ai",
+  "summary": "该仓库为 UVR5 人声分离工具的本地 AI 版本，基于 Python，主打 Windows x64 免费下载与便携式使用，但简介仅为关键词堆砌，缺少技术细节与模型说明。",
+  "content": "## 概述\n该仓库（sawmatrix/ultimate-vocal-remover-uvr5-local-ai）源自 GitHub Trending，热度为 70，使用 Python 编写，围绕 Ultimate Vocal Remover UVR5 人声/伴奏分离工具，提供 Windows x64 免费下载、便携版（Portable）与本地 AI 运行能力。标题与简介内容高度重复，均由关键词组成（如 Download Free、Pro Portable Studio Setup），更像是 SEO 优化式的项目页，而非规范的技术文档。\n\n## 技术亮点\n1. **本地推理**：强调 Local AI，推测音频分离模型在本地运行，避免云端依赖，适合隐私与离线场景。\n2. **便携部署**：提供 Windows x64 便携版，降低安装门槛，适配工作室使用场景。\n3. **开源 Python 实现**：以 Python 为主语言，便于社区二次开发与模型扩展。\n\n## 质量评分与理由\n**评分：4/10**。仓库描述完全由搜索关键词堆砌构成，缺少模型架构、训练/推理方式、依赖环境、许可证及使用说明等关键信息；Topics 也以营销词为主（free、pro、ultimate），无法判断是否为 UVR5 原项目的镜像或衍生版本，技术可信度与可验证性不足。仅凭 Python 语言与主题信息，无法评估实际功能完整性。",
+  "tags": [
+    "open-source",
+    "tooling",
+    "inference",
+    "multimodal"
+  ],
+  "status": "discarded",
+  "source_item_id": "1478348434",
+  "collected_at": "2026-12-03T12:00:35+08:00",
+  "analyzed_at": "2026-12-03T12:06:49+08:00",
+  "model": "mimo-v2.6-pro",
+  "prompt_version": "pipeline-v1",
+  "author": "sawmatrix",
+  "score": 70,
+  "discard_reason": "spam: 软件下载 SEO 堆砌（Download Free）"
+}

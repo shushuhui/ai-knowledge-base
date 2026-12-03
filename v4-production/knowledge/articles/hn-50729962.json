@@ -1,0 +1,22 @@
+{
+  "id": "hn-50729962",
+  "title": "Show HN: 200-line local Python harness to audit AI agent sandbox leaks",
+  "source": "hacker_news",
+  "source_url": "https://github.com/SuperMnr/agent-canary",
+  "summary": "agent-canary 是一个约 200 行的本地 Python 工具，用于检测 AI 智能体沙箱中的信息泄漏问题。该项目在 Hacker News 上以 Show HN 形式发布，热度为 1 点、",
+  "content": "## 概述\n\n该内容为 Hacker News 上的 Show HN 帖子，介绍名为 **agent-canary** 的开源项目（https://github.com/SuperMnr/agent-canary），由作者 Mnr39X 发布。项目定位为一个约 200 行的本地 Python 测试框架（harness），用于审计 AI agent 在沙箱环境中的泄漏问题（sandbox leaks），即检测智能体是否越权访问或外泄沙箱内的敏感数据与凭据。这类工具属于 agent 安全与评测领域，与“金丝雀（canary）”式探测思路相符。\n\n## 技术亮点\n\n1. **轻量本地化**：以约 200 行 Python 实现，强调可本地运行、便于审计和二次改造，降低安全测试的上手门槛。\n2. **面向 agent 沙箱安全**：聚焦智能体沙箱逃逸/泄漏检测这一具体且日益重要的问题，属于 agent 安全评测的实用工具方向。\n3. **简洁可审计**：代码量小意味着人工审查成本低，适合作为 CI 中的沙箱泄漏回归检查。\n\n## 质量评分与理由\n\n**评分：4/10**\n\n当前可分析材料仅为 HN 帖子元数据（标题、链接、热度），未提供 README、代码、测试用例或实测结果；帖子热度仅 1 点、0 条评论，缺少社区验证与讨论。因此无法确认其实际检测能力、覆盖的泄漏向量或使用方式，评估只能基于标题与简介的有限信息。",
+  "tags": [
+    "agent",
+    "safety",
+    "evaluation",
+    "tooling"
+  ],
+  "status": "analyzed",
+  "source_item_id": "50729962",
+  "collected_at": "2026-12-03T12:00:35+08:00",
+  "analyzed_at": "2026-12-03T12:10:40+08:00",
+  "model": "mimo-v2.6-pro",
+  "prompt_version": "pipeline-v1",
+  "author": "Mnr39X",
+  "score": 1
+}

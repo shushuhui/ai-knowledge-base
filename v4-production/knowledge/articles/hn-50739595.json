@@ -1,0 +1,23 @@
+{
+  "id": "hn-50739595",
+  "title": "Show HN: HeyAtom turning coding agent into a voice AI Assistant",
+  "source": "hacker_news",
+  "source_url": "https://heyatom.ai/",
+  "summary": "HeyAtom 将 Claude/Codex/Gemini 等编码 agent 通过工具链改造为语音助手，支持快捷键、唤醒名和环境三种模式，具备声纹与上下文判断能力，可自定义角色并配合多路复用器调度多",
+  "content": "## 概述\nHeyAtom 是一个由开发者 mikezx 发布的项目（Show HN），核心思路是把 Claude、Codex、Gemini 等编码 agent 通过一系列开源工具串联，改造成语音交互式 AI 助手。项目起点是为「不想打字」场景做的听写工具，随后扩展到语音输出与完整助手形态，目标是实现类似《星际迷航》中 Jarvis 式的对话式计算体验。目前以付费订阅形式提供，试用期延至 2027 年，并声明不将用户数据用于模型训练。\n\n## 技术亮点\n1. **多模式语音唤醒与声纹/意图识别**：提供三种交互模式——按住快捷键下达指令、自定义唤醒名（如 \"Hey Computer\"）、以及 Ambient 环境模式。Ambient 模式下助手持续在线，通过识别说话人声音与上下文判断指令是否指向自己，从而过滤背景人声、自言自语等噪声，作者坦承该能力尚不完美。\n2. **编码 agent 的编排调度**：与 Herdr 等多路复用器配合，可同时启动多个 agent 分别执行调研、代码审查、网页摘要、桌面整理等任务，体现了从单体助手向多 agent 编排的扩展。\n3. **可定制助手人格**：允许用户自定义助手角色（例如莎士比亚风格的 \"tech bro\"），并提示角色设定可能影响工作风格与产出。\n\n## 质量评分与理由\n综合评分：**5/10**。内容为产品发布介绍，介绍了交互模式设计与 agent 编排思路，具有一定工程巧思，但缺乏架构细节、性能指标、语音识别准确率等量化数据，且 HN 热度仅 2 分、零评论，尚无第三方验证。",
+  "tags": [
+    "agent",
+    "coding-agent",
+    "orchestration",
+    "tooling",
+    "llm"
+  ],
+  "status": "analyzed",
+  "source_item_id": "50739595",
+  "collected_at": "2026-12-03T12:00:35+08:00",
+  "analyzed_at": "2026-12-03T12:10:25+08:00",
+  "model": "mimo-v2.6-pro",
+  "prompt_version": "pipeline-v1",
+  "author": "mikezx",
+  "score": 2
+}

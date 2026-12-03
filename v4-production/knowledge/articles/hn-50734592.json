@@ -1,0 +1,21 @@
+{
+  "id": "hn-50734592",
+  "title": "Google Search to become personal knowledge agent in 2027",
+  "source": "hacker_news",
+  "source_url": "https://searchengineland.com/report-google-to-revamp-search-into-personal-knowledge-agent-in-2027-503127",
+  "summary": "据Search Engine Land报道，Google计划在2027年将搜索引擎改造为个人知识代理。该内容目前仅来自Hacker News转载链接，热度低、无评论，技术细节缺失，主要为行业趋势报道。",
+  "content": "## 概述\n该内容源自Hacker News的一条提交，指向Search Engine Land的报道：Google计划在2027年把搜索引擎重构成个人知识代理（personal knowledge agent）。现有信息仅为标题、链接和互动数据，未包含具体技术架构、实现方式或来源细节，因此只能做趋势层面的分析。\n\n## 技术亮点\n1. **搜索范式向 Agent 化演进**：标题所指的方向是把传统检索式搜索升级为具备自主理解、规划与任务完成能力的知识型代理，符合当前 LLM 与 agent 融合的行业趋势。\n2. **个人知识代理定位**：暗示未来搜索可能围绕用户个人上下文、记忆和意图组织知识，而非关键词匹配。\n\n## 质量评分与理由\n**4/10**。内容仅为一则二手报道的链接转发，热度为1、零评论，无技术细节、数据或原始材料，信息密度低，参考价值有限，更多属于行业传闻性质的资讯。",
+  "tags": [
+    "agent",
+    "llm",
+    "reasoning"
+  ],
+  "status": "analyzed",
+  "source_item_id": "50734592",
+  "collected_at": "2026-12-03T12:00:35+08:00",
+  "analyzed_at": "2026-12-03T12:11:38+08:00",
+  "model": "mimo-v2.6-pro",
+  "prompt_version": "pipeline-v1",
+  "author": "not4uffin",
+  "score": 1
+}

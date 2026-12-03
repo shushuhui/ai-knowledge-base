@@ -1,0 +1,21 @@
+{
+  "id": "hn-50737914",
+  "title": "Source Control at Agent Scale",
+  "source": "hacker_news",
+  "source_url": "https://gitslice.io/blogs/agent-scale-source-control",
+  "summary": "Hacker News 上的分享条目《Source Control at Agent Scale》，来自 gitslice.io 博客，仅有标题与链接，未提供正文内容，讨论热度低（2 分、0 评论），",
+  "content": "## 概述\n\n本文条目源自 Hacker News，标题为《Source Control at Agent Scale》，指向 gitslice.io 的博客文章（作者 shenli3514）。从标题可推断其主题与「面向智能体规模的版本控制」相关，可能涉及多个 agent 并发修改代码时的源码管理问题。但当前提供的资料仅为标题、URL 与热度统计，**未包含任何文章正文、架构说明或实验数据**，因此无法对其技术方案做实质性评价。\n\n## 技术亮点（基于标题的有限推断，仅供参考）\n\n1. **面向 agent 规模的源码管理**：标题暗示其关注点在智能体（尤其是编码类 agent）大量并发操作仓库时的版本控制挑战，属于 coding-agent 工程化方向。\n2. **工具化定位**：域名为 gitslice.io，推测为围绕 Git 的工具或服务，但具体功能、接口与实现方式在给定资料中均无记载，不作断言。\n3. **缺少验证信息**：无基准测试、无对比数据、无代码或开源信息可核实。\n\n## 质量评分与理由\n\n**评分：2/10**。给定信息仅含标题与链接，无正文、无技术细节、无数据支撑，热度 2 分且 0 评论，缺乏可分析的技术内容，评分仅反映条目信息完整度，不代表原文实际质量。",
+  "tags": [
+    "agent",
+    "coding-agent",
+    "tooling"
+  ],
+  "status": "analyzed",
+  "source_item_id": "50737914",
+  "collected_at": "2026-12-03T12:00:35+08:00",
+  "analyzed_at": "2026-12-03T12:10:12+08:00",
+  "model": "mimo-v2.6-pro",
+  "prompt_version": "pipeline-v1",
+  "author": "shenli3514",
+  "score": 2
+}

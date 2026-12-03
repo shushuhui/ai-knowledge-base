@@ -1,0 +1,22 @@
+{
+  "id": "gh-1478613205",
+  "title": "zellige-ai/basinkv — Bounded-VRAM sparse KV-cache serving for llama.cpp, SGLang, and vLLM V1",
+  "source": "github_trending",
+  "source_url": "https://github.com/zellige-ai/basinkv",
+  "summary": "basinkv 是 zellige-ai 开源的 KV 缓存服务项目，为 llama.cpp、SGLang 与 vLLM V1 提供受限显存下的稀疏 KV-cache 服务，支持 Apple Sili",
+  "content": "## 概述\n\nbasinkv（zellige-ai/basinkv，Python 实现）是一个面向大模型推理服务的 KV-cache 管理方案，核心目标是在**受限显存（Bounded-VRAM）**条件下提供稀疏 KV 缓存服务，并兼容 llama.cpp、SGLang 与 vLLM V1 三大主流推理栈。项目出现在 GitHub Trending，热度 126，定位清晰，聚焦长上下文与显存占用之间的矛盾。\n\n## 技术亮点\n\n1. **跨推理引擎统一接入**：同时适配 llama.cpp、SGLang 与 vLLM V1，覆盖从 CPU/本地部署到高吞吐服务的不同场景，接口复用性较强。\n2. **多硬件与量化支持**：Topics 显示支持 CUDA、ROCm、Metal 与 apple-silicon，并包含 quantization，意味着其稀疏 KV 方案考虑了显存压缩与异构硬件适配。\n3. **显存有界（Bounded-VRAM）设计**：以显存上界为约束组织稀疏 KV 缓存，针对长上下文推理中 KV 缓存膨胀导致的 OOM 问题提供工程化解法。\n\n## 质量评分与理由\n\n**quality_score：6**\n\n仓库描述明确、题材切中当前推理效率热点，且兼容性与硬件覆盖面较广；但给出的信息仅含简介与 Topics，缺少架构细节、性能基准（benchmark）数据、使用文档与量化后的精度影响说明，故评分中等偏上，待补充实测数据后可重估。\n\n## 质量评分\n\n6/10 — 项目定位明确、兼容三大推理引擎并支持多硬件与量化，但缺少基准数据、架构细节与精度影响说明，信息完整性有限。",
+  "tags": [
+    "inference",
+    "llm",
+    "framework",
+    "tooling"
+  ],
+  "status": "analyzed",
+  "source_item_id": "1478613205",
+  "collected_at": "2026-12-03T12:00:35+08:00",
+  "analyzed_at": "2026-12-03T12:03:23+08:00",
+  "model": "mimo-v2.6-pro",
+  "prompt_version": "pipeline-v1",
+  "author": "zellige-ai",
+  "score": 126
+}

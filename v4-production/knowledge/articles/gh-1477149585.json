@@ -1,0 +1,20 @@
+{
+  "id": "gh-1477149585",
+  "title": "bracketclojure8141/ai-limit-pc-trainer — AI Limit Cheat, AI Limit Cheats, AI Limit Hack, AI Limit Trainer, AI Limit Mod Menu, AI Limit ESP Aimbot Wallhack Overlay, AI Limit PC Trainer",
+  "source": "github_trending",
+  "source_url": "https://github.com/bracketclojure8141/ai-limit-pc-trainer",
+  "summary": "该仓库为游戏《AI Limit》的作弊器/修改器推广内容，标题与简介堆砌 SEO 关键词，无技术实现、文档或代码说明，与 AI 技术无关，疑似引流或垃圾仓库。",
+  "content": "## 概述\n\n该仓库名为 `ai-limit-pc-trainer`，位于 GitHub Trending（热度 87），语言标注为 Python。然而标题与简介完全由重复的作弊关键词堆砌而成（Cheat、Hack、Trainer、Mod Menu、ESP Aimbot、Wallhack Overlay），且标题、简介、Topics 高度重复。仓库内容指向游戏《AI Limit》的第三方修改器/外挂工具，与人工智能领域并无实质关联，命名中的 “AI” 仅为游戏名称的一部分，极易造成误导。属于典型的搜索引擎优化（SEO）关键词堆砌式仓库，可能用于引流、恶意软件分发或刷榜。\n\n## 技术亮点\n\n- **无可验证的技术内容**：未提供架构说明、算法描述、代码示例、安装与使用文档，也无基准测试或评估结果，无法从材料中提取任何技术亮点。\n- **命名与主题具有误导性**：Topics 中包含 `ai-trainer`、`ai-cheat` 等标签，容易被误认为 AI 训练工具，但实际内容为游戏外挂，缺乏任何机器学习训练、推理或数据集相关内容。\n- **潜在安全风险**：游戏外挂类仓库常被用于传播恶意代码或捆绑软件，来源与作者可信度低，建议避免下载与执行。\n\n## 质量评分与理由\n\n**评分：1/10**。材料中不含任何 AI 或软件工程层面的实质性技术信息，仅由营销关键词组成，且主题为游戏作弊工具，存在合规与安全风险，故给予最低评价。",
+  "tags": [
+    "tooling"
+  ],
+  "status": "discarded",
+  "source_item_id": "1477149585",
+  "collected_at": "2026-12-03T12:00:35+08:00",
+  "analyzed_at": "2026-12-03T12:04:50+08:00",
+  "model": "mimo-v2.6-pro",
+  "prompt_version": "pipeline-v1",
+  "author": "bracketclojure8141",
+  "score": 87,
+  "discard_reason": "spam: 标题词频堆砌（limit×≥3）"
+}

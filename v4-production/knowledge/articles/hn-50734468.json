@@ -1,0 +1,21 @@
+{
+  "id": "hn-50734468",
+  "title": "Show HN: Diffusion-interface – an agent skill for refining content iteratively",
+  "source": "hacker_news",
+  "source_url": "https://kikkupico.github.io/diffusion-interface/",
+  "summary": "Show HN 项目 Diffusion-interface 被描述为一种用于迭代式精修内容的 agent skill，信息有限，仅含标题与低热度数据，无实现细节。",
+  "content": "## 概述\n\n该内容来自 Hacker News 的 Show HN 提交，标题为 “Diffusion-interface – an agent skill for refining content iteratively”，作者为 kikkupico，项目页面托管于 GitHub Pages（kikkupico.github.io/diffusion-interface/）。从标题可推断，这是一个面向智能体（agent）的“技能”组件，其核心思路是借鉴扩散模型式的迭代细化过程，对生成内容进行多轮逐步精修。但现有信息仅包含标题、链接与热度数据（2 points、1 条评论），未提供架构、接口规范、评测或使用示例等具体技术细节。\n\n## 技术亮点（基于标题与公开描述的推断）\n\n1. **迭代式内容精修范式**：名称中的 “diffusion-interface” 暗示采用由粗到细、多轮迭代的生成-改进流程，与扩散模型逐步去噪的思路类比，这在内容打磨与长文本优化场景中有一定新意。\n2. **以 agent skill 形式封装**：将其定位为可被智能体调用的技能（skill），意味着它可能以可复用模块的形式接入现有 agent 工作流，具备一定的组合与编排潜力。\n3. **接口化设计取向**：标题强调 “interface”，表明作者可能关注精修流程的标准化交互边界，便于不同模型或工具复用同一细化流程。\n\n## 质量评分与理由\n\n**质量评分：3/10**\n\n评分理由：当前仅有标题与链接等元数据，缺少实现细节、代码说明、基准测试或用户反馈（热度仅 2 分、1 条评论），无法验证上述推断，实际价值有待补充材料后评估。",
+  "tags": [
+    "agent",
+    "prompt-engineering",
+    "tooling"
+  ],
+  "status": "analyzed",
+  "source_item_id": "50734468",
+  "collected_at": "2026-12-03T12:00:35+08:00",
+  "analyzed_at": "2026-12-03T12:09:31+08:00",
+  "model": "mimo-v2.6-pro",
+  "prompt_version": "pipeline-v1",
+  "author": "kikkupico",
+  "score": 2
+}

@@ -1,0 +1,21 @@
+{
+  "id": "hn-50732191",
+  "title": "When malware asks your triage agent to look the other way",
+  "source": "hacker_news",
+  "source_url": "https://blog.greenflagged.dev/posts/2026-12-01-when-malware-asks-your-triage-agent-to-look-the-other-way/",
+  "summary": "该内容来自 Hacker News，仅含标题、链接与作者信息，无摘要正文。标题指向恶意软件诱导自动化分诊智能体忽略告警的安全议题，具体技术细节无法从现有信息推断。",
+  "content": "## 概述\n\n本文来源于 Hacker News（作者 Azkar，热度 1，评论数 0），标题为 *When malware asks your triage agent to look the other way*，指向站点 blog.greenflagged.dev 上的一篇博文。从标题可推断其主题围绕恶意软件可能通过某种方式（例如在代码、日志或工单中嵌入指令）诱导自动化分诊智能体（triage agent）降低告警级别或忽略可疑行为。但**现有材料未提供正文内容**，因此以下仅能基于标题做保守推断，不涉及任何未经证实的技术细节。\n\n## 技术亮点（基于标题的推断范围）\n\n1. **智能体被恶意输入操纵的风险**：标题暗示分诊智能体在处理不可信数据（恶意样本、被污染的日志/报告）时可能遭遇提示注入式干扰，导致“睁一只眼闭一只眼”。\n2. **自动化分诊的安全边界问题**：涉及将告警分级、样本初筛等决策交给 agent 时，如何防止其决策被攻击者影响，属于 agent 安全（safety）与评测（evaluation）范畴。\n3. **攻防视角**：标题以“malware asks”这一拟人化表述，说明文章可能展示具体攻击手法与防御对策，但实际内容无从核实。\n\n## 质量评分与理由\n\n**6/10**：标题显示其涉及 agent 安全这一前沿且重要的话题，方向有价值；但输入材料仅含元数据（无正文、无评论、热度仅 1），无法验证技术深度、实验设计或结论可靠性，评分因此受限。",
+  "tags": [
+    "agent",
+    "safety",
+    "evaluation"
+  ],
+  "status": "analyzed",
+  "source_item_id": "50732191",
+  "collected_at": "2026-12-03T12:00:35+08:00",
+  "analyzed_at": "2026-12-03T12:11:27+08:00",
+  "model": "mimo-v2.6-pro",
+  "prompt_version": "pipeline-v1",
+  "author": "Azkar",
+  "score": 1
+}

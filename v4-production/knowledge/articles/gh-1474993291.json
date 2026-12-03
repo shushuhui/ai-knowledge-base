@@ -1,0 +1,23 @@
+{
+  "id": "gh-1474993291",
+  "title": "capture0x/redwitness — AI penetration testing platform: find prompt injection, jailbreaks, data leaks and poisoned MCP tools in LLM apps, RAG and agents. Signed scopes, replay-verified evidence, client-ready reports.",
+  "source": "github_trending",
+  "source_url": "https://github.com/capture0x/redwitness",
+  "summary": "RedWitness 是面向 LLM 应用、RAG 与 Agent 的 AI 渗透测试平台，可检测提示注入、越狱、数据泄露与被投毒的 MCP 工具，提供签名授权范围、可复现验证证据与客户级报告。",
+  "content": "## 概述\n\nRedWitness（capture0x/redwitness）是一个用 Python 编写的 AI 渗透测试（AI Red Teaming）平台，来源为 GitHub Trending，热度 112。其目标是对 LLM 应用、RAG 系统和 AI Agent 进行安全测试，覆盖提示注入（prompt injection）、越狱（jailbreak）、数据泄露以及被投毒的 MCP 工具等典型 AI 安全威胁。项目还标注了 MITRE ATLAS 等相关话题，说明其关注点与 AI 威胁分类框架对齐。\n\n## 技术亮点\n\n1. **面向 MCP 与 Agent 的攻击面覆盖**：除传统 LLM 风险外，明确检测被投毒的 MCP 工具，覆盖了当前 Agent 工具调用生态中的新型供应链风险。\n2. **签名授权范围（Signed scopes）**：渗透测试以签名 scope 约束测试边界，有助于合规与授权管理，避免越界测试。\n3. **可复现证据链（Replay-verified evidence）**：测试结果可回放验证，而非仅给出静态结论，提升证据可信度并支持生成客户级报告。\n\n## 质量评分与理由\n\n质量评分：7/10。项目定位清晰、贴合 MCP 与 Agent 安全热点，功能描述具体（签名 scope、回放验证、客户报告），但目前仅有 README 层面的介绍信息，缺少基准测试、性能数据与实际使用案例等可验证内容，故给出中等偏上评分。",
+  "tags": [
+    "safety",
+    "mcp",
+    "rag",
+    "agent",
+    "llm"
+  ],
+  "status": "analyzed",
+  "source_item_id": "1474993291",
+  "collected_at": "2026-12-03T12:00:35+08:00",
+  "analyzed_at": "2026-12-03T12:03:34+08:00",
+  "model": "mimo-v2.6-pro",
+  "prompt_version": "pipeline-v1",
+  "author": "capture0x",
+  "score": 112
+}

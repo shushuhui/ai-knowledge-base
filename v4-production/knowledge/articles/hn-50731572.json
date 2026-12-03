@@ -1,0 +1,20 @@
+{
+  "id": "hn-50731572",
+  "title": "Apple Preparing Online Store for AI Agent Integration",
+  "source": "hacker_news",
+  "source_url": "https://www.macrumors.com/2026/12/02/apple-job-listings-sell-products-via-ai-agents/",
+  "summary": "报道称 Apple 正通过招聘信息筹备在线商店的 AI Agent 集成，拟让 AI 代理代为选购与销售商品，目前仅有职位线索，尚无官方技术细节。",
+  "content": "## 概述\n据 MacRumors 报道（经由 Hacker News 转载），Apple 正在为在线商店筹备 AI Agent 集成能力，目标是让 AI 代理通过自然语言交互完成商品浏览、选购与下单等流程。目前公开信息仅来源于 Apple 的招聘职位描述，尚未有官方发布的技术架构或产品说明，评论区也无讨论（0 条评论，热度 2）。\n\n## 技术亮点\n1. **代理式商务（Agentic Commerce）方向**：若属实，这意味着 Apple 拟让 AI Agent 直接接入其零售系统，代表用户执行购买决策，属于 Agent 与商业 API 深度结合的案例。\n2. **招聘驱动的信号**：通过职位需求推断技术方向是行业常见情报来源，暗示 Apple 可能在组建专门团队，为商店后端构建供 Agent 调用的商品、库存与交易接口。\n3. **生态整合潜力**：Apple 掌控软硬件与支付体系，若将 Agent 能力嵌入其商店，可能实现从语音/文本意图到支付闭环的一体化体验。\n\n## 质量评分与理由\n质量评分：3/10。文章仅为招聘信息引发的推测性报道，缺乏技术架构、实现细节或官方确认，信息量低且热度与讨论度均极小。",
+  "tags": [
+    "agent",
+    "tooling"
+  ],
+  "status": "analyzed",
+  "source_item_id": "50731572",
+  "collected_at": "2026-12-03T12:00:35+08:00",
+  "analyzed_at": "2026-12-03T12:08:50+08:00",
+  "model": "mimo-v2.6-pro",
+  "prompt_version": "pipeline-v1",
+  "author": "tosh",
+  "score": 2
+}
