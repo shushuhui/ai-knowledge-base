@@ -586,7 +586,7 @@ def _verify_daily_rollover() -> None:
     guard = CostGuard(budget_yuan=10.0, daily_budget=1.0, max_calls=5)
     guard.record("analyzer", {"prompt_tokens": 1_000, "completion_tokens": 500})
 
-    guard._day = "2000-01-01"  # noqa: SLF001  # 自检内模拟跨日
+    guard._day = "2000-01-01"  # 自检内模拟跨日
     guard.record("analyzer", {"prompt_tokens": 1_000, "completion_tokens": 500})
 
     assert guard.daily_calls == 1, guard.daily_calls

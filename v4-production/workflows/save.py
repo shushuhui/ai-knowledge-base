@@ -23,7 +23,6 @@ from src.schema.validate import (
     SchemaValidationError,
     validate_article,
 )
-
 from workflows.common import (
     _ARTICLES_DIR,
     _INDEX_FILE,
