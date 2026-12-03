@@ -59,6 +59,7 @@ _RAW_DIR = _REPO_ROOT / "knowledge" / "raw"
 _ARTICLES_DIR = _REPO_ROOT / "knowledge" / "articles"
 _TAGS_FILE = _REPO_ROOT / "knowledge" / "tags.yaml"
 _CONFIG_FILE = _REPO_ROOT / "config.toml"
+_LOGS_DIR = _REPO_ROOT / "logs"
 
 _GITHUB_SEARCH_URL = "https://api.github.com/search/repositories"
 _DEFAULT_TOPICS = ("llm", "ai", "agent", "rag", "machine-learning")
@@ -203,6 +204,15 @@ def _now_iso() -> str:
 def _today() -> str:
     """返回 ``Asia/Shanghai`` 时区的日期字符串。"""
     return datetime.now(_TZ).strftime("%Y-%m-%d")
+
+
+def _today_compact() -> str:
+    """返回 ``Asia/Shanghai`` 时区的紧凑日期字符串（YYYYMMDD）。
+
+    用于 ``logs/run_YYYYMMDD.jsonl`` 运行日志命名，与
+    ``cat logs/run_$(date +%Y%m%d).jsonl`` 对齐。
+    """
+    return datetime.now(_TZ).strftime("%Y%m%d")
 
 
 def _as_mapping(value: Any) -> Mapping[str, Any]:
@@ -1253,6 +1263,24 @@ def _save_articles(articles: Sequence[Mapping[str, Any]]) -> int:
     return saved
 
 
+def _write_run_log(record: Mapping[str, Any]) -> None:
+    """将单次运行摘要追加到 ``logs/run_YYYYMMDD.jsonl``。
+
+    每条记录一行 JSON，供 ``cat logs/run_<日期>.jsonl`` 快速查看当日运行。
+    写入失败只记录警告，不影响流水线结果。
+
+    Args:
+        record: 运行摘要，序列化为 JSONL 单行。
+    """
+    path = _LOGS_DIR / f"run_{_today_compact()}.jsonl"
+    try:
+        _LOGS_DIR.mkdir(parents=True, exist_ok=True)
+        with path.open("a", encoding="utf-8") as handle:
+            handle.write(json.dumps(record, ensure_ascii=False) + "\n")
+    except OSError as exc:
+        logger.warning("运行日志写入失败：%s", exc)
+
+
 def run_pipeline(
     sources: Sequence[str],
     limit: int,
@@ -1275,6 +1303,9 @@ def run_pipeline(
 
     Returns:
         进程退出码：0 成功，1 失败。
+
+    每次运行都会向 ``logs/run_YYYYMMDD.jsonl`` 追加一行运行摘要
+    （run_id、各阶段计数、耗时与成本估算）。
     """
     settings = _build_settings(config)
     run_id = f"{datetime.now(_TZ).strftime('%Y%m%dT%H%M%S')}-{uuid.uuid4().hex[:8]}"
@@ -1288,6 +1319,35 @@ def run_pipeline(
         provider_name or "auto",
         no_publish,
     )
+    started_at = time.monotonic()
+    record: dict[str, Any] = {
+        "run_id": run_id,
+        "started_at": collected_at,
+        "sources": list(sources),
+        "limit": limit,
+        "dry_run": dry_run,
+        "no_publish": no_publish,
+        "provider": provider_name or "auto",
+    }
+
+    def _finish(status: str, code: int, **extra: Any) -> int:
+        """补全耗时与成本，写运行日志并返回退出码。
+
+        Args:
+            status: 运行结果状态，如 ``ok`` / ``dry_run`` / ``no_items``。
+            code: 进程退出码。
+            extra: 各阶段计数等附加字段。
+
+        Returns:
+            传入的退出码。
+        """
+        record.update(extra)
+        record["status"] = status
+        record["finished_at"] = _now_iso()
+        record["duration_seconds"] = round(time.monotonic() - started_at, 1)
+        record["estimated_cost_cny"] = round(tracker.estimated_cost(), 6)
+        _write_run_log(record)
+        return code
 
     provider: LLMProvider | None = None
     if not dry_run:
@@ -1295,7 +1355,8 @@ def run_pipeline(
             provider = create_provider(provider_name)
         except LLMConfigurationError as exc:
             logger.error("无法创建 LLM 提供商：%s", exc)
-            return 1
+            return _finish("provider_error", 1)
+        record["provider"] = provider.name
 
     items: list[CollectedItem] = []
     with httpx.Client(
@@ -1313,7 +1374,7 @@ def run_pipeline(
     logger.info("采集完成：%d 条候选", len(items))
     if not items:
         logger.warning("没有采集到内容，流水线结束")
-        return 0
+        return _finish("no_items", 0, collected=0)
 
     if dry_run:
         for item in items:
@@ -1325,20 +1386,20 @@ def run_pipeline(
                 item.title,
             )
         logger.info("dry-run：跳过 raw 写入、LLM 分析与文章保存")
-        return 0
+        return _finish("dry_run", 0, collected=len(items))
 
     try:
         _append_raw_items(items)
     except PipelineError as exc:
         logger.error("raw 落盘失败：%s", exc)
-        return 1
+        return _finish("raw_error", 1, collected=len(items))
 
     assert provider is not None
     try:
         vocabulary = _load_tag_vocabulary()
     except PipelineError as exc:
         logger.error("加载标签词表失败：%s", exc)
-        return 1
+        return _finish("vocab_error", 1, collected=len(items))
 
     analyzed = _analyze_items(items, provider, vocabulary, settings)
     articles = _organize(analyzed, _load_existing_ids())
@@ -1353,7 +1414,15 @@ def run_pipeline(
     if no_publish:
         logger.info("--no-publish：本次仅落盘，未推送任何渠道（条目保持 analyzed）")
     tracker.report(provider.name if provider is not None else None)
-    return 0
+    return _finish(
+        "ok",
+        0,
+        collected=len(items),
+        analyzed=len(analyzed),
+        analyze_failed=len(items) - len(analyzed),
+        saved=saved,
+        saved_ids=[str(article.get("id", "")) for article in articles],
+    )
 
 
 def _parse_sources(value: str) -> list[str]:

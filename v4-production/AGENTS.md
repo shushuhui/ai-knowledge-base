@@ -115,6 +115,8 @@ ai-knowledge-base/
 - **raw 规范形态**为 `YYYY-MM-DD_<source>.jsonl`（只追加）。开发期手工采集可能落为 `github-trending-YYYY-MM-DD.json` 快照，**进流水线前应回流为规范 JSONL**。
 - **articles 真相源文件名必须 = `<id>.json`**（`gh-<repo_id>` / `hn-<item_id>`）。工具另存的其它命名（如 slug 名）仅供阅读，不作为流水线输入。
 - **`analysis/`、`exports/` 均为派生物**，可随时由 `raw/` 与 `articles/` 重建，不构成真相源。
+- **`logs/run_YYYYMMDD.jsonl` 是运行摘要**：流水线每次运行追加一行 JSON（run_id、各阶段计数、耗时、成本估算），`cat logs/run_<日期>.jsonl` 即可查看当日运行。
+- **`screenshots/` 保存截图**：所有截图一律放这里（约定目录，暂无自动生成）。
 
 ## 6. 数据契约
 
