@@ -1,0 +1,21 @@
+{
+  "id": "hn-50735139",
+  "title": "Plato's Key: One Rotation Lets One LLM Use Another's Memory",
+  "source": "hacker_news",
+  "source_url": "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key",
+  "summary": "Stanford Hazy Research 博客文章《Plato's Key》提出通过一次旋转变换，使一个 LLM 能够复用另一个 LLM 的记忆或内部表示。当前仅有标题与链接，正文细节未知，Hac",
+  "content": "## 概述\n\n本文来自 Stanford Hazy Research 博客，标题为 *Plato's Key: One Rotation Lets One LLM Use Another's Memory*，由用户 cybermango 提交至 Hacker News。从标题可推断，其核心主题是通过一种旋转（rotation）操作实现不同大语言模型之间“记忆”或内部表示的迁移与复用。由于本次分析仅包含标题、链接及社区元数据（3 分、0 评论），无法确认具体方法、实验设置与结论。\n\n## 技术亮点（基于标题推断）\n\n1. **表示空间对齐思路**：标题中的“One Rotation”暗示使用单一旋转变换对齐两个 LLM 的隐空间或嵌入表示，这与表示工程、子空间对齐的研究方向一致。\n2. **跨模型记忆复用**：“Use Another's Memory”指向模型间知识/记忆的迁移，若成立可降低重复训练成本，属于模型互操作性研究范畴。\n3. **简洁性假设**：强调“一次”旋转即可完成迁移，突出方法的轻量与高效特性。\n\n## 质量评分与理由\n\n评分：**3/10**。理由：现有信息仅含标题与链接，缺乏方法细节、实验数据与社区讨论（0 评论），无法验证技术可信度与实际效果，且热度较低。",
+  "tags": [
+    "llm",
+    "embedding",
+    "training"
+  ],
+  "status": "analyzed",
+  "source_item_id": "50735139",
+  "collected_at": "2026-12-03T17:37:09+08:00",
+  "analyzed_at": "2026-12-03T17:46:11+08:00",
+  "model": "mimo-v2.6-pro",
+  "prompt_version": "pipeline-v1",
+  "author": "cybermango",
+  "score": 3
+}

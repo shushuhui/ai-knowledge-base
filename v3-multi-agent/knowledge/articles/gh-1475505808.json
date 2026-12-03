@@ -1,0 +1,23 @@
+{
+  "id": "gh-1475505808",
+  "title": "theoperatorlogs/operator-clipper — Live and past stream clipper: finds the moments, judges them with Claude, posts Shorts and Reels from your own accounts.",
+  "source": "github_trending",
+  "source_url": "https://github.com/theoperatorlogs/operator-clipper",
+  "summary": "operator-clipper 是一款 Python 编写的直播与历史流剪辑工具，可自动发现精彩片段、用 Claude 判定片段质量，并直接将 Shorts 与 Reels 发布到用户自己的账号，覆",
+  "content": "## 概述\n\noperator-clipper 是一个面向内容创作者的自动化剪辑与分发工具，针对直播和历史直播流进行处理。它能识别直播中的关键时刻，调用 Claude 大模型对片段价值进行判断，最终将剪辑好的短视频（YouTube Shorts、Instagram Reels）自动发布到创作者自己的账号。项目涉及 AI、Claude、FFmpeg、流媒体与内容创作等领域，使用 Python 实现。\n\n## 技术亮点\n\n- **LLM 驱动的片段质量判定**：引入 Claude 对候选片段进行主观价值评估，超越纯规则或阈值式的片段提取，使剪辑结果更贴近观众兴趣。\n\n- **端到端自动化流水线**：从直播流解析、片段发现、剪辑处理（基于 FFmpeg）到多平台发布（Shorts 与 Reels），形成闭环的内容创作流程，减少人工操作。\n\n- **覆盖直播与点播场景**：同时支持 live 与 past stream 两种输入形态，具备较广的适用面，可服务于直播主的即时剪辑和素材库二次利用。\n\n## 质量评分与理由\n\n综合评分为 6 分。项目定位清晰、流程完整，将大模型判断能力与剪辑发布链路结合，具有实用性；但公开信息中未提供量化效果数据、评测结果或架构细节，实际效果难以从现有描述中验证，因此评分居中。\n\n## 质量评分：6/10",
+  "tags": [
+    "agent",
+    "tooling",
+    "llm",
+    "mcp",
+    "orchestration"
+  ],
+  "status": "analyzed",
+  "source_item_id": "1475505808",
+  "collected_at": "2026-12-03T17:37:09+08:00",
+  "analyzed_at": "2026-12-03T17:41:32+08:00",
+  "model": "mimo-v2.6-pro",
+  "prompt_version": "pipeline-v1",
+  "author": "theoperatorlogs",
+  "score": 78
+}

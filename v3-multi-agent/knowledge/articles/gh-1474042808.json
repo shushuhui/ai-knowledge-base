@@ -1,0 +1,21 @@
+{
+  "id": "gh-1474042808",
+  "title": "EmmittPajerski7779/coregold-usdt-vcc-zero-to-one-apple-pay-google-pay-walkthrough — 如果你从来没买过 USDT、也没开过美区虚拟卡，但又急着订阅 ChatGPT、Claude 或美区 App Store / Google Play 应用——这篇纯小白零门槛通关手册带你 5 分钟一次走通全部步骤。",
+  "source": "github_trending",
+  "source_url": "https://github.com/EmmittPajerski7779/coregold-usdt-vcc-zero-to-one-apple-pay-google-pay-walkthrough",
+  "summary": "面向零基础用户的 USDT 购买与美区虚拟卡开通教程，用于订阅 ChatGPT、Claude 及美区应用商店服务，属支付开通类操作手册，与 AI 技术研究关联较弱。",
+  "content": "## 概述\n该项目并非 AI 技术或模型研究内容，而是一篇面向完全新手的操作指南：从零开始讲解如何购买 USDT、开通美区虚拟信用卡（VCC），并通过 Apple Pay / Google Pay 完成支付，从而订阅 ChatGPT、Claude 以及美区 App Store / Google Play 应用。仓库名称包含 \"zero-to-one\" \"walkthrough\"，定位为 5 分钟通关手册。\n\n## 技术亮点\n- **零门槛流程拆解**：将加密货币购买、虚拟卡开卡、支付绑定等多环节压缩为一条线性步骤，降低新手操作成本。\n- **多支付渠道覆盖**：同时涉及 Apple Pay 与 Google Pay 两条主流移动支付路径，覆盖 iOS 与 Android 用户场景。\n- **目标场景明确**：直接面向订阅海外 AI 服务（ChatGPT、Claude）这一具体需求，主题（topics）中包含 ai、usdt-checkout 等关键词。\n\n## 质量评分与理由\n整体内容属于支付/账号开通类操作教程，与受控标签体系中的 AI 技术主题（模型、训练、推理、评测等）几乎无交集；缺少可验证的技术方案、数据、基准测试或开源代码实现，技术信息密度低，且涉及金融与账号合规风险。因此评分为 3 分。\n\n## 质量评分\n\n3/10 — 内容为支付开通类操作手册，未提供模型、代码、数据或评测等可验证的 AI 技术信息，技术信息密度低。",
+  "tags": [
+    "llm",
+    "tooling"
+  ],
+  "status": "discarded",
+  "source_item_id": "1474042808",
+  "collected_at": "2026-12-03T17:37:09+08:00",
+  "analyzed_at": "2026-12-03T17:40:22+08:00",
+  "model": "mimo-v2.6-pro",
+  "prompt_version": "pipeline-v1",
+  "author": "EmmittPajerski7779",
+  "score": 81,
+  "discard_reason": "spam: 灰产/推广关键词（coregold）"
+}

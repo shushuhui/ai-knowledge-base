@@ -1,0 +1,21 @@
+{
+  "id": "hn-50742859",
+  "title": "AI malfunctions when asked to repeat the letter \"A\" 100 times [video]",
+  "source": "hacker_news",
+  "source_url": "https://www.youtube.com/shorts/Trtm1QRCYRI",
+  "summary": "一则来自 Hacker News 的分享，链接到一段短视频：让 AI 连续输出 100 个字母 \"A\" 时出现故障。该帖热度仅 4 分、0 评论，属现象演示类内容，缺少技术细节与分析。",
+  "content": "## 概述\n本条目来源于 Hacker News，作者为 nvmdbljstm，标题为“AI malfunctions when asked to repeat the letter \"A\" 100 times [video]”，实际内容指向一段 YouTube 短视频（https://www.youtube.com/shorts/Trtm1QRCYRI）。从可见的元数据看，该帖子获得 4 个 points、0 条评论，讨论热度极低。主题属于大语言模型在长序列重复任务上出现的输出异常现象，即在要求模型重复单个字符（如字母 A）一百次时，模型可能出现字符数量不准确、插入无关字符或提前终止等行为。\n\n## 技术亮点\n1. **现象具有典型性**：让模型重复单个 token 是一种常见的边界测试用例，能够暴露自回归模型在长距离计数、重复 token 计数与输出长度控制上的弱点。\n2. **低成本的演示形式**：以短视频形式直观呈现故障表现，便于非技术受众理解模型在看似简单任务上的失败模式。\n3. **与推理稳定性相关**：此类故障通常与解码策略、温度设置、上下文窗口及训练数据分布有关，可作为模型鲁棒性评估的一个简易案例。\n\n## 质量评分与理由\n综合评分 3/10。理由：帖子仅提供一个视频链接，未给出模型名称、复现参数、故障机理分析或对比结果，评论区为 0 条讨论，热度 4 分，缺乏可验证的技术细节与深度内容。",
+  "tags": [
+    "llm",
+    "evaluation",
+    "reasoning"
+  ],
+  "status": "analyzed",
+  "source_item_id": "50742859",
+  "collected_at": "2026-12-03T17:37:09+08:00",
+  "analyzed_at": "2026-12-03T17:44:45+08:00",
+  "model": "mimo-v2.6-pro",
+  "prompt_version": "pipeline-v1",
+  "author": "nvmdbljstm",
+  "score": 4
+}

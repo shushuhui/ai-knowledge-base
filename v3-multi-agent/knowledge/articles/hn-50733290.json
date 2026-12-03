@@ -1,0 +1,21 @@
+{
+  "id": "hn-50733290",
+  "title": "From Crutch to Cage: The Bitter Lesson of Agent Harnesses",
+  "source": "hacker_news",
+  "source_url": "https://microsoft.github.io/FreeHand/",
+  "summary": "Hacker News 转载微软 FreeHand 项目相关文章《From Crutch to Cage: The Bitter Lesson of Agent Harnesses》，讨论智能体外壳（",
+  "content": "## 概述\n\n该条目来自 Hacker News，标题为《From Crutch to Cage: The Bitter Lesson of Agent Harnesses》，链接指向微软 GitHub Pages 站点（microsoft.github.io/FreeHand/）。标题暗示作者认为智能体外壳（agent harness）从辅助工具（crutch）演变为限制性牢笼（cage），呼应 Sutton《The Bitter Lesson》的观点。但给定信息中不包含文章正文、技术细节或实验数据。\n\n## 技术亮点（基于标题推测，信息有限）\n\n1. **主题聚焦 Agent Harness**：探讨围绕大模型智能体的编排/封装框架（harness）对能力发挥的影响，属于当前 LLM Agent 工程的核心议题。\n2. **批判性视角**：标题带有反思性质，可能论证过度依赖外部框架会削弱模型端到端能力，与《The Bitter Lesson》主张的通用方法优先理念相呼应。\n3. **关联微软开源项目**：URL 指向微软 FreeHand 项目页面，可能伴随新框架或基准的发布。\n\n## 质量评分与理由\n\n**评分：3/10**\n\n现有材料仅为标题、链接与 HN 元数据（3 点、0 评论），无正文、无技术论证、无数据支撑，且热度与讨论度均极低，无法验证任何技术主张。",
+  "tags": [
+    "agent",
+    "llm",
+    "tooling"
+  ],
+  "status": "analyzed",
+  "source_item_id": "50733290",
+  "collected_at": "2026-12-03T17:37:09+08:00",
+  "analyzed_at": "2026-12-03T17:45:36+08:00",
+  "model": "mimo-v2.6-pro",
+  "prompt_version": "pipeline-v1",
+  "author": "dcss_gardener",
+  "score": 3
+}

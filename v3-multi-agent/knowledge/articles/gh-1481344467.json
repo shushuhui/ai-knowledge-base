@@ -1,0 +1,22 @@
+{
+  "id": "gh-1481344467",
+  "title": "BarrierPupa58/Upscayl — Free AI image upscaler for Windows. Real-ESRGAN models, GPU acceleration and batch mode. Upscale 4× (or 16×) offline with no watermarks and no uploads. Installer and portable build.",
+  "source": "github_trending",
+  "source_url": "https://github.com/BarrierPupa58/Upscayl",
+  "summary": "Upscayl 是开源免费的 Windows AI 图像放大工具，基于 Real-ESRGAN 模型，支持 GPU 加速与批量处理，可离线 4×/16× 放大且无水印，提供安装版与便携版。",
+  "content": "## 概述\nUpscayl（BarrierPupa58 fork）是一款面向 Windows 的桌面级 AI 图像超分辨率工具。它基于 Real-ESRGAN 超分模型，提供 4 倍及 16 倍放大能力，支持 GPU 加速与批量处理模式，并以 AGPL 开源许可发布，提供安装程序与便携版两种分发形式。\n\n## 技术亮点\n1. **Real-ESRGAN 模型 + GPU 加速**：采用成熟的 Real-ESRGAN 超分模型，并通过 GPU 加速显著缩短推理耗时，适合大批量图像处理场景。\n2. **完全离线、隐私友好**：所有推理在本地完成，图像无需上传，且输出无水印，规避了云端工具的隐私泄露与版权限制问题。\n3. **批量模式与便携部署**：支持批量放大，并提供免安装的便携版（portable build），降低了部署门槛，便于在多台机器间快速使用。\n\n## 质量评分与理由\n**质量评分：7/10**\n\n该项目定位清晰、功能完整（离线、无水印、批量、GPU 加速），在 AI 图像增强工具中具备较强实用性，AGPL 开源且在 GitHub Trending 上热度为 215，说明有实际用户关注。但它主要集成既有 Real-ESRGAN 模型而非提出新算法，技术原创性有限，且面向单机桌面场景，缺乏可复现基准测试、模型精度评测等严谨的工程与评估资料，因此评为 7 分。",
+  "tags": [
+    "inference",
+    "open-source",
+    "tooling",
+    "multimodal"
+  ],
+  "status": "analyzed",
+  "source_item_id": "1481344467",
+  "collected_at": "2026-12-03T17:37:09+08:00",
+  "analyzed_at": "2026-12-03T17:37:43+08:00",
+  "model": "mimo-v2.6-pro",
+  "prompt_version": "pipeline-v1",
+  "author": "BarrierPupa58",
+  "score": 215
+}

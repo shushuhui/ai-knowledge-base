@@ -1,0 +1,19 @@
+{
+  "id": "hn-50742657",
+  "title": "Claude Ultra, Google AI Ultra are worth more than $10k a month at API prices",
+  "source": "hacker_news",
+  "source_url": "https://twitter.com/SemiAnalysis_/status/2128294227326926985",
+  "summary": "Hacker News 上一则来自 SemiAnalysis 的推文转帖，称 Claude Ultra 与 Google AI Ultra 按 API 价格计算月价值超过 1 万美元，帖文热度低，无正",
+  "content": "## 概述\n该内容来自 Hacker News，实质上仅是一个指向 X（Twitter）上 SemiAnalysis 推文的转帖，标题断言 Claude Ultra 与 Google AI Ultra 订阅若按 API 计价其月度价值超过 1 万美元。提供的材料中没有正文、计算过程、定价表格或使用量假设，只有标题、链接、作者 tosh、热度 3 分及 1 条评论等元信息。\n\n## 技术亮点\n1. **定价对比视角**：标题提出将订阅制 AI 产品与按 token 计费的 API 成本进行等价换算的思路，这是评估大模型商业套餐性价比的常见分析角度。\n2. **涉及主流旗舰模型**：提及 Anthropic（Claude Ultra）与 Google（AI Ultra）两家厂商的高端产品，指向前沿 LLM 服务的定价竞争。\n\n## 质量评分与理由\n由于实际内容仅为一条推文链接加社区元数据，缺乏数据、方法说明与可验证的论据，无法核实“超过 $10k/月”这一结论的推导依据，技术信息密度极低，故质量评分很低。\n\n## 质量评分\n\n1/10 — 仅含标题与推文链接，无任何正文、数据或计算依据，核心技术断言无法核实。",
+  "tags": [
+    "llm"
+  ],
+  "status": "analyzed",
+  "source_item_id": "50742657",
+  "collected_at": "2026-12-03T17:37:09+08:00",
+  "analyzed_at": "2026-12-03T17:46:55+08:00",
+  "model": "mimo-v2.6-pro",
+  "prompt_version": "pipeline-v1",
+  "author": "tosh",
+  "score": 3
+}

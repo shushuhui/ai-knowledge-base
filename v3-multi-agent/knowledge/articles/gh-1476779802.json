@@ -1,0 +1,22 @@
+{
+  "id": "gh-1476779802",
+  "title": "gracelungu/cosprite — Cooperative sprite making with AI",
+  "source": "github_trending",
+  "source_url": "https://github.com/gracelungu/cosprite",
+  "summary": "cosprite 是一个基于 TypeScript 的开源项目，主打与 AI 协作制作游戏精灵图（pixel art sprite），围绕 Claude Code 等 AI 能力构建游戏美术创作工具，",
+  "content": "## 概述\n\ncosprite 是 gracelungu 在 GitHub 上发布的开源项目，定位为「与 AI 协作制作精灵图（Cooperative sprite making with AI）」。项目使用 TypeScript 编写，主题标签包括 ai、claude-code、gamedev、pixel-art、sprite-editor，表明它面向游戏开发者和像素美术创作者，把 AI 能力（尤其是 Claude Code 这类编码/代理工具）引入精灵图编辑与创作流程。目前仓库在 GitHub Trending 上热度为 86，具有一定社区关注度。\n\n## 技术亮点\n\n1. **AI 协作式创作范式**：区别于一次性生成图片，项目强调 “cooperative”，即人与 AI 在精灵图制作过程中的协同迭代，契合当下 AI 辅助内容创作的趋势。\n2. **面向游戏开发的垂直场景**：聚焦 pixel-art / sprite-editor 这一细分领域，直接服务 gamedev 工作流，目标场景明确。\n3. **基于 Claude Code 的 AI 能力集成**：从 topics 看，项目借助 Claude Code 这类编码代理能力实现 AI 交互，技术选型与主流 AI 代理生态接轨。\n\n## 质量评分与理由\n\n质量评分为 6/10。项目选题新颖、场景清晰且登上 Trending 显示社区热度；但公开信息仅有简短一句话简介，缺少架构说明、效果示例、基准对比与使用文档等细节，其技术深度与实际产出质量难以从现有信息中验证。",
+  "tags": [
+    "coding-agent",
+    "tooling",
+    "agent",
+    "open-source"
+  ],
+  "status": "analyzed",
+  "source_item_id": "1476779802",
+  "collected_at": "2026-12-03T17:37:09+08:00",
+  "analyzed_at": "2026-12-03T17:39:55+08:00",
+  "model": "mimo-v2.6-pro",
+  "prompt_version": "pipeline-v1",
+  "author": "gracelungu",
+  "score": 86
+}

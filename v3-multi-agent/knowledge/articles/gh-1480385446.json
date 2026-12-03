@@ -1,0 +1,23 @@
+{
+  "id": "gh-1480385446",
+  "title": "NandhaKishorM/sthiti — A training method beyond fine-tuning: models that keep learning in use, with every change checked. An open project on safe superintelligence from Embedding Space.",
+  "source": "github_trending",
+  "source_url": "https://github.com/NandhaKishorM/sthiti",
+  "summary": "sthiti 是一个 Python 开源项目，提出超越微调的训练方法，使模型在使用中持续学习并对每次变更进行校验，目标是从 Embedding Space 出发构建安全的超级智能。",
+  "content": "## 概述\nsthiti（NandhaKishorM/sthiti）是一个出现在 GitHub Trending 的 Python 开源项目，提出一种超越传统微调（fine-tuning）的训练方法：模型在实际使用过程中持续学习（continual learning），并且每一次参数或行为变更都会被校验（checked）。项目定位为「来自 Embedding Space 的安全超级智能」开放研究，关注 ai-safety、continual-learning、interpretability、llm 与 machine-learning 等主题。\n\n## 技术亮点\n- **持续学习的训练范式**：强调模型在部署/使用中继续学习，而非仅依赖静态微调流程，属于 continual learning 方向。\n- **变更校验机制**：宣称「every change checked」，将学习过程中的每次更新纳入验证环节，与安全和可解释性（interpretability）目标相呼应。\n- **安全超级智能定位**：项目将安全（ai-safety）作为核心议题，而非单纯的性能优化，主题标签涵盖 LLM 与机器学习。\n\n## 质量评分与理由\n质量评分为 5/10。该项目目前热度为 104，处于 GitHub Trending 且有明确的 README 描述与主题标签，说明已获得一定关注；但给定信息中缺少架构细节、实验结果、基准对比与文档完整性等可验证的技术证据，其「超越微调」与「安全超级智能」的主张仍属概念性表述，实际实现与效果无法从现有内容确认。",
+  "tags": [
+    "training",
+    "llm",
+    "safety",
+    "fine-tuning",
+    "open-source"
+  ],
+  "status": "analyzed",
+  "source_item_id": "1480385446",
+  "collected_at": "2026-12-03T17:37:09+08:00",
+  "analyzed_at": "2026-12-03T17:39:23+08:00",
+  "model": "mimo-v2.6-pro",
+  "prompt_version": "pipeline-v1",
+  "author": "NandhaKishorM",
+  "score": 104
+}

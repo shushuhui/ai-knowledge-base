@@ -1,0 +1,20 @@
+{
+  "id": "hn-50741119",
+  "title": "Sans AI – A Font that can't be read by AI",
+  "source": "hacker_news",
+  "source_url": "https://www.rmit.edu.au/about/schools-colleges/media-and-communication/industry/sans-ai",
+  "summary": "RMIT 推出“Sans AI”字体，通过字形设计使 AI/OCR 无法识别文本内容，旨在保护人类创作内容不被机器抓取与训练，属于面向 AI 的内容防护实验性方案。",
+  "content": "## 概述\n\n“Sans AI”是 RMIT 媒体与传播学院发布的一款概念字体，核心思路是利用特定字形结构与视觉干扰，使光学字符识别（OCR）与视觉语言模型难以正确读取文本，从而让人类读者正常阅读的同时阻止 AI 系统抓取内容。其目标场景多为保护创作者文字、设计作品不被爬取用于模型训练。\n\n## 技术亮点\n\n- **以排印对抗识别**：不依赖加密或访问控制，而是通过字形层面的“对抗样本”式设计，在视觉呈现环节直接破坏机器可读性，属于人机可读性分离的设计思路。\n- **面向训练数据保护**：若可有效抵抗 OCR 与多模态模型的文本提取，则可用于缓解网页文本、海报、图片文字被自动采集进入训练集的问题，呼应内容版权与数据治理需求。\n- **低成本部署**：作为字体方案，理论上只需替换排版字体即可生效，无需额外插件或服务，实施门槛低。\n\n## 质量评分与理由\n\n**评分：4/10**\n\n当前材料仅为新闻链接与极简简介，缺少字体设计原理、抗识别测试方法、对主流 OCR 与视觉模型（如不同字号、分辨率、渲染条件）的实测数据，也未给出误识率等量化指标。Hacker News 热度较低（6 分、3 条评论），讨论深度有限。创意价值存在，但技术验证与可复现信息严重不足。",
+  "tags": [
+    "safety",
+    "multimodal"
+  ],
+  "status": "analyzed",
+  "source_item_id": "50741119",
+  "collected_at": "2026-12-03T17:37:09+08:00",
+  "analyzed_at": "2026-12-03T17:44:15+08:00",
+  "model": "mimo-v2.6-pro",
+  "prompt_version": "pipeline-v1",
+  "author": "jawheaton",
+  "score": 6
+}

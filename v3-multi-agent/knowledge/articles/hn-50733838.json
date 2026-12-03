@@ -1,0 +1,22 @@
+{
+  "id": "hn-50733838",
+  "title": "Truss: A programming language optimized for agent-written software",
+  "source": "hacker_news",
+  "source_url": "https://github.com/finiteloop/truss",
+  "summary": "Truss 是一个面向“由 AI 智能体编写软件”场景优化的编程语言项目，托管于 GitHub（finiteloop/truss），在 Hacker News 获 123 点、88 条评论，当前公开信",
+  "content": "## 概述\n\n该项目名为 **Truss**，自我定位为“为 agent 编写的软件而优化的编程语言”，由 Hacker News 用户 sram1337 提交，指向 GitHub 仓库 finiteloop/truss。从热度数据看（123 points、88 comments），社区讨论度中等偏上，说明“面向 AI 智能体的编程语言”这一方向引起了开发者关注。需要注意的是，当前可获取的信息仅包含标题、链接与热度元数据，仓库的具体设计文档、语法规范、实现方式等均未提供，以下亮点仅基于标题定位的合理推断，不代表实际实现。\n\n## 技术亮点（基于定位推断，待原文验证）\n\n1. **以 agent 为第一用户的设计取向**：区别于以人类可读性优先的传统语言，Truss 声称针对“agent 编写的软件”优化，这暗示其语法、错误信息、工具链可能考虑 LLM 生成代码的可验证性与机器可解析性。\n2. **软件工程闭环定位**：名称指向完整软件而非脚本片段，可能关注 agent 生成大规模代码时的可维护性、结构化与模块边界问题。\n3. **开源托管形态**：项目发布于 GitHub，便于社区审阅与复现，但是否开源许可、是否提供可运行工具链在现有信息中无法确认。\n\n## 质量评分与理由\n\n**6/10**。选题方向新颖、社区关注度不错，但输入内容只有标题与链接，缺少语言设计、示例代码、对比基准等实质性技术材料，无法对实现质量做深入评估。",
+  "tags": [
+    "agent",
+    "coding-agent",
+    "open-source",
+    "tooling"
+  ],
+  "status": "analyzed",
+  "source_item_id": "50733838",
+  "collected_at": "2026-12-03T17:37:09+08:00",
+  "analyzed_at": "2026-12-03T17:42:45+08:00",
+  "model": "mimo-v2.6-pro",
+  "prompt_version": "pipeline-v1",
+  "author": "sram1337",
+  "score": 123
+}

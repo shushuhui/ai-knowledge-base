@@ -1,0 +1,21 @@
+{
+  "id": "hn-50722108",
+  "title": "Bel-0 is the first end-to-end encrypted LLM",
+  "source": "hacker_news",
+  "source_url": "https://bel.belfortlabs.com/about/how-bel-0-works",
+  "summary": "Hacker News 上的一条热门帖，标题称 Bel-0 是首个端到端加密的大语言模型，指向 Belfort Labs 关于其工作原理的介绍页面。原始内容仅含标题与链接，缺乏可验证的技术细节。",
+  "content": "## 概述\n\n本文源自 Hacker News 的一条提交（作者 cpeterso，热度 2，评论 1），标题为 **\"Bel-0 is the first end-to-end encrypted LLM\"**，指向 Belfort Labs 官方页面（https://bel.belfortlabs.com/about/how-bel-0-works），用于说明 Bel-0 的工作原理。原始输入仅提供标题、链接与帖子元数据，未包含任何关于加密方案、模型架构或性能的具体描述。\n\n## 技术亮点（基于可见信息的有限归纳）\n\n1. **端到端加密的 LLM 主张**：标题宣称 Bel-0 是首个端到端加密的大语言模型，暗示推理或训练链路上的数据在传输与处理过程中对服务方不可见，这在 LLM 隐私保护方向是一个较强的卖点。\n2. **\"首个\"类定位声明**：该表述属于厂商自述的首创性主张，在缺少对比基准、白皮书或第三方验证的情况下，无法判断其成立性。\n3. **有配套说明文档**：链接指向专门的 \"how-it-works\" 页面，表明项目可能具备一定的实现细节披露，但本分析未获得该页面正文，故不作推断。\n\n## 质量评分与理由\n\n**评分：3/10**\n\n给分理由：输入材料仅含一条 HN 帖子的标题与链接，缺少模型规模、加密协议（如 FHE、MPC、TEE）、威胁模型、基准测试等任何可核实的技术内容；标题中的\"首个\"属于未经证实的宣传性断言，无法独立验证。信息密度低，仅供线索参考。",
+  "tags": [
+    "llm",
+    "safety",
+    "inference"
+  ],
+  "status": "analyzed",
+  "source_item_id": "50722108",
+  "collected_at": "2026-12-03T17:37:09+08:00",
+  "analyzed_at": "2026-12-03T17:47:08+08:00",
+  "model": "mimo-v2.6-pro",
+  "prompt_version": "pipeline-v1",
+  "author": "cpeterso",
+  "score": 2
+}

@@ -1,0 +1,20 @@
+{
+  "id": "hn-50742477",
+  "title": "Anatomy of an AI Kill Chain",
+  "source": "hacker_news",
+  "source_url": "https://ai-killchain.airwars.org",
+  "summary": "Hacker News 收录的文章《Anatomy of an AI Kill Chain》，发布于 Airwars 网站，围绕 AI “杀伤链”（kill chain）主题展开，帖子获 15 分、4",
+  "content": "## 概述\n该内容来自 Hacker News 链接帖，标题为 “Anatomy of an AI Kill Chain”，指向 Airwars（一个关注空袭与平民伤亡的调查机构）域名下的专题页面 ai-killchain.airwars.org，由用户 tastyface 提交，热度 15 分、4 条评论。给定信息仅包含链接与互动数据，未提供正文文本、方法论、数据集或代码，因此以下分析仅基于标题与来源域名的合理推断，不构成对文章内容的确认。\n\n## 技术亮点（基于标题与来源推断）\n1. **杀伤链框架化分析**：标题中的 “kill chain” 是军事目标识别—决策—打击链条的经典分析框架，文章很可能将其映射到 AI 系统（如目标识别、情报筛选、决策辅助）的环节分解上。\n2. **调查新闻与技术结合**：来源 Airwars 以开源情报（OSINT）方法追踪空袭著称，其技术内容通常涉及数据交叉验证与证据链构建。\n3. **AI 军事应用的风险讨论**：主题指向自动化决策在致命性场景中的角色，与 AI 安全、问责与治理议题高度相关。\n\n## 质量评分与理由\n**评分：5/10**。理由：仅有标题、URL 与互动元数据，缺少可核实的技术正文、数据或实验结果，无法评估论点的深度与证据质量；同时热度与评论数（15 分、4 条评论）显示社区讨论有限。",
+  "tags": [
+    "safety",
+    "framework"
+  ],
+  "status": "analyzed",
+  "source_item_id": "50742477",
+  "collected_at": "2026-12-03T17:37:09+08:00",
+  "analyzed_at": "2026-12-03T17:43:31+08:00",
+  "model": "mimo-v2.6-pro",
+  "prompt_version": "pipeline-v1",
+  "author": "tastyface",
+  "score": 15
+}

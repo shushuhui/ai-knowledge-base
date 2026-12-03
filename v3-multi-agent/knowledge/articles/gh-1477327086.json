@@ -1,0 +1,23 @@
+{
+  "id": "gh-1477327086",
+  "title": "adrianw72/triposr-3d-local-ai — TripoSR 3D, TripoSR 3D Download Free Windows x64, TripoSR 3D Pro Portable Setup Studio Edition, Triposr 3D Local AI",
+  "source": "github_trending",
+  "source_url": "https://github.com/adrianw72/triposr-3d-local-ai",
+  "summary": "该仓库标题与简介仅为TripoSR 3D相关下载关键词堆砌，缺乏实际技术说明，疑似SEO引流或非官方分发仓库，技术内容可信度与价值存疑。",
+  "content": "## 概述\n该项目位于 GitHub Trending（热度 75），作者 adrianw72，仓库名为 trip osr-3d-local-ai，语言标记为 Python。其标题与简介完全由 \"TripoSR 3D Download Free Windows x64\"、\"Pro Portable Setup Studio Edition\" 等下载类关键词重复堆砌组成，未提供任何技术文档、架构说明、代码实现细节或使用方法。Topics 标签同样以 download、free、portable、setup 等营销词汇为主，而非技术分类。\n\n## 技术亮点\n1. **本地 3D 生成定位**：名称暗示基于 TripoSR 的本地化 AI 3D 生成能力，属于单图转 3D 方向，具有实际应用价值。\n2. **仅此而已**：除关键词外，仓库未展示可验证的模型集成、推理流程、性能指标或对比实验，无法确认其实现质量。\n\n## 质量评分与理由\n内容呈明显 SEO 关键词堆砌特征，且使用 \"Pro\"、\"Studio Edition\" 等非官方命名，易与 Stability AI/Tripo 官方 TripoSR 项目混淆，存在误导与潜在安全风险。缺乏技术实质，评分为 2 分。\n\n## 质量评分\n\n2/10 — 标题与简介仅为下载关键词堆砌，无技术实现或文档，且疑似冒用官方项目名进行引流，技术可信度极低。",
+  "tags": [
+    "multimodal",
+    "open-source",
+    "inference",
+    "tooling"
+  ],
+  "status": "discarded",
+  "source_item_id": "1477327086",
+  "collected_at": "2026-12-03T17:37:09+08:00",
+  "analyzed_at": "2026-12-03T17:42:03+08:00",
+  "model": "mimo-v2.6-pro",
+  "prompt_version": "pipeline-v1",
+  "author": "adrianw72",
+  "score": 75,
+  "discard_reason": "spam: 软件下载 SEO 堆砌（Download Free）"
+}

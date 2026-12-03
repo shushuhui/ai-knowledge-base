@@ -1,0 +1,23 @@
+{
+  "id": "hn-50733633",
+  "title": "Show HN: PiPiTi. Pi coding agent in your PowerPoint task-pane",
+  "source": "hacker_news",
+  "source_url": "https://codefloe.com/yeikoff/pipiti",
+  "summary": "PiPiTi 是一个集成到 PowerPoint 任务窗格的编码代理，通过 Office.js 导航和编辑幻灯片，并连接企业授权的 LLM 服务商，以合规方式在内部替代个人 Claude 订阅。开源实",
+  "content": "## 概述\n\nPiPiTi 是作者 iglesiastj 在 Hacker News 的 Show HN 项目，旨在解决企业内部的合规问题：同事使用个人 Claude 订阅编辑含合同、报告等机密信息的 PowerPoint 文档属于未经授权的工具使用。该项目在 PowerPoint 中提供一个任务窗格，连接到本地内存中运行的 Pi 编码代理（pi.dev），并通过 Pi 对多 LLM 提供商的支持接入雇主授权的大模型服务。\n\n## 技术亮点\n\n- **Office.js 驱动的幻灯片操作 harness**：借助 Office.js 工具在 PowerPoint 中导航与编辑幻灯片（支持 YOLO 模式），把编码代理能力直接嵌入办公场景。\n- **合规的多 LLM 接入**：利用 Pi 连接多个 LLM 提供商的能力，可切换到企业授权的模型服务，从而规避影子 AI 风险。\n- **开源复用**：PowerPoint 编辑技能明确改编自 Anthropic 的 skills/pptx 仓库，体现开放协作精神；作者还计划用 pi-durable 解决会话无法在服务器重启后持久化的问题。\n\n## 质量评分与理由\n\n**7/10**。项目思路务实、解决真实合规痛点，技术方案清晰且开源，但目前功能较早期（会话不持久化），热度与讨论量有限（6 分、2 条评论），成熟度和影响范围尚待验证。",
+  "tags": [
+    "agent",
+    "coding-agent",
+    "tooling",
+    "open-source",
+    "llm"
+  ],
+  "status": "analyzed",
+  "source_item_id": "50733633",
+  "collected_at": "2026-12-03T17:37:09+08:00",
+  "analyzed_at": "2026-12-03T17:43:54+08:00",
+  "model": "mimo-v2.6-pro",
+  "prompt_version": "pipeline-v1",
+  "author": "iglesiastj",
+  "score": 6
+}

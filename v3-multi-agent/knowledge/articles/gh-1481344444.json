@@ -1,0 +1,23 @@
+{
+  "id": "gh-1481344444",
+  "title": "PrivateInverter/ComfyUI — Node-based GUI, API and backend for diffusion models. Build image, video and audio pipelines on a graph and run them 100% locally on Windows. Fast, modular, reproducible.",
+  "source": "github_trending",
+  "source_url": "https://github.com/PrivateInverter/ComfyUI",
+  "summary": "ComfyUI 是面向扩散模型的节点式图形界面与 API 后端，可在 Windows 上完全本地运行，支持以图方式构建图像、视频与音频生成流水线，强调快速、模块化与可复现。",
+  "content": "## 概述\nComfyUI 提供节点式 GUI、API 与后端，用于搭建扩散模型工作流。用户可在图（graph）上组合节点，构建图像、视频与音频生成管线，并在 Windows 设备上 100% 本地运行，具备快速、模块化与可复现的特性。其生态包含自定义节点（custom-nodes）与对 Flux 等生成模型的支持。\n\n## 技术亮点\n- **节点式图编排**：以可视化图结构组织生成流程，支持图像、视频、音频多模态流水线构建，工作流可保存复用，保障实验可复现。\n- **全本地运行与 GPU 加速**：在 Windows 上 100% 本地执行，避免云端依赖，topic 标记包含 gpu 与 image-generation，面向本地推理场景。\n- **可扩展架构**：支持 custom-nodes 扩展与 API 后端调用，兼具桌面应用与编程接口形态，覆盖 img2img 等多种生成模式。\n\n## 质量评分与理由\n评分：8/10。项目在 GitHub Trending 获得 215 热度，定位清晰且功能描述具体（节点式 GUI、API、本地运行、多模态管线），但给出的信息以简介为主，缺少性能基准、架构细节与使用文档等技术深度内容。",
+  "tags": [
+    "multimodal",
+    "framework",
+    "inference",
+    "tooling",
+    "open-source"
+  ],
+  "status": "analyzed",
+  "source_item_id": "1481344444",
+  "collected_at": "2026-12-03T17:37:09+08:00",
+  "analyzed_at": "2026-12-03T17:37:33+08:00",
+  "model": "mimo-v2.6-pro",
+  "prompt_version": "pipeline-v1",
+  "author": "PrivateInverter",
+  "score": 215
+}

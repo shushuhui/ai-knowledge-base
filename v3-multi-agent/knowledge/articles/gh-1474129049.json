@@ -1,0 +1,21 @@
+{
+  "id": "gh-1474129049",
+  "title": "ozanazhuang-eng/coregold-usdt-vcc-mcp-cli-developer-toolchain-subscriptions-guide — As MCP servers and terminal-first AI coding tools take center stage in late November 2026, indie developers subscribing to hosted MCP gateways, CLI assistants, and developer utilities can simplify all international billing with CoreGold.",
+  "source": "github_trending",
+  "source_url": "https://github.com/ozanazhuang-eng/coregold-usdt-vcc-mcp-cli-developer-toolchain-subscriptions-guide",
+  "summary": "该仓库并非真实技术项目，而是借 MCP、CLI 编码工具等热词推广 CoreGold 国际订阅支付服务的营销/引流内容，缺少代码、文档与技术细节，实质为广告。",
+  "content": "## 概述\n标题冗长堆砌关键词（MCP、CLI、developer toolchain 等），正文与简介完全重复，核心诉求是引导开发者使用 CoreGold 支付工具处理国际订阅账单，未提供任何 MCP 服务器实现、CLI 工具代码或技术文档。\n\n## 技术亮点\n1. **主题蹭热点**：引用 MCP 服务器与终端优先 AI 编码工具趋势（2026 年 11 月），但无任何与之对应的技术实现。\n2. **Topics 与内容错配**：标注 topics 为 ai、apple、appleapi、tiktok，与实际推广的支付服务无关，疑似关键词堆砌。\n3. **无可验证资产**：未见代码、架构说明、接口定义或基准测试，无法评估技术价值。\n\n## 质量评分与理由\n**2/10**。内容为纯营销文案，缺少技术实质，属于关键词引流型仓库，对开发者技术参考价值极低。",
+  "tags": [
+    "mcp",
+    "tooling"
+  ],
+  "status": "discarded",
+  "source_item_id": "1474129049",
+  "collected_at": "2026-12-03T17:37:09+08:00",
+  "analyzed_at": "2026-12-03T17:41:44+08:00",
+  "model": "mimo-v2.6-pro",
+  "prompt_version": "pipeline-v1",
+  "author": "ozanazhuang-eng",
+  "score": 77,
+  "discard_reason": "spam: 灰产/推广关键词（coregold）"
+}

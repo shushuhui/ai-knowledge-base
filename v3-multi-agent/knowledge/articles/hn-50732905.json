@@ -1,0 +1,23 @@
+{
+  "id": "hn-50732905",
+  "title": "Show HN: Resident – another Local LLM app (that tries not to suck)",
+  "source": "hacker_news",
+  "source_url": "https://getresident.app",
+  "summary": "Resident 是一款开源（Apache）iOS 本地 LLM 应用，围绕小型模型（最低 1GB 内存）构建 agent harness，支持运行任意 MLX/HuggingFace 模型、加载 7",
+  "content": "## 概述\n\nResident 是开发者 pamplemeese 在 Hacker News 上发布的 Show HN 项目，定位为 iOS 设备上的“常驻 agent”。作者在试用约 15 款本地 LLM 应用后，认为现有产品或模型支持不足、或 UX 糟糕、或在接入真实 MCP 服务器（如带 70+ 工具的 Linear）时崩溃，于是自建一个面向小模型局限性设计的 agent harness，目标是在仅需约 1GB 内存的模型上完成真实工作。\n\n## 技术亮点\n\n1. **面向小模型的 agent harness**：针对小型本地模型的能力边界做系统设计，融入作者职业经验中验证过的、有助于 agent 表现的工程手段，例如 Memory、Skills 与 agent 配置体系。\n2. **渐进式工具披露（Progressive tool disclosure）**：支持同时接入多个 MCP 服务器以及工具数量巨大的 MCP（如 Linear 的 70+ 工具），缓解小模型上下文与工具选择压力。\n3. **本地推理与工具链优化**：推理引擎优化可跑 Ternary Bonsai 27B 等更大模型；支持任意 MLX/HuggingFace 模型、Shortcuts 调度与链式 agent loop、设备端 JavaScript 沙箱和本地 web 搜索，开源（Apache License）。\n\n## 质量评分与理由\n\n**7/10**。内容展示了较清晰的痛点分析与多项具体工程能力（MCP 大工具集处理、推理优化、沙箱等），并提供开源仓库链接；但本质为产品自荐，缺少性能基准、内存占用实测、模型质量对比等量化数据，且 HN 热度低（3 分、2 条评论），未经社区验证。",
+  "tags": [
+    "agent",
+    "mcp",
+    "llm",
+    "inference",
+    "open-source"
+  ],
+  "status": "analyzed",
+  "source_item_id": "50732905",
+  "collected_at": "2026-12-03T17:37:09+08:00",
+  "analyzed_at": "2026-12-03T17:45:25+08:00",
+  "model": "mimo-v2.6-pro",
+  "prompt_version": "pipeline-v1",
+  "author": "pamplemeese",
+  "score": 3
+}

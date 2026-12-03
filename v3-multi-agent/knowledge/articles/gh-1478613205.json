@@ -1,0 +1,22 @@
+{
+  "id": "gh-1478613205",
+  "title": "zellige-ai/basinkv — Bounded-VRAM sparse KV-cache serving for llama.cpp, SGLang, and vLLM V1",
+  "source": "github_trending",
+  "source_url": "https://github.com/zellige-ai/basinkv",
+  "summary": "basinkv 是面向 llama.cpp、SGLang 与 vLLM V1 的有界显存稀疏 KV 缓存服务方案，支持 CUDA、ROCm、Metal 等多后端，通过量化与稀疏化在受限显存下提升长上下",
+  "content": "## 概述\n\nzellige-ai/basinkv 是一个以 Python 实现的推理服务组件，专注于为大模型推理框架（llama.cpp、SGLang、vLLM V1）提供**有界显存（Bounded-VRAM）的稀疏 KV 缓存服务**。项目目标是在显存预算受限的条件下，通过稀疏化与量化手段压缩 KV 缓存占用，使长上下文、高并发场景下的推理能够在消费级或资源受限硬件上稳定运行。从仓库 Topics 可见，它覆盖 apple-silicon、cuda、rocm、metal 等多种硬件后端，并涉及 quantization、kv-cache 等核心技术主题。\n\n## 技术亮点\n\n- **跨框架、跨硬件的统一 KV 缓存层**：同时对接 llama.cpp、SGLang 与 vLLM V1 三大主流推理引擎，并支持 CUDA、ROCm 与 Metal（Apple Silicon），具备较强的适配广度。\n- **有界显存约束下的稀疏 KV 缓存**：以显存预算为硬约束管理 KV 缓存生命周期，配合稀疏化策略减少缓存驻留量，降低长序列推理的显存压力。\n- **量化集成**：Topics 显示支持 quantization，可进一步压缩缓存精度，兼顾显存占用与推理质量。\n\n## 质量评分与理由\n\n**8/10**。项目切中长上下文推理中 KV 缓存显存瓶颈这一真实痛点，多框架、多后端支持体现工程完整度；但现有公开信息仅为仓库简介与 Topics，缺少性能基准、量化精度损失评估等实证数据，故未给更高分。",
+  "tags": [
+    "inference",
+    "llm",
+    "framework",
+    "tooling"
+  ],
+  "status": "analyzed",
+  "source_item_id": "1478613205",
+  "collected_at": "2026-12-03T17:37:09+08:00",
+  "analyzed_at": "2026-12-03T17:38:19+08:00",
+  "model": "mimo-v2.6-pro",
+  "prompt_version": "pipeline-v1",
+  "author": "zellige-ai",
+  "score": 153
+}
