@@ -28,6 +28,10 @@ _TAGS_FILE = _REPO_ROOT / "knowledge" / "tags.yaml"
 _ARTICLE_SCHEMA = "article.schema.json"
 _RAW_SCHEMA = "raw.schema.json"
 
+# 派生目录页（workflows/save.py 维护、formatter/router/bot 消费），
+# 顶层是紧凑索引数组而非知识条目，目录扫描时跳过。
+_DERIVED_INDEX_NAME = "index.json"
+
 _ID_PREFIX_BY_SOURCE: dict[str, str] = {
     "hacker_news": "hn",
     "github_trending": "gh",
@@ -162,6 +166,10 @@ def validate_article(entry: Mapping[str, Any]) -> None:
     Raises:
         SchemaValidationError: 存在 Schema 或业务规则错误。
     """
+    if not isinstance(entry, Mapping):
+        raise SchemaValidationError(
+            f"知识条目必须是 JSON 对象，实际 {type(entry).__name__}"
+        )
     errors = _schema_errors(_build_validator(_ARTICLE_SCHEMA), entry)
     errors.extend(_business_errors(entry))
     if errors:
@@ -197,7 +205,9 @@ def _iter_files(path: Path, kind: str) -> Iterable[Path]:
         return
 
     if kind in ("article", "auto"):
-        yield from sorted(path.glob("*.json"))
+        yield from sorted(
+            item for item in path.glob("*.json") if item.name != _DERIVED_INDEX_NAME
+        )
     if kind in ("raw", "auto"):
         yield from sorted(path.glob("*.jsonl"))
 
