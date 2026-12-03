@@ -1,14 +1,14 @@
 """统一的 LLM 调用客户端。
 
-通过环境变量在 DeepSeek、Qwen、OpenAI 等 OpenAI 兼容服务之间切换，
+通过环境变量在 DeepSeek、Qwen、OpenAI、MiMo 等 OpenAI 兼容服务之间切换，
 使用 ``httpx`` 直接访问 ``/chat/completions`` 接口，统一返回
 :class:`LLMResponse` 并附带用量与成本估算能力。
 
 环境变量：
 
 - ``LLM_PROVIDER``：提供商名称，默认 ``deepseek``。
-- ``DEEPSEEK_API_KEY`` / ``DASHSCOPE_API_KEY`` / ``OPENAI_API_KEY``：
-  各提供商对应的 API Key，均可回退到 ``LLM_API_KEY``。
+- ``DEEPSEEK_API_KEY`` / ``DASHSCOPE_API_KEY`` / ``OPENAI_API_KEY`` /
+  ``MIMO_API_KEY``：各提供商对应的 API Key，均可回退到 ``LLM_API_KEY``。
 - ``LLM_BASE_URL`` / ``LLM_MODEL``：全局覆盖 Base URL 与模型名；
   也支持 ``DEEPSEEK_BASE_URL`` 等按提供商覆盖。
 
@@ -100,14 +100,22 @@ _MODEL_PRICING: dict[str, ModelPrice] = {
     "gpt-4.1-mini": ModelPrice(0.40, 1.60),
     "gpt-4.1": ModelPrice(2.00, 8.00),
     "gpt-3.5-turbo": ModelPrice(0.50, 1.50),
+    # MiMo 包月订阅，边际成本为 0
+    "mimo-v2.6-pro": ModelPrice(0.0, 0.0),
+    "mimo-v2.6-flash": ModelPrice(0.0, 0.0),
+    "mimo-v2.6-pro-ultraspeed": ModelPrice(0.0, 0.0),
 }
 
 _CNY_PRICE_PER_MILLION: dict[str, tuple[float, float]] = {
     "deepseek": (1.0, 2.0),
     "qwen": (4.0, 12.0),
     "openai": (150.0, 600.0),
+    "mimo": (0.0, 0.0),
 }
-"""各提供商人民币单价（输入 / 输出，元 / 百万 Token）。"""
+"""各提供商人民币单价（输入 / 输出，元 / 百万 Token）。
+
+MiMo 走包月订阅，边际成本为 0，故计价为 0。
+"""
 
 
 @dataclass(frozen=True)
@@ -145,6 +153,12 @@ _PROVIDER_CONFIGS: dict[str, ProviderConfig] = {
         base_url="https://api.openai.com/v1",
         default_model="gpt-4o-mini",
         api_key_envs=("OPENAI_API_KEY", "LLM_API_KEY"),
+    ),
+    "mimo": ProviderConfig(
+        name="mimo",
+        base_url="https://token-plan-cn.xiaomimimo.com/v1",
+        default_model="mimo-v2.6-pro",
+        api_key_envs=("MIMO_API_KEY", "LLM_API_KEY"),
     ),
 }
 
@@ -547,7 +561,7 @@ def get_provider(name: str | None = None) -> LLMProvider:
     ``LLM_MODEL`` 或 ``<PROVIDER>_BASE_URL`` / ``<PROVIDER>_MODEL`` 覆盖。
 
     Args:
-        name: 提供商名称，可选 ``deepseek`` / ``qwen`` / ``openai``。
+        name: 提供商名称，可选 ``deepseek`` / ``qwen`` / ``openai`` / ``mimo``。
 
     Returns:
         初始化完成的提供商实例。
@@ -591,7 +605,7 @@ def create_provider(name: str | None = None) -> LLMProvider:
     这是 :func:`get_provider` 的公开别名，便于流水线以统一命名调用。
 
     Args:
-        name: 提供商名称，可选 ``deepseek`` / ``qwen`` / ``openai``。
+        name: 提供商名称，可选 ``deepseek`` / ``qwen`` / ``openai`` / ``mimo``。
 
     Returns:
         初始化完成的提供商实例。

@@ -10,7 +10,8 @@
 //
 // 占位符与 v4-production/.env 的对应关系（见 v4 AGENTS.md §8）：
 //   ${TELEGRAM_BOT_TOKEN}    TELEGRAM_BOT_TOKEN
-//   ${LLM_API_KEY}           LLM_API_KEY
+//   ${MIMO_API_KEY}          MIMO_API_KEY（小米 MiMo 包月）
+//   ${LLM_API_KEY}           LLM_API_KEY（DeepSeek 兜底时用）
 //   ${LLM_BASE_URL}          LLM_BASE_URL
 //   ${OPENCLAW_GATEWAY_TOKEN} 自定义强随机串，仅本机 Gateway 认证用
 {
@@ -36,13 +37,19 @@
     "defaults": {
       "workspace": "D:\\ai-knowledge-base\\v4-production\\openclaw",
       "models": {
+        "mimo/mimo-v2.6-pro": {
+          "alias": "MiMo"
+        },
         "deepseek/deepseek-v4-pro": {
           "alias": "DeepSeek"
         }
       },
       "model": {
-        // @deepseek:default 对应文件末尾 auth.profiles 的密钥档案
-        "primary": "deepseek/deepseek-v4-pro@deepseek:default"
+        // 主力：MiMo 包月。自定义 provider 的模型引用【不要】挂 @profile
+        // （手工档案会报 selected_auth_profile_unavailable），直接引用即可，
+        // 密钥用 models.providers.mimo.apiKey。
+        // 要切回 DeepSeek：改回 "deepseek/deepseek-v4-pro@deepseek:default"
+        "primary": "mimo/mimo-v2.6-pro"
       }
     },
     "entries": {
@@ -56,22 +63,36 @@
     }
   },
 
-  // ── 模型：DeepSeek 主力，凭据走 .env（LLM_*） ──
+  // ── 模型：MiMo 主力（包月，OpenAI 兼容），DeepSeek 兜底 ──
+  // 注意：自定义 provider 必须在 models[] 显式登记模型（空数组只对插件型
+  // provider 生效），且模型引用不要挂手工 @profile（会报 unavailable），
+  // 直接用 provider 的 apiKey 即可。
   "models": {
     "mode": "merge",
     "providers": {
+      "mimo": {
+        "api": "openai-completions",
+        "baseUrl": "https://token-plan-cn.xiaomimimo.com/v1",
+        "apiKey": "${MIMO_API_KEY}",
+        "models": [
+          { "id": "mimo-v2.6-pro", "name": "mimo-v2.6-pro" },
+          { "id": "mimo-v2.6-flash", "name": "mimo-v2.6-flash" },
+          { "id": "mimo-v2.6-pro-ultraspeed", "name": "mimo-v2.6-pro-ultraspeed" }
+        ]
+      },
       "deepseek": {
         "api": "openai-completions",
         "baseUrl": "${LLM_BASE_URL}",
         "apiKey": "${LLM_API_KEY}",
-        // 留空则用 agents.defaults.models 的别名表（deepseek-v4-pro）
         "models": []
       }
     }
   },
 
-  // ── 密钥档案：供 models/agents 以 @deepseek:default 引用 ──
+  // ── 密钥档案：供 models/agents 以 @<provider>:default 引用 ──
   // 值可先在部署机手动填入；更稳妥的做法是 openclaw wizard 托管。
+  // 注意：自定义 provider（如 mimo）不要加手工档案 —— 会报
+  // selected_auth_profile_unavailable，密钥直接放 models.providers.apiKey。
   "auth": {
     "profiles": {
       "deepseek:default": {
@@ -114,7 +135,8 @@
     "alsoAllow": ["read"],
     "web": {
       "search": {
-        "provider": "deepseek",
+        // DuckDuckGo 免 key 零成本；DeepSeek 搜索按次计费，不再使用
+        "provider": "duckduckgo",
         "enabled": true
       }
     }

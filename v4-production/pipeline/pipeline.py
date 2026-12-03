@@ -71,7 +71,8 @@ _DEFAULT_LIMIT = 20
 _DEFAULT_LOOKBACK_DAYS = 7
 _DEFAULT_TEMPERATURE = 0.2
 _DEFAULT_MAX_RETRIES = 3
-_ANALYSIS_MAX_TOKENS = 1400
+# MiMo 等推理模型先产出 reasoning_content 再写正文，上限需给推理留余量。
+_ANALYSIS_MAX_TOKENS = 4000
 _HTTP_TIMEOUT_SECONDS = 30.0
 _PROMPT_VERSION = "pipeline-v1"
 _USER_AGENT = "ai-knowledge-base-pipeline/0.1"

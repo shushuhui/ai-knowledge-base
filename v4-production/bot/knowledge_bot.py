@@ -719,7 +719,7 @@ class LLMReranker:
     接项目自带客户端::
 
         from pipeline.model_client import quick_chat
-        reranker = LLMReranker(lambda p: quick_chat(p, max_tokens=64).content)
+        reranker = LLMReranker(lambda p: quick_chat(p, max_tokens=256).content)
     """
 
     def __init__(self, complete: Callable[[str], str], top_n: int = 5) -> None:

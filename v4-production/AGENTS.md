@@ -14,7 +14,7 @@
 | --- | --- |
 | 运行时 | Python 3.12 |
 | 编排 | LangGraph（**唯一运行时编排者**；OpenCode 仅作开发 Copilot） |
-| 模型 | 主 DeepSeek（`deepseek-chat`）、备 Qwen（`qwen-plus`） |
+| 模型 | 主 MiMo（`mimo-v2.6-pro`，包月 OpenAI 兼容端点）、备 DeepSeek / Qwen |
 | 分发 | `python-telegram-bot`、飞书 `lark-oapi` |
 | 采集 | GitHub Search API、Hacker News Firebase API |
 | 存储 | JSON 文件为真相源 + SQLite 可重建索引 |
@@ -159,7 +159,7 @@ gate 不通过 → status=discarded（记 discard_reason）
 
 ## 8. 环境变量与配置
 
-密钥仅走环境变量（模板 `.env.example`）：`TELEGRAM_BOT_TOKEN`、`TELEGRAM_TARGET_CHAT_ID`、`TELEGRAM_ADMIN_CHAT_ID`、`FEISHU_APP_ID`、`FEISHU_APP_SECRET`、`FEISHU_TARGET`、`GITHUB_TOKEN`、`LLM_API_KEY`、`LLM_BASE_URL`、`LLM_MODEL`、`LLM_FALLBACK_API_KEY`、`LLM_FALLBACK_BASE_URL`。
+密钥仅走环境变量（模板 `.env.example`）：`TELEGRAM_BOT_TOKEN`、`TELEGRAM_TARGET_CHAT_ID`、`TELEGRAM_ADMIN_CHAT_ID`、`FEISHU_APP_ID`、`FEISHU_APP_SECRET`、`FEISHU_TARGET`、`GITHUB_TOKEN`、`MIMO_API_KEY`、`DEEPSEEK_API_KEY`、`DASHSCOPE_API_KEY`、`LLM_API_KEY`、`LLM_BASE_URL`、`LLM_MODEL`、`LLM_FALLBACK_API_KEY`、`LLM_FALLBACK_BASE_URL`。
 
 - 非敏感配置（调度、条数上限、阈值、告警渠道）放 `config.toml`。
 - 启动时校验必需变量，缺失即 fail-fast。
