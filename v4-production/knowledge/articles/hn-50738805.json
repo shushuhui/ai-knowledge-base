@@ -1,0 +1,20 @@
+{
+  "id": "hn-50738805",
+  "title": "Iran threatens to attack AI data centers; US residents send facility addresses",
+  "source": "hacker_news",
+  "source_url": "https://www.tomshardware.com/tech-industry/data-centers/iran-threatens-to-attack-ai-data-centers-disgruntled-us-residents-send-addresses-to-facilities-to-target-users-pitch-sites-in-texas-arizona-ohio-and-louisiana",
+  "summary": "Hacker News 热帖：伊朗威胁袭击 AI 数据中心，部分美国不满居民在社交平台公布德州、亚利桑那等地设施地址，引发对 AI 基础设施物理安全的关注。",
+  "content": "## 概述\n\n该内容来自 Hacker News（热度 36 分，20 条评论），指向 Tom's Hardware 的一篇报道。文章背景是伊朗方面发出针对 AI 数据中心的袭击威胁，与此同时，一些对数据中心建设不满的美国居民（来源标注为 cdrnsf 提交）在网络上公开传播相关设施的具体地址，涉及德克萨斯、亚利桑那、俄亥俄和路易斯安那等州，等于为潜在攻击者提供了目标信息。此事反映出 AI 算力设施快速扩张带来的社会阻力（噪声、耗电、土地占用等）与地缘政治风险交织的问题。\n\n## 技术亮点\n\n1. **AI 基础设施成为高价值战略目标**：大型 AI 数据中心承载训练与推理负载，是大模型产业链的核心节点，其物理安全已上升为国家安全议题。\n2. **社会工程与开源情报风险**：公众自发传播设施地址的行为，实质构成 OSINT（公开来源情报）泄露，放大了物理攻击面，凸显设施选址与信息披露管控的重要性。\n3. **社区讨论价值**：HN 上 20 条评论围绕数据中心本地化影响与安全对策展开，具有一定的舆论参考意义。\n\n## 质量评分与理由\n\n本文更接近社会/安全新闻而非技术内容，且给定信息仅为 HN 提交元数据（标题、URL、热度），缺少正文细节、技术方案或数据支撑，无法深入验证事实，故评分偏低。\n\n## 质量评分\n\n3/10 — 内容仅为新闻提交元数据，无正文、技术方案或数据支撑，与 AI 技术本身关联较弱。",
+  "tags": [
+    "safety",
+    "llm"
+  ],
+  "status": "analyzed",
+  "source_item_id": "50738805",
+  "collected_at": "2026-12-03T15:24:46+08:00",
+  "analyzed_at": "2026-12-03T15:31:46+08:00",
+  "model": "mimo-v2.6-pro",
+  "prompt_version": "pipeline-v1",
+  "author": "cdrnsf",
+  "score": 36
+}

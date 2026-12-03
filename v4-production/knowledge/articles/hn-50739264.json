@@ -1,0 +1,20 @@
+{
+  "id": "hn-50739264",
+  "title": "Ask: Devin AI Replacement?",
+  "source": "hacker_news",
+  "source_url": "https://www.agentconnect.md/",
+  "summary": "Hacker News 上一则关于 Devin AI 替代方案的提问帖（Ask 帖），由 Mark20Builds 发布，指向 agentconnect.md，仅获 2 分、2 条评论，未提供具体技术",
+  "content": "## 概述\n本条目来自 Hacker News，标题为“Ask: Devin AI Replacement?”，属于社区提问类帖子，由用户 Mark20Builds 发布，正文指向站点 https://www.agentconnect.md/。截至抓取时，该帖热度仅为 2 分、2 条评论，交互度极低。现有信息仅包含标题、链接与帖子元数据，未包含正文内容、架构说明、基准测试结果或产品文档，因此无法确认被推荐的“Devin 替代方案”具体是何种产品或开源项目。\n\n## 技术亮点\n1. **问题聚焦明确**：帖子针对 Devin 这一知名编码智能体（coding agent）的替代品征集建议，主题与自主编码智能体赛道相关，对关注 agent 工具选型的读者具有一定检索价值。\n2. **线索入口单一**：唯一可追溯的技术线索为 agentconnect.md 这一外部链接，但正文未摘录该站点的核心能力、定价或技术栈，信息链不完整。\n3. **缺少实证支撑**：帖内未提供任何基准对比、代码示例、评测指标或可复现实验，无法据此判断候选方案的实际编码能力与可靠性。\n\n## 质量评分与理由\n综合评分为 2/10。理由：该条目只是热度极低的社区提问，缺乏正文、技术细节与实证数据，作为技术知识来源的信息密度和可信度均十分有限，仅可作为线索起点，不能作为技术依据。",
+  "tags": [
+    "agent",
+    "coding-agent"
+  ],
+  "status": "analyzed",
+  "source_item_id": "50739264",
+  "collected_at": "2026-12-03T15:56:00+08:00",
+  "analyzed_at": "2026-12-03T16:05:44+08:00",
+  "model": "mimo-v2.6-pro",
+  "prompt_version": "pipeline-v1",
+  "author": "Mark20Builds",
+  "score": 2
+}

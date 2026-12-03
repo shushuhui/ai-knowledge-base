@@ -1,0 +1,21 @@
+{
+  "id": "hn-50735139",
+  "title": "Plato's Key: One Rotation Lets One LLM Use Another's Memory",
+  "source": "hacker_news",
+  "source_url": "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key",
+  "summary": "斯坦福 Hazy Research 博客文章《Plato's Key：一次旋转让一个 LLM 使用另一个的记忆》，Hacker News 热度 3，无评论。当前仅有标题与链接元数据，无正文细节可供核实",
+  "content": "## 概述\n\n该内容来自 Hacker News 转载的斯坦福 Hazy Research 博客文章，标题为 *Plato's Key: One Rotation Lets One LLM Use Another's Memory*。目前可获取的信息仅包括标题、作者（cybermango）、链接与热度数据（3 分、0 条评论），正文内容未在给定材料中提供，因此以下技术亮点均基于标题语义的有限推断，不代表已核实的实现细节。\n\n## 技术亮点（基于标题推断，未核实）\n\n1. **跨模型记忆复用**：标题暗示一种机制，使一个大语言模型能够调用或复用另一个模型的“记忆”，可能涉及权重、缓存状态或表示层面的共享。\n2. **单次旋转操作（One Rotation）**：核心方法据称只需一次旋转变换即可完成对齐或映射，若属实则意味着极低的适配开销，与线性表示对齐（如表示空间中的正交变换）研究方向相关。\n3. **方法命名与来源**：“Plato's Key” 的隐喻命名及 Hazy Research 出处，通常指向表示学习或高效训练/推理方向的研究型博文。\n\n## 质量评分与理由\n\n**评分：3/10**\n\n给定材料仅含标题与元数据，无摘要、方法描述、实验结果或基准数据，无法验证标题所宣称的技术能力；同时热度低（3 分）且零评论，缺少社区反馈。内容本身若被完整获取可能有价值，但就当前可分析的信息量而言，技术密度与可信度证据均不足。",
+  "tags": [
+    "llm",
+    "embedding",
+    "inference"
+  ],
+  "status": "analyzed",
+  "source_item_id": "50735139",
+  "collected_at": "2026-12-03T15:24:46+08:00",
+  "analyzed_at": "2026-12-03T15:35:14+08:00",
+  "model": "mimo-v2.6-pro",
+  "prompt_version": "pipeline-v1",
+  "author": "cybermango",
+  "score": 3
+}

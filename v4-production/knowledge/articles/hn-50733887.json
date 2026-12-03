@@ -1,0 +1,21 @@
+{
+  "id": "hn-50733887",
+  "title": "I tried billing LLM inference by the GPU-hour; it ended up tracking per-token",
+  "source": "hacker_news",
+  "source_url": "https://davidbarajas.com/writing/tokens-are-just-gpu-seconds-in-disguise/",
+  "summary": "一篇来自 Hacker News 的文章链接，标题探讨按 GPU 小时为 LLM 推理计费的尝试，最终发现其实际等价于按 token 计费。目前仅有标题与链接，正文内容未提供。",
+  "content": "## 概述\n\n本文来自 Hacker News（作者 dabbz，热度 3 分，1 条评论），标题为《I tried billing LLM inference by the GPU-hour; it ended up tracking per-token》，指向文章《Tokens are just GPU-seconds in disguise》（davidbarajas.com）。从标题可以推断，作者尝试按 GPU 小时对 LLM 推理进行计费，却发现这种计费方式最终仍会与按 token 计量对齐。但由于当前仅有标题、URL 与讨论链接，正文的具体论证、实验数据与结论细节均未提供，以下亮点为基于标题的合理推断，不代表原文实际内容。\n\n## 技术亮点（基于标题推断）\n\n1. **计费模型对比视角**：文章触及 LLM 推理服务中两种主流计费口径——按 GPU 时间（资源占用）与按 token（产出量）——之间的关系，这是推理成本核算与定价策略中的实际问题。\n2. **成本换算的等价性**：标题暗示 GPU 秒数与 token 数之间存在近似线性或可换算的关系（即“token 是 GPU 秒的伪装”），这与推理吞吐量受模型、批处理、序列长度影响的工程现实相关。\n3. **实践导向的验证**：作者以亲身尝试（billing by GPU-hour）的方式得出结论，属于实践型而非纯理论型内容。\n\n## 质量评分与理由\n\n评分：4/10。\n\n基于现有信息，该内容仅提供标题与外部链接，缺少可核实的正文、数据与实验细节，无法验证其论证质量；Hacker News 热度仅 3 分、1 条评论，社区关注度有限。",
+  "tags": [
+    "llm",
+    "inference",
+    "tooling"
+  ],
+  "status": "analyzed",
+  "source_item_id": "50733887",
+  "collected_at": "2026-12-03T15:24:46+08:00",
+  "analyzed_at": "2026-12-03T15:34:49+08:00",
+  "model": "mimo-v2.6-pro",
+  "prompt_version": "pipeline-v1",
+  "author": "dabbz",
+  "score": 3
+}

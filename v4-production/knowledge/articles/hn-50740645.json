@@ -1,0 +1,19 @@
+{
+  "id": "hn-50740645",
+  "title": "AI Makes Individuals Faster but Teams Slower",
+  "source": "hacker_news",
+  "source_url": "https://hbr.org/2026/12/ai-makes-individuals-faster-but-teams-slower",
+  "summary": "HBR 文章链接《AI 让个人更快，却让团队更慢》，仅有标题与 Hacker News 讨论入口，无正文内容，无法展开技术分析。",
+  "content": "## 概述\n本次待分析内容仅包含一条 Hacker News 条目：标题《AI Makes Individuals Faster but Teams Slower》指向 HBR 的一篇文章链接，附带讨论页地址、7 点热度与 2 条评论。输入中**不包含文章正文、实验数据、方法描述或引用来源**，因此无法就其观点进行实质性评估。\n\n## 技术亮点\n- 选题方向值得关注：该标题暗示 AI 辅助工具可能提升个人产出，却在协作层面引入额外成本（如评审负担、沟通碎片化），但正文缺失，无法验证其论据与数据基础。\n- 唯一可确认的元信息来自 Hacker News 条目（热度 7、2 条评论），参与度较低，尚不足以判断社区对该观点的接受程度。\n- 无任何模型、数据集、基准或实现细节可供技术分析。\n\n## 质量评分与理由\n质量评分为 **3/10**。可分析的技术信息几乎为零，所有内容均为外部链接与讨论元数据，无法进行严谨的技术论证或复现性判断。",
+  "tags": [
+    "evaluation"
+  ],
+  "status": "analyzed",
+  "source_item_id": "50740645",
+  "collected_at": "2026-12-03T15:24:46+08:00",
+  "analyzed_at": "2026-12-03T15:32:27+08:00",
+  "model": "mimo-v2.6-pro",
+  "prompt_version": "pipeline-v1",
+  "author": "cdrnsf",
+  "score": 7
+}

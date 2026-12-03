@@ -1,0 +1,20 @@
+{
+  "id": "hn-50740691",
+  "title": "Show HN: I built an AI website generator with 38 minutes of human input",
+  "source": "hacker_news",
+  "source_url": "https://60devminutes.substack.com/p/can-ai-build-a-one-stop-shop-for",
+  "summary": "Hacker News 上的 Show HN 帖子，作者 xMKx 分享了仅用 38 分钟人工输入即可生成网站的 AI 工具，热度仅 2 分、1 条评论，可用技术细节极为有限。",
+  "content": "## 概述\n\n本文是一条来自 Hacker News 的 Show HN 分享，作者 xMKx 介绍了自建的 AI 网站生成器，其卖点是全程仅需 38 分钟的人类输入即可完成网站构建，目标指向\"一站式\"建站体验。原始内容为 Substack 文章链接，附带 HN 评论页。目前该帖仅获得 2 个 points 和 1 条评论，讨论度很低。\n\n## 技术亮点（基于标题与简介可推断）\n\n1. **极低人工介入成本**：强调 38 分钟人类输入，突出自动化程度，减少人工搭建网站的时间开销。\n2. **一站式生成流程**：定位为 one-stop shop，暗示从页面结构到内容的端到端生成能力。\n3. **个人开发者实测导向**：以 Show HN 形式发布，属于开发者动手实践型项目展示，而非系统性技术论文。\n\n## 质量评分与理由\n\n**评分：3/10**\n\n现有信息仅包含标题、链接与热度数据，未提供架构设计、模型选型、提示工程细节、评测指标或可复现步骤；热度仅 2 分、1 条评论，社区验证度低。内容更接近产品自荐而非技术分享，可分析的实质性技术信息严重不足，故评分偏低。",
+  "tags": [
+    "agent",
+    "tooling"
+  ],
+  "status": "analyzed",
+  "source_item_id": "50740691",
+  "collected_at": "2026-12-03T15:56:00+08:00",
+  "analyzed_at": "2026-12-03T16:06:28+08:00",
+  "model": "mimo-v2.6-pro",
+  "prompt_version": "pipeline-v1",
+  "author": "xMKx",
+  "score": 2
+}

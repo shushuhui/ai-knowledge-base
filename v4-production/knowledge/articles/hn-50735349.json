@@ -1,0 +1,21 @@
+{
+  "id": "hn-50735349",
+  "title": "The tokenmaxxing era is over. Keep agent loops running for less",
+  "source": "hacker_news",
+  "source_url": "https://falconer.com/notes/agent-loops-cost/",
+  "summary": "一篇来自 Hacker News 的短文链接，讨论'tokenmaxxing 时代'结束，主张以更低成本维持 agent 循环运行。热度较低（3 分、1 条评论），内容细节有限，主要涉及 agent ",
+  "content": "## 概述\n该内容为 Hacker News 上分享的一篇文章（来源 falconer.com），标题为《The tokenmaxxing era is over. Keep agent loops running for less》，作者 quinndupies。文章主题指向 LLM agent 循环的 token 成本问题，暗示过去那种通过消耗大量 token 提升 agent 能力的'堆 token'路线正在被更经济的运行方式取代。然而，仅凭标题与简介无法确认文章的具体技术方案、数据或实现细节。\n\n## 技术亮点\n- **成本视角切入 agent 运行**：从 token 消耗成本出发审视 agent 循环（agent loop）的持续运行问题，属于 agent 推理成本优化的实际工程关注点。\n- **触及行业趋势判断**：提出'tokenmaxxing 时代结束'的观点，可能涉及模型效率、上下文管理或循环控制等方向的讨论。\n\n## 质量评分与理由\n评分：3/10。由于仅能获取标题、链接与基础元数据，无正文、技术细节、实验数据或代码支撑，无法验证其论点的可靠性；热度也较低（3 分、1 条评论），社区讨论度有限。",
+  "tags": [
+    "agent",
+    "inference",
+    "llm"
+  ],
+  "status": "analyzed",
+  "source_item_id": "50735349",
+  "collected_at": "2026-12-03T15:24:46+08:00",
+  "analyzed_at": "2026-12-03T15:35:24+08:00",
+  "model": "mimo-v2.6-pro",
+  "prompt_version": "pipeline-v1",
+  "author": "quinndupies",
+  "score": 3
+}

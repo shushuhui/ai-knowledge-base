@@ -1,0 +1,23 @@
+{
+  "id": "hn-50740545",
+  "title": "Show HN: A local SQL workspace for CSVs and databases, for you and your AI agent",
+  "source": "hacker_news",
+  "source_url": "https://news.ycombinator.com/item?id=50740545",
+  "summary": "Superintendent 是一款本地运行的桌面 SQL 工作台，支持导入超大 CSV 并与 Postgres、MySQL 等数据库连接查询，内置网格浏览与单元格编辑，可通过 MCP 或 CLI 接",
+  "content": "## 概述\n\nSuperintendent 是作者 Tanin 在 Stripe 做 CSV 与数据库对账的经验基础上，从零重写并以 MIT 协议开源的本地桌面应用。它将 CSV 导入（最高 40GB，自动清洗列名与类型）、多数据库连接（Postgres、MySQL、SQLite、ClickHouse、Snowflake）、纯 SQL 联合查询、百万级行网格浏览与单元格编辑集成在同一窗口，支持保存工作区并在数据迁移后重跑校验。全部本地运行、无需账号。\n\n## 技术亮点\n\n- **大数据量 CSV 处理与类型推断**：针对脚本方式需反复手工修列名/类型、终端逐百行读结果的痛点，自动完成列名与类型清洗，并支持超大文件与流畅滚动。\n- **多源 SQL 联合查询**：以 SQL 将 CSV 与多种关系型/分析型数据库（含 Snowflake、ClickHouse）join，适合跨系统数据对账场景。\n- **AI agent 原生协作**：可经 MCP 连接任意 agent，或调用本机已安装的 Claude Code / Codex CLI，agent 与用户共享同一工作区，便于观察并纠正其操作。\n\n## 质量评分与理由\n\n该内容为 Show HN 自荐帖，提供了清晰的使用痛点、具体功能细节（40GB 上限、支持的数据库列表）、开源仓库与官网链接，可验证性较好；但目前热度仅 2 分、零评论，缺少第三方反馈与独立评测，且为早期版本（Linux 未支持）。因此给 6 分。\n\n## 质量评分\n\n6/10 — 自荐帖功能描述具体且提供开源仓库与官网链接，但社区互动极少、缺少第三方验证，无法评估实际使用效果。",
+  "tags": [
+    "mcp",
+    "agent",
+    "tooling",
+    "open-source",
+    "framework"
+  ],
+  "status": "analyzed",
+  "source_item_id": "50740545",
+  "collected_at": "2026-12-03T15:56:00+08:00",
+  "analyzed_at": "2026-12-03T16:06:15+08:00",
+  "model": "mimo-v2.6-pro",
+  "prompt_version": "pipeline-v1",
+  "author": "tanin",
+  "score": 2
+}

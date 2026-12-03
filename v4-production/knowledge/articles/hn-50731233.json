@@ -1,0 +1,19 @@
+{
+  "id": "hn-50731233",
+  "title": "SubQSavant: 4M Context Window LLM",
+  "source": "hacker_news",
+  "source_url": "https://subq.ai/",
+  "summary": "Hacker News 上的一条链接，指向 SubQSavant 项目（subq.ai），标题称其为拥有 400 万上下文窗口的大语言模型。帖子获 56 分、15 条评论，但给定信息中未包含任何技术细",
+  "content": "## 概述\n\n本次分析的输入仅来自 Hacker News 的一条分享条目：标题为「SubQSavant: 4M Context Window LLM」，作者 sunbum，链接指向 https://subq.ai/，热度 56 分，附 15 条评论。给定信息中没有项目正文、模型架构、训练方法、评测结果或开源许可证等内容，因此无法核实「4M 上下文窗口」这一说法的技术依据（例如采用何种注意力机制、位置编码扩展方式或推理侧上下文管理策略）。\n\n## 技术亮点\n\n1. **超长上下文宣称**：标题声明 4M（四百万）token 级上下文窗口，若属实则显著高于常见开源模型的上下文长度，是该条目唯一可提取的技术信息点。\n2. **信息可得性有限**：除标题与链接外，材料未提供任何实现细节、基准测试（如 needle-in-a-haystack、RULER）或成本/延迟数据，无法进一步分析。\n\n## 质量评分与理由\n\n**3/10**。条目仅包含标题、链接与热度元数据，缺少可验证的技术内容与数据来源，尚不足以支撑对模型能力、工程质量或实际效果的评估；建议读者查看原网站与 HN 评论区获取一手资料后再做判断。",
+  "tags": [
+    "llm"
+  ],
+  "status": "analyzed",
+  "source_item_id": "50731233",
+  "collected_at": "2026-12-03T15:24:46+08:00",
+  "analyzed_at": "2026-12-03T15:30:52+08:00",
+  "model": "mimo-v2.6-pro",
+  "prompt_version": "pipeline-v1",
+  "author": "sunbum",
+  "score": 56
+}

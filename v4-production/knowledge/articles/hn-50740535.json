@@ -1,0 +1,21 @@
+{
+  "id": "hn-50740535",
+  "title": "Agent harnesses need their eBPF",
+  "source": "hacker_news",
+  "source_url": "https://ut-infraai.github.io/2026/12/01/agent-harnesses-need-their-ebpf/",
+  "summary": "来自 Hacker News 的文章《Agent harnesses need their eBPF》，讨论为智能体运行框架引入 eBPF 的思路。当前仅有标题与元数据，无正文内容可供分析。",
+  "content": "## 概述\n该条目来自 Hacker News，标题为 **Agent harnesses need their eBPF**，作者 ronyw7，热度 96 分、19 条评论，指向一篇托管于 ut-infraai.github.io 的文章。从标题可以推断，文章主张智能体运行框架（agent harness）借鉴 eBPF 这一内核级可观测性与沙箱机制，用于智能体的监控、隔离或资源管控，但当前提供的内容仅包含标题、链接与互动数据，未包含任何正文段落。\n\n## 技术亮点（基于标题推断，未获正文验证）\n1. **跨领域结合**：将系统底层技术 eBPF 与 AI 智能体运行时框架结合，属于较新颖的工程方向。\n2. **可观测性与安全**：eBPF 通常用于内核级追踪与沙箱，若应用于 agent harness，可能解决智能体行为审计与隔离问题。\n3. **基础设施视角**：托管于 UT InfraAI 组织站点，暗示内容偏向 AI 基础设施实践。\n\n## 质量评分与理由\n质量评分为 **5/10**。现有信息仅为标题与元数据，缺乏可验证的技术细节、代码、数据或结论，无法评估论证的充分性与正确性；热度与评论数反映一定社区关注度，但不构成技术质量证据。",
+  "tags": [
+    "agent",
+    "tooling",
+    "framework"
+  ],
+  "status": "analyzed",
+  "source_item_id": "50740535",
+  "collected_at": "2026-12-03T15:24:46+08:00",
+  "analyzed_at": "2026-12-03T15:30:38+08:00",
+  "model": "mimo-v2.6-pro",
+  "prompt_version": "pipeline-v1",
+  "author": "ronyw7",
+  "score": 96
+}

@@ -1,0 +1,21 @@
+{
+  "id": "hn-50725016",
+  "title": "Heretic: Complete Guide to Automatic LLM Censorship Removal",
+  "source": "hacker_news",
+  "source_url": "https://explainx.ai/blog/heretic-llm-abliteration-guide-2026",
+  "summary": "文章介绍 Heretic：一套自动移除 LLM 拒绝行为（abliteration）的完整指南，涵盖以权重改写方式解除模型审查限制的方法，属开源社区中的越狱/去对齐实践，安全性与合规风险较高，热度与讨",
+  "content": "## 概述\n本文是一篇关于 Heretic 的完整指南，主题为“自动移除 LLM 审查机制”（automatic LLM censorship removal），即社区常说的 abliteration——通过修改模型权重削弱或删除拒绝应答方向，使模型不再拒绝敏感请求。内容以教程形式展开，面向希望自行解除模型拒绝行为的使用者。\n\n## 技术亮点\n- **自动化流程**：标题强调 “Complete Guide” 与 “Automatic”，意味着文档提供从准备到执行的成套步骤，降低手工修改权重的门槛。\n- **聚焦权重层干预**：与提示词绕过不同，此类方法直接作用于模型参数，属于模型层面而非提示层面的改写思路。\n- **面向可复现实践**：以指南体裁编写，倾向于给出可按步骤操作的流程说明。\n\n## 质量评分与理由\n**4/10**。从现有信息看，该文发布于独立博客，Hacker News 热度仅 4 分、0 条评论，缺乏同行讨论与验证；同时主题涉及移除安全护栏，存在明显的安全与合规风险，技术论据与效果评估信息在已知材料中未见呈现。",
+  "tags": [
+    "llm",
+    "safety",
+    "fine-tuning"
+  ],
+  "status": "analyzed",
+  "source_item_id": "50725016",
+  "collected_at": "2026-12-03T15:56:00+08:00",
+  "analyzed_at": "2026-12-03T16:03:25+08:00",
+  "model": "mimo-v2.6-pro",
+  "prompt_version": "pipeline-v1",
+  "author": "Alien1Being",
+  "score": 4
+}

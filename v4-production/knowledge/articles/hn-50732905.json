@@ -1,0 +1,23 @@
+{
+  "id": "hn-50732905",
+  "title": "Show HN: Resident – another Local LLM app (that tries not to suck)",
+  "source": "hacker_news",
+  "source_url": "https://getresident.app",
+  "summary": "Resident 是一款开源 iOS 本地 LLM 应用，面向内存受限的小模型提供 agent 运行框架，支持加载 70+ MCP 工具、技能与记忆、渐进式工具披露、Shortcuts 编排及 JS ",
+  "content": "## 概述\nResident 是作者 pamplemeese 发布在 Hacker News（Show HN，3 分）的开源 iOS 本地智能体应用，定位为设备上的“常驻 agent”。作者在试用近 15 款本地 LLM 应用后，认为现有产品要么模型支持受限、要么 UX 糟糕、要么在连接真实 MCP 服务器（如含 70+ 工具的 Linear）时崩溃，因而自行构建了一个为小内存模型（最低约 1GB）设计的 agent 运行框架。\n\n## 技术亮点\n- **面向小模型的 harness 与推理优化**：支持运行 HuggingFace 上任意 MLX 模型，并通过推理引擎优化跑起 Ternary Bonsai 27B 这类更大的模型。\n- **MCP 工具与渐进式披露**：可加载 70+ MCP 工具，采用渐进式工具披露以适配多个/大型 MCP 服务器，缓解小模型上下文与工具选择压力。\n- **Agent 能力与本地执行**：提供记忆、技能与 agent 配置，支持 Shortcuts 调度与编排 agent loop，并内置设备端 JavaScript 沙箱与网页搜索。\n\n## 质量评分与理由\n质量评分：6/10。内容具体且功能描述清晰，附有 GitHub README（Apache 开源）与 App Store 链接，但目前热度低（3 分、2 条评论），缺少基准测试、性能数据与第三方验证。",
+  "tags": [
+    "agent",
+    "mcp",
+    "llm",
+    "open-source",
+    "inference"
+  ],
+  "status": "analyzed",
+  "source_item_id": "50732905",
+  "collected_at": "2026-12-03T15:24:46+08:00",
+  "analyzed_at": "2026-12-03T15:34:19+08:00",
+  "model": "mimo-v2.6-pro",
+  "prompt_version": "pipeline-v1",
+  "author": "pamplemeese",
+  "score": 3
+}

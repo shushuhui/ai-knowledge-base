@@ -1,0 +1,20 @@
+{
+  "id": "hn-50729800",
+  "title": "Frontier LLM behavior changed in 2026",
+  "source": "hacker_news",
+  "source_url": "https://vegardstikbakke.com/llm-evolution-2026/",
+  "summary": "Hacker News 上一则关于 2026 年前沿 LLM 行为变化的外链投稿，仅含标题、链接与 3 分热度等元数据，未提供正文内容、实验或数据，无法验证具体结论。",
+  "content": "## 概述\n本文材料来自 Hacker News 的一条投稿，标题为《Frontier LLM behavior changed in 2026》，指向 vegardstikbakke.com 的一篇个人博客文章。当前可用信息仅包含文章 URL、评论区链接、3 点热度与 0 条评论等元数据，正文、论证过程、测试方法与结论均未被提供，因此无法判断所谓“前沿 LLM 行为变化”的具体含义，也无法核实其是否有数据支撑。\n\n## 技术亮点\n- **主题方向**：聚焦前沿大语言模型在 2026 年的行为变化，属于对模型能力或输出模式的观察性讨论，与模型评测相关。\n- **社区反馈信号弱**：热度仅 3 分、评论 0 条，显示该内容在 HN 社区尚未引发讨论与验证，缺乏同行评议层面的交叉印证。\n\n## 质量评分与理由\n评分：2/10。\n\n材料缺少任何可分析的技术正文：无方法、无基准、无数据、无结果，仅有外部链接与标题；标题中的时间断言与行为变化结论均无证据可查，故只能给出较低评分。",
+  "tags": [
+    "llm",
+    "evaluation"
+  ],
+  "status": "analyzed",
+  "source_item_id": "50729800",
+  "collected_at": "2026-12-03T15:24:46+08:00",
+  "analyzed_at": "2026-12-03T15:33:54+08:00",
+  "model": "mimo-v2.6-pro",
+  "prompt_version": "pipeline-v1",
+  "author": "tosh",
+  "score": 3
+}

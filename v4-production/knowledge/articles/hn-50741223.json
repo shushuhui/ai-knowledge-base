@@ -1,0 +1,20 @@
+{
+  "id": "hn-50741223",
+  "title": "Filmmakers aim to release Val Kilmer AI-generated performance next year",
+  "source": "hacker_news",
+  "source_url": "https://www.reuters.com/lifestyle/filmmakers-aim-release-val-kilmer-ai-generated-performance-next-year-2026-12-02/",
+  "summary": "路透社报道：电影制作方计划于明年发布由AI生成的已故演员Val Kilmer的表演，属AI合成/数字人复活案例，技术细节有限。",
+  "content": "## 概述\n该内容来自 Hacker News（2 分热度、1 条评论），指向路透社一篇生活方式类报道：电影制作方计划于 2026 年发布由 AI 生成的已故演员 Val Kilmer 的表演。内容属于 AI 合成媒体（语音/影像重建）在影视产业的应用案例，而非技术论文或工程实践。\n\n## 技术亮点\n1. **AI 生成表演的产业落地**：展示了深度合成与语音/面部重建技术在已故演员数字再现中的商业化应用方向。\n2. **多模态生成**：涉及语音合成与视觉表演的联合生成，属于多模态内容生成范畴。\n3. **伦理与授权议题**：已故人物形象的 AI 复现牵涉肖像权、授权与真实性标注等安全与治理问题。\n\n## 质量评分与理由\n**评分：2/10**。提供的内容仅为新闻标题、链接与元数据（2 分、1 条评论），无任何技术细节、方法描述、数据或实验结果，无法支撑技术分析；且非 Agent、RAG、训练或评测等技术主题。",
+  "tags": [
+    "multimodal",
+    "safety"
+  ],
+  "status": "analyzed",
+  "source_item_id": "50741223",
+  "collected_at": "2026-12-03T15:56:00+08:00",
+  "analyzed_at": "2026-12-03T16:06:39+08:00",
+  "model": "mimo-v2.6-pro",
+  "prompt_version": "pipeline-v1",
+  "author": "petethomas",
+  "score": 2
+}

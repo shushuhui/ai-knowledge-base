@@ -1,0 +1,21 @@
+{
+  "id": "hn-50741119",
+  "title": "Sans AI – A Font that can't be read by AI",
+  "source": "hacker_news",
+  "source_url": "https://www.rmit.edu.au/about/schools-colleges/media-and-communication/industry/sans-ai",
+  "summary": "RMIT推出「Sans AI」字体，设计目的为使 AI 无法识别（如 OCR），用于阻止模型抓取文本。Hacker News 热度仅 5，评论 2，技术细节披露有限。",
+  "content": "## 概述\n该内容源自 Hacker News 的一则提交，指向 RMIT（皇家墨尔本理工大学）媒体与传播学院发布的「Sans AI」字体项目页面。据标题与简介，该字体的核心设计目标是让 AI 系统（典型场景为 OCR/视觉文本识别）无法正确读取其中的文字，从而为人类读者保留可读内容、同时阻止自动化抓取与模型训练数据采集。由于提供的材料仅包含链接、作者（jawheaton）、5 分热度与 2 条评论等元信息，未给出字体的对抗机制、测试方法或实验数据。\n\n## 技术亮点\n1. **对抗式字体设计思路**：与传统水印或文本扰动不同，该项目直接在字形层面构建对机器视觉的干扰，是一种面向排印学的 AI 绕过手段，概念上较为新颖。\n2. **面向版权与数据主权**：若字体可阻断 OCR，可被作者与出版方用于防止文本被无授权抓取进入训练语料，与当前 AI 数据合规议题高度相关。\n3. **低热度的社区反馈**：HN 上仅 5 分、2 条评论，说明该方案尚未引起广泛技术讨论或验证关注。\n\n## 质量评分与理由\n综合评分为 4 分。现有材料以链接与元数据为主，缺少原理说明、鲁棒性测试、对多模型 OCR 的对抗成功率等关键证据，难以评估其实际有效性；标题概念性强但可验证性不足。\n\n## 质量评分\n\n4/10 — 仅有标题、链接与低热度元信息，缺乏字体对抗机制的技术细节与任何实验验证数据。",
+  "tags": [
+    "multimodal",
+    "safety",
+    "llm"
+  ],
+  "status": "analyzed",
+  "source_item_id": "50741119",
+  "collected_at": "2026-12-03T15:56:00+08:00",
+  "analyzed_at": "2026-12-03T16:03:10+08:00",
+  "model": "mimo-v2.6-pro",
+  "prompt_version": "pipeline-v1",
+  "author": "jawheaton",
+  "score": 5
+}
