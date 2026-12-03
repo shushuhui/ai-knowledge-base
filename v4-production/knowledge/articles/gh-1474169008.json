@@ -1,0 +1,21 @@
+{
+  "id": "gh-1474169008",
+  "title": "blatterjils-sketch/coregold-usdt-vcc-shopify-store-apps-plugins-billing-guide — Independent e-commerce sellers running Shopify stores juggle monthly platform fees, themes, email marketing apps, and sample orders—here is how CoreGold keeps per-store software accounting clean and stops zombie plugin renewals.",
+  "source": "github_trending",
+  "source_url": "https://github.com/blatterjils-sketch/coregold-usdt-vcc-shopify-store-apps-plugins-billing-guide",
+  "summary": "该仓库面向独立 Shopify 电商卖家，提供店铺软件订阅（平台费、主题、邮件营销插件等）的记账指南，帮助清理每月软件开支并停止僵尸插件续费。",
+  "content": "## 概述\n\n该项目来自 GitHub Trending（热度 82），由 blatterjils-sketch 发布，主题围绕 Shopify 独立卖家的软件订阅成本管理。内容描述了卖家同时承担平台月费、主题费用、邮件营销应用和样品订单等多重开支的场景，并以 CoreGold 为例说明如何保持按店铺维度的软件记账清晰、终止无人使用的插件自动续费（zombie plugin renewals）。整体更接近运营与财务流程指南，而非典型 AI/LLM 技术项目。\n\n## 技术亮点\n\n1. **按店铺维度的软件开支核算**：提出将平台费、主题、邮件营销插件等订阅项分开记账，便于识别各店铺的真实软件成本。\n2. **僵尸插件续费治理**：针对 Shopify 生态中常见的插件自动续费问题，给出识别与关停流程，降低沉没成本。\n3. **多开支类型统一视角**：把软件订阅与样品订单等混合开支纳入同一管理框架，适合多店铺运营者做周期性审查。\n\n## 质量评分与理由\n\n**评分：4/10**\n\n该项目热度不低（82），但内容本质是面向电商卖家的记账与订阅管理指南，缺少算法、架构、代码实现或可验证的技术细节；仓库 Topics 标注为 ai、apple、applepay、coregold，与 README 实际内容存在明显偏差，且受控词表中的 AI 相关标签均不适用，技术价值有限。",
+  "tags": [
+    "tooling",
+    "open-source"
+  ],
+  "status": "discarded",
+  "source_item_id": "1474169008",
+  "collected_at": "2026-12-03T19:47:19+08:00",
+  "analyzed_at": "2026-12-03T19:51:56+08:00",
+  "model": "mimo-v2.6-pro",
+  "prompt_version": "pipeline-v1",
+  "author": "blatterjils-sketch",
+  "score": 82,
+  "discard_reason": "spam: 灰产/推广关键词（coregold）"
+}

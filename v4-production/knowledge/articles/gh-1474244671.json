@@ -1,0 +1,22 @@
+{
+  "id": "gh-1474244671",
+  "title": "gossageangrej-eng/coregold-usdt-vcc-claude-rust-migration-artifacts-desktop-billing-guide — 11 月 26 日 Anthropic 披露内部用 Claude 智能体把核心 Messages API 从 Python 重写成 Rust，CPU 占用暴降 70%，同时推出 Claude Artifacts 一键打包 Windows/Mac 桌面应用——聊聊重型代码迁移与本地应用分发时，怎么用 CoreGold 虚拟卡 管好高频调用与订阅账单。",
+  "source": "github_trending",
+  "source_url": "https://github.com/gossageangrej-eng/coregold-usdt-vcc-claude-rust-migration-artifacts-desktop-billing-guide",
+  "summary": "文章借 Anthropic 用 Claude 智能体将 Messages API 从 Python 迁移至 Rust、CPU 降低 70% 及 Artifacts 桌面打包发布之机，推广 CoreGo",
+  "content": "## 概述\n该仓库（gossageangrej-eng/coregold-usdt-vcc-claude-rust-migration-artifacts-desktop-billing-guide）来自 GitHub Trending（热度 77），标题将两则 Anthropic 相关动态——Claude 智能体重写 Messages API（Python → Rust，CPU 占用下降约 70%）与 Claude Artifacts 一键打包 Windows/Mac 桌面应用——作为引子，落点在于介绍使用 CoreGold 虚拟卡（USDT VCC）管理高频 API 调用与订阅账单。Topics 为 ai、apple、claude、coregold、google、googlepay。\n\n## 技术亮点\n- **重型代码迁移实践**：提及用 Claude 智能体承担核心 API 的语言级重写（Python→Rust），并给出 CPU 占用降低 70% 这一性能指标，属于 agent 驱动的大型重构案例。\n- **桌面应用分发能力**：涉及 Claude Artifacts 将 Web 产物一键打包为 Windows/Mac 桌面应用的本地分发路径。\n- **计费与用量管理视角**：围绕高频 API 调用与订阅账单提出虚拟卡支付方案，属于成本运营话题而非算法/工程创新。\n\n## 质量评分与理由\n评分：3/10。\n\n从标题与简介看，技术内容仅为新闻转述，主体实为 CoreGold 虚拟卡的推广软文；Topics 中含 coregold、googlepay 等商业关键词，无代码、实验、基准或方法细节可验证，工程价值与技术深度有限。",
+  "tags": [
+    "agent",
+    "coding-agent",
+    "llm"
+  ],
+  "status": "discarded",
+  "source_item_id": "1474244671",
+  "collected_at": "2026-12-03T19:47:19+08:00",
+  "analyzed_at": "2026-12-03T19:52:57+08:00",
+  "model": "mimo-v2.6-pro",
+  "prompt_version": "pipeline-v1",
+  "author": "gossageangrej-eng",
+  "score": 77,
+  "discard_reason": "spam: 灰产/推广关键词（coregold）"
+}

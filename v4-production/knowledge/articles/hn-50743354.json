@@ -1,0 +1,21 @@
+{
+  "id": "hn-50743354",
+  "title": "Linear Statechart Notation: State machine modeling for the AI era",
+  "source": "hacker_news",
+  "source_url": "https://www.state-machine.com/ai-statechart/",
+  "summary": "Hacker News 上一篇关于线性状态图记法（Linear Statechart Notation）的文章，主张为 AI 时代提供状态机建模方法。当前仅有标题与链接，缺乏可验证的技术细节，热度较低",
+  "content": "## 概述\n该条目来自 Hacker News，标题为《Linear Statechart Notation: State machine modeling for the AI era》，指向 state-machine.com 的页面，由用户 RossBencina 提交。内容主张将状态机建模（statechart）以一种「线性记法」表达，并定位于 AI 时代的建模需求。由于本次分析未获取到正文原文，以下技术亮点仅基于标题与来源信息做客观归纳，不涉及未验证的功能细节。\n\n## 技术亮点（基于标题的可确认信息）\n1. **线性记法（Linear Notation）**：标题明确提出一种线性的状态图表示方式，与传统图形化 statechart 形成对比，暗示可用文本/线性形式描述状态机。\n2. **面向 AI 场景的状态机建模**：标题自述面向「AI 时代」，说明其目标使用场景与 AI 系统的流程/状态控制相关。\n3. **来源为 state-machine.com**：该站点与状态机、状态图工具（如 QM 工具）相关，故内容具备该领域背景。\n\n## 质量评分与理由\n评分：4/10。本条目在 Hacker News 上仅有 3 分和 2 条评论，热度很低，社区讨论有限；同时正文内容未能获取，可核实的技术细节、代码、评测数据或案例均缺失，无法判断其创新性与实用性。建议后续查阅原文与评论区再行评估。",
+  "tags": [
+    "framework",
+    "tooling",
+    "orchestration"
+  ],
+  "status": "analyzed",
+  "source_item_id": "50743354",
+  "collected_at": "2026-12-03T19:47:19+08:00",
+  "analyzed_at": "2026-12-03T19:57:09+08:00",
+  "model": "mimo-v2.6-pro",
+  "prompt_version": "pipeline-v1",
+  "author": "RossBencina",
+  "score": 3
+}

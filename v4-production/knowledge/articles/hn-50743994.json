@@ -1,0 +1,21 @@
+{
+  "id": "hn-50743994",
+  "title": "Why Slack needed a different retrieval approach when building AI assistant",
+  "source": "hacker_news",
+  "source_url": "https://deepsense.ai/blog/from-classic-rag-to-agentic-rag-how-retrieval-architectures-evolve-in-production/",
+  "summary": "该条目为 Hacker News 上的一篇文章链接，标题指向 Slack 构建 AI 助手时为何需要不同检索方案，URL 显示文章主题为从经典 RAG 到 Agentic RAG 的检索架构演进，但未",
+  "content": "## 概述\n本条目来自 Hacker News，热度为 4 分、0 条评论，仅提供了文章标题与链接，未包含正文内容。从标题《Why Slack needed a different retrieval approach when building AI assistant》以及 deepsense.ai 博客的 URL 路径（from-classic-rag-to-agentic-rag-how-retrieval-architectures-evolve-in-production）可以推断，文章主题涉及 RAG（检索增强生成）架构从经典形态向 Agentic RAG（智能体式检索增强）演进，并以 Slack AI 助手的生产实践为背景讨论检索方案的选择。\n\n## 技术亮点（基于标题与 URL 推断）\n1. **经典 RAG 的局限性探讨**：标题暗示 Slack 在构建 AI 助手时发现传统检索方案不足，需要不同的检索架构来应对真实产品场景。\n2. **Agentic RAG 架构演进**：URL 明确指出从 Classic RAG 到 Agentic RAG 的演进，涉及检索架构在生产环境（in production）中的演化路径。\n3. **生产环境实践视角**：URL 中的 \"in production\" 表明文章侧重工程落地而非纯理论，具有一定实践参考价值。\n\n## 质量评分与理由\n评分为 3 分。当前提供的仅是 HN 提交条目的元数据（标题、链接、热度），正文内容完全缺失，无法验证技术细节、数据或结论，因此可分析的信息量非常有限，评分仅反映条目本身的信息完整度而非文章质量。\n\n## 质量评分\n\n3/10 — 仅有标题与 URL 元数据，正文内容缺失，无法核实技术细节与论据，可分析信息非常有限。",
+  "tags": [
+    "rag",
+    "agent",
+    "llm"
+  ],
+  "status": "analyzed",
+  "source_item_id": "50743994",
+  "collected_at": "2026-12-03T20:11:50+08:00",
+  "analyzed_at": "2026-12-03T20:19:48+08:00",
+  "model": "mimo-v2.6-pro",
+  "prompt_version": "pipeline-v1",
+  "author": "nvmdbljstm",
+  "score": 4
+}

@@ -1,0 +1,21 @@
+{
+  "id": "hn-50743584",
+  "title": "A 0.5B LLM Photoshop on Mac (150token/s)",
+  "source": "hacker_news",
+  "source_url": "https://github.com/Ziang-Chen/ultimate-svg-metal",
+  "summary": "一个开源项目展示在 Mac 上用 0.5B 参数小型 LLM 执行类似 Photoshop 的图像/SVG 操作，推理速度约 150 token/s，目前信息与讨论极少。",
+  "content": "## 概述\n\n该项目（ultimate-svg-metal）来自 Hacker News，标题为「A 0.5B LLM Photoshop on Mac (150token/s)」，指向 GitHub 仓库 Ziang-Chen/ultimate-svg-metal。从标题可知，其核心思路是使用参数量仅 0.5B 的小型语言模型，在 macOS 上完成类似 Photoshop 的编辑类操作（结合仓库名中的 SVG 猜测与矢量图形编辑相关，但原始材料未给出实现细节），并在 Mac 设备上达到约 150 token/s 的生成速度。由于提供的内容仅为 HN 提交条目（热度 3、评论数 0），缺乏架构、模型选型、评测数据与使用方法等信息。\n\n## 技术亮点\n\n1. **小模型本地推理**：以 0.5B 参数量的模型承担图像/矢量编辑类任务，强调端侧可运行性与低资源占用。\n2. **Mac 端性能宣称**：标注 150 token/s 的吞吐，说明项目注重 Apple 硬件上的推理效率（具体推理框架与量化方式未披露）。\n3. **开源可获取**：仓库托管于 GitHub，具备开源属性，便于进一步查阅实现。\n\n## 质量评分与理由\n\n**评分：4/10**\n\n现有材料只有标题、链接与社交热度元数据，没有任何技术细节、基准测试或验证数据；150 token/s 与「Photoshop」能力的表述均未经证实，难以评估实际价值。",
+  "tags": [
+    "llm",
+    "inference",
+    "open-source"
+  ],
+  "status": "analyzed",
+  "source_item_id": "50743584",
+  "collected_at": "2026-12-03T19:47:19+08:00",
+  "analyzed_at": "2026-12-03T19:57:26+08:00",
+  "model": "mimo-v2.6-pro",
+  "prompt_version": "pipeline-v1",
+  "author": "z_c_cloud",
+  "score": 3
+}

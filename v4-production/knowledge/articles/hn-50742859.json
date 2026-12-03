@@ -1,0 +1,21 @@
+{
+  "id": "hn-50742859",
+  "title": "AI malfunctions when asked to repeat the letter \"A\" 100 times [video]",
+  "source": "hacker_news",
+  "source_url": "https://www.youtube.com/shorts/Trtm1QRCYRI",
+  "summary": "一段短视频演示：让 AI 连续重复字母“A”100 次时出现输出异常，引发对大模型简单重复任务稳健性的讨论，但缺乏技术细节。",
+  "content": "## 概述\n该内容来自 Hacker News，指向一段 YouTube Shorts 视频，演示了当用户要求 AI 将字母“A”重复 100 次时，模型输出出现异常（如跳字、计数错误、内容发散等）。这类现象在 LLM 中较常见，通常与 token 化方式、位置编码以及自回归生成的计数能力局限有关。帖子热度较低（5 分、1 条评论），更多是趣味性演示而非系统性研究。\n\n## 技术亮点\n1. **直观的失败案例展示**：视频以极简指令复现了模型在字符级重复与计数任务上的典型失败，可作为提示词工程和模型鲁棒性讨论的具象素材。\n2. **触及 tokenization 与计数能力问题**：重复单字符任务直接考验模型对字符/子词切分与序列长度的把握，是研究 LLM 逐字符推理短板的常见现象。\n3. **社区讨论价值**：HN 评论可延伸到模型训练数据、采样策略对重复输出稳定性的影响。\n\n## 质量评分与理由\n**3/10**。内容仅为短视频链接，无实验设置、模型名称、对比数据或结论分析，无法支撑严谨的技术评估，也缺少可复现性说明；仅能作为现象观察的引子。",
+  "tags": [
+    "llm",
+    "evaluation",
+    "prompt-engineering"
+  ],
+  "status": "analyzed",
+  "source_item_id": "50742859",
+  "collected_at": "2026-12-03T19:47:19+08:00",
+  "analyzed_at": "2026-12-03T19:54:34+08:00",
+  "model": "mimo-v2.6-pro",
+  "prompt_version": "pipeline-v1",
+  "author": "nvmdbljstm",
+  "score": 5
+}
