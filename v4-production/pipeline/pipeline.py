@@ -36,7 +36,7 @@ for _search_path in (_SCRIPT_DIR, _REPO_ROOT):
     if str(_search_path) not in sys.path:
         sys.path.insert(0, str(_search_path))
 
-from model_client import (  # noqa: E402
+from model_client import (
     LLMConfigurationError,
     LLMError,
     LLMProvider,
@@ -44,9 +44,9 @@ from model_client import (  # noqa: E402
     create_provider,
     tracker,
 )
+from spam_filter import detect_spam
 
-from spam_filter import detect_spam  # noqa: E402
-from src.schema.validate import (  # noqa: E402
+from src.schema.validate import (
     SchemaValidationError,
     validate_article,
     validate_raw_record,
@@ -819,7 +819,7 @@ def _normalize_tags(raw_tags: Any, text: str, vocabulary: set[str]) -> list[str]
     if not tags:
         tags = _infer_tags(text, vocabulary)
     if not tags:
-        fallback = "llm" if "llm" in vocabulary else sorted(vocabulary)[0]
+        fallback = "llm" if "llm" in vocabulary else min(vocabulary)
         tags = [fallback]
     return tags[:5]
 
@@ -938,8 +938,10 @@ def _build_analysis_messages(
         "",
         "输出字段：",
         "- summary：中文摘要，不超过 100 字；",
-        "- content：Markdown 正文，含概述、2-3 个技术亮点、"
-        "质量评分与理由，至少 200 字；",
+        (
+            "- content：Markdown 正文，含概述、2-3 个技术亮点、"
+            "质量评分与理由，至少 200 字；"
+        ),
         "- quality_score：1-10 的整数；",
         "- score_reason：一句基于事实的评分理由；",
         "- tags：1-5 个标签，只能从受控词表选择。",
@@ -1188,6 +1190,7 @@ def run_pipeline(
     dry_run: bool,
     config: Mapping[str, Any],
     provider_name: str | None = None,
+    no_publish: bool = False,
 ) -> int:
     """执行完整四步流水线。
 
@@ -1198,6 +1201,8 @@ def run_pipeline(
         config: ``config.toml`` 解析结果。
         provider_name: 指定 LLM 提供商（``deepseek`` / ``qwen`` / ``openai``）；
             为 ``None`` 时按环境变量决定。
+        no_publish: 跳过发布/分发；为 ``True`` 时条目仅落盘为 ``analyzed``，
+            不推送任何渠道。
 
     Returns:
         进程退出码：0 成功，1 失败。
@@ -1206,12 +1211,13 @@ def run_pipeline(
     run_id = f"{datetime.now(_TZ).strftime('%Y%m%dT%H%M%S')}-{uuid.uuid4().hex[:8]}"
     collected_at = _now_iso()
     logger.info(
-        "流水线启动 run_id=%s sources=%s limit=%d dry_run=%s provider=%s",
+        "流水线启动 run_id=%s sources=%s limit=%d dry_run=%s provider=%s no_publish=%s",
         run_id,
         ",".join(sources),
         limit,
         dry_run,
         provider_name or "auto",
+        no_publish,
     )
 
     provider: LLMProvider | None = None
@@ -1275,6 +1281,8 @@ def run_pipeline(
         len(articles),
         saved,
     )
+    if no_publish:
+        logger.info("--no-publish：本次仅落盘，未推送任何渠道（条目保持 analyzed）")
     tracker.report(provider.name if provider is not None else None)
     return 0
 
@@ -1381,6 +1389,11 @@ def main(argv: list[str] | None = None) -> int:
         help="只采集并展示，不写文件、不调用 LLM",
     )
     parser.add_argument(
+        "--no-publish",
+        action="store_true",
+        help="仅采集、分析、落盘，不发布/分发（条目保持 analyzed，不推送任何渠道）",
+    )
+    parser.add_argument(
         "--verbose",
         action="store_true",
         help="输出 DEBUG 日志",
@@ -1391,7 +1404,12 @@ def main(argv: list[str] | None = None) -> int:
     try:
         config = _load_config()
         return run_pipeline(
-            args.sources, args.limit, args.dry_run, config, args.provider
+            args.sources,
+            args.limit,
+            args.dry_run,
+            config,
+            args.provider,
+            no_publish=bool(args.no_publish),
         )
     except PipelineError as exc:
         logger.error("流水线失败：%s", exc)
