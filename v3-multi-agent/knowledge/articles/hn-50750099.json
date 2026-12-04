@@ -1,0 +1,21 @@
+{
+  "id": "hn-50750099",
+  "title": "Show HN: Provably – Hold and verify AI agent payments on Stripe and Solana",
+  "source": "hacker_news",
+  "source_url": "https://app.getprovably.com/",
+  "summary": "Provably 是一个在 Stripe 与 Solana 上托管并验证 AI agent 支付的产品，来自 HN Show 项目，目前信息有限、热度低，技术细节尚未公开。",
+  "content": "## 概述\nProvably（Show HN，作者 theycallmeibra）定位为面向 AI agent 的支付托管与验证工具，同时支持 Stripe 与 Solana 两条链路——即传统支付与加密结算。其核心命题是：当 AI agent 自主发起交易时，如何由第三方托管资金并在条件满足后放款/验证。但除标题与落地页链接外，当前没有架构、API 或审计机制的技术说明。\n\n## 技术亮点（基于标题推断，未经证实）\n1. **双轨支付支持**：同时覆盖 Stripe（法币/卡组织）与 Solana（链上结算），兼顾传统金融与加密场景。\n2. **托管（hold）语义**：以“先冻结资金、后验证放款”的模式约束 agent 自主支付行为，与 agent 安全边界相关。\n3. **支付可验证性**：面向 agent 交易提供验证环节，可能用于防止 agent 越权或误付。\n\n## 质量评分与理由\n评分：4/10。可见信息仅为标题与链接，无技术文档、代码、基准或数据；HN 仅 2 points、0 评论，缺少社区验证。上述亮点均属合理推测，未经资料确认。",
+  "tags": [
+    "agent",
+    "tooling",
+    "safety"
+  ],
+  "status": "analyzed",
+  "source_item_id": "50750099",
+  "collected_at": "2026-12-05T00:32:00+08:00",
+  "analyzed_at": "2026-12-05T00:40:35+08:00",
+  "model": "mimo-v2.6-pro",
+  "prompt_version": "pipeline-v1",
+  "author": "theycallmeibra",
+  "score": 2
+}

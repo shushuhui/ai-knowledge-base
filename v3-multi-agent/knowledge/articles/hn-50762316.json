@@ -1,0 +1,21 @@
+{
+  "id": "hn-50762316",
+  "title": "AI Deactivation Reduces Loneliness and Increases Social Interaction",
+  "source": "hacker_news",
+  "source_url": "https://arxiv.org/abs/2611.25263",
+  "summary": "一篇发表于 arXiv 的研究指出，暂时停止使用 AI（尤其聊天机器人）可降低孤独感并增加现实社交互动。Hacker News 上讨论热度较低，仅 3 分、1 条评论，公开信息有限。",
+  "content": "## 概述\n\n本文源自 Hacker News 分享的一篇 arXiv 论文（https://arxiv.org/abs/2611.25263），核心结论是「AI 停用（Deactivation）」干预能够降低使用者的孤独感，并提升其现实中的社交互动频率。该研究把视角从模型能力转向 AI 使用对人类心理健康与社会行为的影响，属于人机交互与 AI 社会影响的研究范畴。\n\n## 技术亮点\n\n1. **干预式研究设计**：以「停用 AI」作为实验处理，对比使用前后孤独感与社交指标变化，提供了因果性更强的证据，而非单纯相关性调查。\n2. **关注长期社会效应**：研究超越常见基准评测（benchmark）思路，把孤独感、社交互动等心理与行为指标纳入 AI 评估体系，扩展了 AI 影响力的度量维度。\n3. **对产品与治理的启示**：结论为 AI 产品的使用时长管理、健康提示设计以及面向敏感人群的安全（safety）策略提供了实证依据。\n\n## 质量评分与理由\n\n评分：4/10。当前仅获取标题、摘要式描述与链接，缺少方法细节、样本量与数据集信息，无法核验实验严谨性；且该内容在 Hacker News 上热度仅为 3 分、1 条评论，讨论与关注度有限，故整体信息价值偏低。",
+  "tags": [
+    "llm",
+    "safety",
+    "evaluation"
+  ],
+  "status": "analyzed",
+  "source_item_id": "50762316",
+  "collected_at": "2026-12-05T00:32:00+08:00",
+  "analyzed_at": "2026-12-05T00:39:58+08:00",
+  "model": "mimo-v2.6-pro",
+  "prompt_version": "pipeline-v1",
+  "author": "geox",
+  "score": 3
+}

@@ -1,0 +1,21 @@
+{
+  "id": "hn-50745066",
+  "title": "Otari.ai: A centralized control plane for LLM operations",
+  "source": "hacker_news",
+  "source_url": "https://otari.ai/",
+  "summary": "Otari.ai 自称为面向 LLM 运营的集中式控制平面产品，HN 上仅有简短链接帖，热度 2、0 评论，缺乏技术细节，可评估信息非常有限。",
+  "content": "## 概述\n\n该条目为 Hacker News 上的链接帖，指向 Otari.ai 官网，标题自述其定位为“LLM 运营的集中式控制平面”（centralized control plane for LLM operations）。从标题可推测其面向 LLM 应用的运维与统一管理场景，但给定材料中仅包含链接、作者、热度（2 分）与 0 条评论，未附任何架构说明、功能列表、基准测试、代码仓库或技术白皮书。\n\n## 技术亮点\n\n1. **产品定位清晰**：“控制平面”暗示其可能提供对多个 LLM 调用、路由、监控或治理的统一抽象层，这类编排类工具在当前生态中属于常见需求。\n2. **面向 LLM 运营场景**：标题表明关注点在运维侧（operations），可能涉及可观测性、成本控制或策略管理，但具体能力无法从给定材料中确认。\n\n## 质量评分与理由\n\n**评分：2/10**\n\n给定材料实质上只是一条 HN 链接帖，无摘要、无评论、无技术正文，热度极低（2 分、0 评论），无法验证任何功能声明，也不存在可评估的技术深度、原创性或数据支撑。评分仅反映材料信息量，不代表产品本身质量。",
+  "tags": [
+    "orchestration",
+    "tooling",
+    "llm"
+  ],
+  "status": "analyzed",
+  "source_item_id": "50745066",
+  "collected_at": "2026-12-05T00:32:00+08:00",
+  "analyzed_at": "2026-12-05T00:40:20+08:00",
+  "model": "mimo-v2.6-pro",
+  "prompt_version": "pipeline-v1",
+  "author": "brylie",
+  "score": 2
+}

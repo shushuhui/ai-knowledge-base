@@ -1,0 +1,20 @@
+{
+  "id": "gh-1477421284",
+  "title": "tamim2vv-creator/coregold-usdt-vcc-royal-society-ai-math-lean-billing-guide — 英国皇家学会紧急召集千余名数学家探讨 AI 冲击、Lean 辅助证明与高强度科研工具链持续升温——重度开发者和研究者在订阅海外模型与计算工具时，怎么用 CoreGold 虚拟卡 避免莫名其妙的拒付和账单混乱？",
+  "source": "github_trending",
+  "source_url": "https://github.com/tamim2vv-creator/coregold-usdt-vcc-royal-society-ai-math-lean-billing-guide",
+  "summary": "该仓库标题与简介将英国皇家学会数学家会议、Lean 辅助证明等热点话题与 CoreGold 虚拟卡订阅支付指南强行拼接，本质为面向开发者/研究者的海外订阅支付（USDT、VCC）推广内容，几乎不含可验",
+  "content": "## 概述\n该仓库位于 GitHub Trending，标题冗长且关键词密集（AI、Lean 证明、皇家学会、CoreGold 虚拟卡、USDT 支付），内容定位是回答“重度开发者和研究者订阅海外模型与计算工具时如何用 CoreGold 虚拟卡避免拒付和账单混乱”。从标题、简介与 Topics（coregold、usd、usdt-checkout、vcc、visa）来看，主体是支付/账单工具的使用与推广指南，而非数学、Lean 或 AI 领域的研究成果；数学与 AI 只是引流话题背景。\n\n## 技术亮点\n1. **场景痛点切入**：针对科研人员订阅海外 LLM/API、算力工具时的支付失败与账单管理问题给出应对视角，场景描述有一定现实针对性。\n2. **支付通道组合**：涉及 USDT 结算与虚拟卡（VCC/Visa）订阅通道，属于开发者工具链中的支付环节话题。\n3. **话题关联性弱**：与标题中强调的 Lean 辅助证明、皇家学会研讨会等技术主题缺乏实质关联，未提供任何证明工程、模型或工具链的技术细节。\n\n## 质量评分：2/10\n评分理由：内容为营销性质的支付推广材料，缺少代码、数据、实验或技术论证，且存在明显的关键词堆砌与标题党式拼接。",
+  "tags": [
+    "tooling"
+  ],
+  "status": "discarded",
+  "source_item_id": "1477421284",
+  "collected_at": "2026-12-05T00:32:00+08:00",
+  "analyzed_at": "2026-12-05T00:34:09+08:00",
+  "model": "mimo-v2.6-pro",
+  "prompt_version": "pipeline-v1",
+  "author": "tamim2vv-creator",
+  "score": 68,
+  "discard_reason": "spam: 灰产/推广关键词（coregold）"
+}

@@ -1,0 +1,20 @@
+{
+  "id": "gh-1477500055",
+  "title": "masoudrana1988-design/coregold-usdt-vcc-ai-content-quality-creator-tools-guide — 最近“AI 辅助写作缺乏核查闹出低级笑话”引发广泛反思，内容创作越来越看重真实性与效率工具的合理搭配——创作者在订阅海外 AI 与设计工具时，怎么用 CoreGold 虚拟卡 省心管账？",
+  "source": "github_trending",
+  "source_url": "https://github.com/masoudrana1988-design/coregold-usdt-vcc-ai-content-quality-creator-tools-guide",
+  "summary": "该仓库并非技术项目，而是以“AI 内容创作真实性反思”为话题包装的 CoreGold 虚拟卡推广内容，介绍创作者订阅海外 AI 与设计工具时的虚拟卡管账方案，技术价值极低。",
+  "content": "## 概述\n该项目来自 GitHub Trending，但实质上是一篇营销/SEO 导流文案，借“AI 辅助写作缺乏核查引发低级笑话”的行业话题吸引点击，最终导向 CoreGold 虚拟卡（USDT/VCC）的推广。仓库不含代码、算法、模型或数据集，Topics（vcc、visa、bin、applepay 等）均为支付与营销关键词，与 AI 技术无关。\n\n## 技术亮点\n- **无可验证的技术内容**：无 README 之外的技术文档、实现代码或实验结果，所谓“AI 内容质量工具指南”未给出任何工具评测方法或指标。\n- **话题嫁接**：将内容真实性讨论与支付工具捆绑，属于内容营销手法，而非技术方案；标题中的 google-maps-api 等 Topics 与正文无对应实现。\n- **工程价值缺失**：无架构、无依赖、无复现步骤，不构成任何可复用的 AI 工程资产。\n\n## 质量评分与理由\n**2/10**。内容与 AI 技术几乎无关，仅为虚拟卡软文，缺乏代码、数据与可验证结论；仅因与“AI 内容质量”话题存在字面关联而不评 1 分。",
+  "tags": [
+    "tooling"
+  ],
+  "status": "discarded",
+  "source_item_id": "1477500055",
+  "collected_at": "2026-12-05T00:32:00+08:00",
+  "analyzed_at": "2026-12-05T00:35:04+08:00",
+  "model": "mimo-v2.6-pro",
+  "prompt_version": "pipeline-v1",
+  "author": "masoudrana1988-design",
+  "score": 63,
+  "discard_reason": "spam: 灰产/推广关键词（coregold）"
+}

@@ -1,0 +1,20 @@
+{
+  "id": "hn-50753542",
+  "title": "Bare-Metal Assembly LLM on RTX 3090 Without OS",
+  "source": "hacker_news",
+  "source_url": "https://twitter.com/superalesha/status/2128183560922444243",
+  "summary": "该条目仅提供标题与 Hacker News 元数据，指向一条 Twitter 链接，宣称在无操作系统的 RTX 3090 上以裸机汇编运行 LLM，缺乏正文细节，热度 4 分、0 评论。",
+  "content": "## 概述\n该内容来自 Hacker News，标题为《Bare-Metal Assembly LLM on RTX 3090 Without OS》，作者 PanMan。所提供的信息仅为条目元数据：链接指向 Twitter（X）动态，热度为 4 分，评论数为 0，未包含任何正文、技术说明、代码仓库或基准测试数据。因此只能就标题所示主题做有限推断。\n\n## 技术亮点（基于标题推断）\n- **裸机执行**：标题声称 LLM 在无操作系统环境下运行，涉及直接操控硬件，这在 LLM 部署场景中较为罕见。\n- **汇编级实现**：标题提及使用汇编语言，理论上意味着对指令与显存的高度手工控制。\n- **消费级 GPU 载体**：以 RTX 3090 为目标硬件，属高端消费级卡。\n\n## 质量评分与理由\n质量评分：3/10。现有材料仅是一条社交平台链接与 HN 投票信息，无任何可验证的技术细节、性能数据或实现说明，且 0 条评论、4 分热度显示社区关注度与讨论均很低，无法据此评估其技术真实性与价值。",
+  "tags": [
+    "llm",
+    "inference"
+  ],
+  "status": "analyzed",
+  "source_item_id": "50753542",
+  "collected_at": "2026-12-05T00:32:00+08:00",
+  "analyzed_at": "2026-12-05T00:38:08+08:00",
+  "model": "mimo-v2.6-pro",
+  "prompt_version": "pipeline-v1",
+  "author": "PanMan",
+  "score": 4
+}

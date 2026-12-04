@@ -1,0 +1,20 @@
+{
+  "id": "gh-1477613096",
+  "title": "bazongotalato-cyber/coregold-usdt-vcc-us-uk-saas-expansion-ads-billing-guide — As AI startups like Ace Waves raise fresh capital ($10M announced November 30, 2026) to scale across the US and UK, builders and growth teams expanding into Western markets need reliable US-issued BIN cards for SaaS, cloud, and ad checkouts.",
+  "source": "github_trending",
+  "source_url": "https://github.com/bazongotalato-cyber/coregold-usdt-vcc-us-uk-saas-expansion-ads-billing-guide",
+  "summary": "该仓库并非技术项目，而是一份推广美英市场虚拟信用卡（VCC）用于 SaaS、云服务与广告支付的营销指南，内容与软件工程或 AI 技术无关，且存在日期异常与疑似违规金融推广风险。",
+  "content": "## 概述\n该条目来自 GitHub Trending，标题与简介重复，声称随着 AI 初创公司（如 Ace Waves）获得融资（标注日期为 2026 年 11 月 30 日，属于未来日期，可信度存疑），出海美英市场的开发者需要可靠的美国发行 BIN 卡用于 SaaS、云服务和广告支付。仓库实为虚拟信用卡（VCC）销售/引导内容，而非开源代码、框架或技术文档。Topics 中的 ai、google-maps-api 等标签与内容高度不匹配，具有明显的关键词堆砌特征。\n\n## 技术亮点\n1. **无可识别的技术实现**：仓库未提供代码、架构、API 设计或任何工程资产，仅围绕支付渠道营销展开，不属于技术知识范畴。\n2. **主题与标签失配**：声称与 AI、Google Maps API 相关，但正文未涉及任何 AI 模型、SDK、集成方法或技术方案，属于蹭热度式 SEO 标签。\n3. **合规与风险问题**：推广使用虚拟信用卡规避海外广告/SaaS 平台支付风控，可能违反平台服务条款，并涉及灰色金融业务，不适合作为技术参考。\n\n## 质量评分与理由\n**评分：2/10**。作为技术内容几乎无价值，且存在未来日期异常、标签堆砌、疑似营销引流与合规风险，仅因信息描述完整可辨识而不给最低分。",
+  "tags": [
+    "tooling"
+  ],
+  "status": "discarded",
+  "source_item_id": "1477613096",
+  "collected_at": "2026-12-05T00:32:00+08:00",
+  "analyzed_at": "2026-12-05T00:35:44+08:00",
+  "model": "mimo-v2.6-pro",
+  "prompt_version": "pipeline-v1",
+  "author": "bazongotalato-cyber",
+  "score": 57,
+  "discard_reason": "spam: 灰产/推广关键词（coregold）"
+}

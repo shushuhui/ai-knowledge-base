@@ -1,0 +1,20 @@
+{
+  "id": "hn-50752399",
+  "title": "Multiple LLM systems exhibit robust semantic collapse",
+  "source": "hacker_news",
+  "source_url": "https://www.nature.com/articles/s42256-026-01345-2.epdf?sharing_token=nBFNfCHNvC7ujFXYDMGwX9RgN0jAjWel9jnR3ZoTv0OKzwJk1dWNxGsq65suNfOTSDK1Pf0Z6HfHe05RupAuxvj9TIbcAHkltTpjgp4nqiMMKmJtEQn0PPL3roKgJTHFdwk7Pw1FS_3JvcY017_j5aHtDfsDtfMXT6RdhWoBbuQ%3D",
+  "summary": "Nature Machine Intelligence 论文《Multiple LLM systems exhibit robust semantic collapse》指出多个大语言模型系统出现稳健",
+  "content": "## 概述\n该内容为 Hacker News 上分享的一篇 Nature Machine Intelligence 期刊文章链接，标题为 *Multiple LLM systems exhibit robust semantic collapse*。从标题可推断，研究聚焦于大语言模型（LLM）系统中出现的一种“语义坍缩”（semantic collapse）现象，且该现象在多个 LLM 系统中均被观察到并具有稳健性（robust）。现有材料仅包含标题、来源链接与社区互动数据，未提供方法、实验设置与结论细节，因此以下分析限于可核实信息。\n\n## 技术亮点\n1. **跨系统复现的现象**：标题中的“Multiple LLM systems”表明该现象并非单一模型的个例，而是在多个 LLM 系统中普遍存在，具备一定普适性。\n2. **稳健性（robust）主张**：研究声称该坍缩现象具有稳健性，暗示其在不同条件或扰动下依然稳定出现，这是衡量现象可信度的重要维度。\n3. **权威发表渠道**：文章发表于 Nature 子刊 Nature Machine Intelligence，通常意味着经过同行评议，方法与结论有一定学术把关。\n\n## 质量评分与理由\n**7/10**。发表于 Nature Machine Intelligence 的同行评议论文通常具有较高可信度，选题（LLM 语义行为的失效模式）具有研究价值；但当前仅能获取标题与链接元数据，无法核实实验设计、数据集、评测指标与结论强度，故评分在证据不足下取中上水平。",
+  "tags": [
+    "llm",
+    "evaluation"
+  ],
+  "status": "analyzed",
+  "source_item_id": "50752399",
+  "collected_at": "2026-12-05T00:32:00+08:00",
+  "analyzed_at": "2026-12-05T00:36:59+08:00",
+  "model": "mimo-v2.6-pro",
+  "prompt_version": "pipeline-v1",
+  "author": "rsoto2",
+  "score": 17
+}

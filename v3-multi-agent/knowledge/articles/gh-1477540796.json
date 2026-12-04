@@ -1,0 +1,20 @@
+{
+  "id": "gh-1477540796",
+  "title": "manassiradao368-tech/coregold-usdt-vcc-fresh-starter-clear-guide — 刚接触海外 AI 工具、数字钱包和虚拟卡，觉得名词多、怕弄错？这篇把 CoreGold 卡台优势、USDT（TRC20）充值、开卡 和 Apple Pay / Google Pay 绑定 讲得清清楚楚，看一遍就能动手。",
+  "source": "github_trending",
+  "source_url": "https://github.com/manassiradao368-tech/coregold-usdt-vcc-fresh-starter-clear-guide",
+  "summary": "一份面向新手的 CoreGold 虚拟卡（VCC）使用指南，讲解 USDT（TRC20）充值、开卡流程及 Apple Pay/Google Pay 绑定，用于订阅海外 AI 工具等服务，属操作教程而非",
+  "content": "## 概述\n该仓库来自 GitHub Trending（热度 63），标题与简介表明它是一篇面向初学者的教程，围绕 CoreGold 虚拟信用卡平台，覆盖 USDT（TRC20）充值、开卡以及 Apple Pay / Google Pay 绑定等操作步骤，目标读者是希望订阅海外 AI 工具但不熟悉数字钱包与虚拟卡的用户。需要强调的是，其核心内容属于支付与虚拟卡使用说明，并非 AI/LLM 领域的技术方案，与受控词表中的 agent、llm、rag、training 等主题基本无关。\n\n## 技术亮点\n1. **流程化讲解**：将充值、开卡、绑卡等步骤拆解为可跟随的操作路径，降低新手理解成本。\n2. **明确支付链路**：指明使用 USDT（TRC20）作为充值通道，并说明与 Apple Pay / Google Pay 的衔接方式。\n3. **场景定位清晰**：直接面向“订阅海外 AI 工具”这一具体需求，读者收益路径明确。\n\n## 质量评分与理由\n从技术知识库角度看，该内容不含模型、算法、框架或评测数据等可验证的技术信息，缺乏代码实现、性能指标与来源引用；且以推广特定卡台（CoreGold）为核心，存在营销属性与合规/资金安全风险，故技术价值有限。评分为 **3/10**：内容结构清楚但技术深度不足，且带有明显推广性质。",
+  "tags": [
+    "tooling"
+  ],
+  "status": "discarded",
+  "source_item_id": "1477540796",
+  "collected_at": "2026-12-05T00:32:00+08:00",
+  "analyzed_at": "2026-12-05T00:35:20+08:00",
+  "model": "mimo-v2.6-pro",
+  "prompt_version": "pipeline-v1",
+  "author": "manassiradao368-tech",
+  "score": 63,
+  "discard_reason": "spam: 灰产/推广关键词（coregold）"
+}

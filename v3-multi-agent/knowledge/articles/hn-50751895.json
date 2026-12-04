@@ -1,0 +1,22 @@
+{
+  "id": "hn-50751895",
+  "title": "Bare-metal C LLM engine for a 2006 PS3 (150.7 tok/s, 137x llama.cpp)",
+  "source": "hacker_news",
+  "source_url": "https://github.com/veniallc/cell-llm",
+  "summary": "一个面向 2006 年 PS3 Cell BE 处理器的裸机 C 语言 LLM 推理引擎，宣称可达 150.7 tok/s，比 llama.cpp 快 137 倍，以开源仓库形式发布。",
+  "content": "## 概述\n根据提供的标题与链接信息，该项目（cell-llm）是一个用 C 语言编写的“裸机”（bare-metal）LLM 推理引擎，目标硬件为 2006 年发布的 PlayStation 3 的 Cell Broadband Engine 处理器。作者 veniallc 在 Hacker News 上以 10 分热度发布，讨论帖仅有 3 条评论，链接指向 GitHub 仓库。\n\n## 技术亮点\n1. **极端硬件适配**：在 PS3 这类无通用操作系统支持、架构特殊的 Cell BE（含 SPE 协处理器）上以裸机方式运行 LLM 推理，对内存布局、向量指令与并行调度的优化要求极高。\n2. **宣称的性能对比**：标题给出 150.7 tok/s 的吞吐，并声称是 llama.cpp 的 137 倍；若属实，说明该引擎针对 Cell 架构做了深度定制，而通用实现在此平台上效率极低。\n3. **纯 C 实现**：未依赖现代深度学习框架，体现低层手工优化（如 SIMD/SPE 向量化）路线，适合资源受限与遗留硬件场景。\n\n## 质量评分与理由\n**质量评分：6/10**\n\n给分依据：项目方向独特、性能数字（150.7 tok/s、137x llama.cpp）非常醒目，且以开源仓库形式提供代码，具备技术价值。但当前仅有标题、简介与链接，缺少模型规格（参数量、量化位宽、上下文长度）、测试条件（batch size、prompt 长度）、llama.cpp 对比基线配置及可复现基准方法等关键细节，无法独立核实其性能声明，热度与讨论量也较低（10 分、3 评论），故评分中等。",
+  "tags": [
+    "llm",
+    "inference",
+    "open-source",
+    "benchmark"
+  ],
+  "status": "analyzed",
+  "source_item_id": "50751895",
+  "collected_at": "2026-12-05T00:32:00+08:00",
+  "analyzed_at": "2026-12-05T00:37:44+08:00",
+  "model": "mimo-v2.6-pro",
+  "prompt_version": "pipeline-v1",
+  "author": "veniallc",
+  "score": 10
+}

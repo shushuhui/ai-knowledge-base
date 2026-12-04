@@ -1,0 +1,21 @@
+{
+  "id": "gh-1477530207",
+  "title": "lidambrunel309-ship-it/coregold-usdt-vcc-ai-coding-multiple-subscriptions-guide — AI 编程与自动化测试让一个人也能快速做出完整产品，但手头同时开着好几个工具订阅和应用内购时，怎么用 CoreGold 虚拟卡 管住账单、不漏看状态？",
+  "source": "github_trending",
+  "source_url": "https://github.com/lidambrunel309-ship-it/coregold-usdt-vcc-ai-coding-multiple-subscriptions-guide",
+  "summary": "该仓库并非技术项目，而是推广 CoreGold 虚拟卡（USDT VCC）的营销内容，借 AI 编程与多工具订阅痛点导流，缺乏代码、文档或可复现技术资料。",
+  "content": "## 概述\n该 GitHub 仓库（github_trending 来源，热度 60）以“AI 编程与自动化测试让一个人也能做出完整产品”为切入点，实际推广 CoreGold 虚拟卡（USDT VCC）在多订阅、应用内购场景下的账单管理。Topics 为 ai、apple、applepay、coregold、google、vcc、visa，均为支付/营销关键词，无任何 AI 或软件工程主题。\n\n## 技术亮点\n- **主题与技术无关**：标题与简介重复同一营销文案，未提供架构、算法、代码或测试方案，不存在可分析的技术亮点。\n- **无工程实质内容**：仓库名含 “ai-coding-multiple-subscriptions-guide”，但描述中无 AI 编程工具链、自动化测试框架或订阅管理系统的实现细节。\n- **疑似 SEO/导流内容**：作者 lidambrunel309-ship-it 的内容形态符合关键词堆砌型推广页，与开源项目规范不符。\n\n## 质量评分与理由\n**评分：2/10**。内容仅重复营销话术，缺少代码、文档、数据或任何可验证技术信息，不具备技术知识库收录价值；仅因与 AI 编程工作流存在间接关联而非完全无关，故不评 1 分。",
+  "tags": [
+    "coding-agent",
+    "tooling"
+  ],
+  "status": "discarded",
+  "source_item_id": "1477530207",
+  "collected_at": "2026-12-05T00:32:00+08:00",
+  "analyzed_at": "2026-12-05T00:35:30+08:00",
+  "model": "mimo-v2.6-pro",
+  "prompt_version": "pipeline-v1",
+  "author": "lidambrunel309-ship-it",
+  "score": 60,
+  "discard_reason": "spam: 灰产/推广关键词（coregold）"
+}

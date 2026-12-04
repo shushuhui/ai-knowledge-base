@@ -1,0 +1,21 @@
+{
+  "id": "hn-50762276",
+  "title": "Nvidia GPUs helped train a Chinese satellite's AI. Iran used it to attack the US",
+  "source": "hacker_news",
+  "source_url": "https://www.cnbc.com/2026/12/03/nvidia-china-iran-satellite-attack.html",
+  "summary": "CNBC 报道称，Nvidia GPU 被用于训练中国卫星的 AI 系统，该卫星随后被伊朗用于攻击美国，涉及 AI 芯片出口管制与地缘安全议题。",
+  "content": "## 概述\n\n本文来自 CNBC，经 Hacker News 转发，讨论 Nvidia GPU 训练中国卫星 AI、该卫星被伊朗用于攻击美国这一事件链，核心议题是 AI 算力出口管制与技术扩散风险。\n\n## 技术亮点\n\n- **硬件与 AI 训练链条**：涉及 Nvidia GPU 在卫星 AI 模型训练中的角色，体现高端算力在航天智能化中的关键地位。\n- **技术扩散与安全**：训练完成的卫星 AI 能力被第三方国家用于对美攻击，凸显出口管制之外的『能力转移』风险，是 AI 安全治理的现实案例。\n\n## 质量评分与理由\n\n当前仅有标题、链接与 HN 讨论元信息（4 points、0 comments），缺乏技术细节、数据来源与论证过程，无法验证训练规模、攻击方式等关键事实，故评分较低。\n\n## 质量评分\n\n3/10 — 仅有标题与链接元信息，0 条评论且无技术细节或数据支撑，无法进行深入技术分析。",
+  "tags": [
+    "safety",
+    "training",
+    "llm"
+  ],
+  "status": "analyzed",
+  "source_item_id": "50762276",
+  "collected_at": "2026-12-05T00:32:00+08:00",
+  "analyzed_at": "2026-12-05T00:38:24+08:00",
+  "model": "mimo-v2.6-pro",
+  "prompt_version": "pipeline-v1",
+  "author": "aghuang",
+  "score": 4
+}

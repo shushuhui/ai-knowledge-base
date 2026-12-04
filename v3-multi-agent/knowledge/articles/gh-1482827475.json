@@ -1,0 +1,22 @@
+{
+  "id": "gh-1482827475",
+  "title": "scarletdonorhovel/kiri-agent-extended — Extended community fork of kiri — the fast-growing open-source agent built in Rust, with extra provider support, memory plugins and a portable Windows build.",
+  "source": "github_trending",
+  "source_url": "https://github.com/scarletdonorhovel/kiri-agent-extended",
+  "summary": "kiri-agent-extended 是 kiri 的社区扩展分支，基于 Rust 构建的开源 Agent，新增更多模型提供商支持、记忆插件与 Windows 便携构建，面向终端/CLI 使用场景。",
+  "content": "## 概述\n\nkiri-agent-extended 是开源项目 kiri 的社区扩展 fork，kiri 是一个以 Rust 编写、增长较快的 AI Agent。该项目在原版基础上增加额外的 LLM 提供商支持、记忆（memory）插件，以及可移植的 Windows 构建版本，主要面向终端（TUI/CLI）环境使用。\n\n## 技术亮点\n\n1. **Rust 实现的 Agent 核心**：项目基于 Rust 构建，通常意味着更好的性能与内存安全特性，适合终端交互与 CLI 场景。\n2. **扩展的提供商支持与记忆插件**：fork 新增了额外的模型提供商接入能力与记忆插件机制，增强 Agent 的可用性与持续交互能力。\n3. **可移植 Windows 构建**：提供 portable Windows build，降低 Windows 用户的部署与使用门槛。\n\n## 质量评分与理由\n\n评分为 4 分。该项目有清晰的功能定位（provider 扩展、记忆插件、Windows 便携包），但作为一个社区 fork，其描述仅为简短介绍，未提供性能数据、对比测试、架构说明或使用文档等可验证的技术细节，独立技术贡献与成熟度不明。\n\n## 质量评分\n\n4/10 — 内容仅为简短的 fork 功能描述，缺乏架构细节、评测数据与文档佐证，技术信息量有限。",
+  "tags": [
+    "agent",
+    "coding-agent",
+    "llm",
+    "tooling"
+  ],
+  "status": "analyzed",
+  "source_item_id": "1482827475",
+  "collected_at": "2026-12-05T00:32:00+08:00",
+  "analyzed_at": "2026-12-05T00:33:03+08:00",
+  "model": "mimo-v2.6-pro",
+  "prompt_version": "pipeline-v1",
+  "author": "scarletdonorhovel",
+  "score": 210
+}

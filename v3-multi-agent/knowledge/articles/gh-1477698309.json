@@ -1,0 +1,21 @@
+{
+  "id": "gh-1477698309",
+  "title": "sojibyyy6-lab/coregold-usdt-vcc-autonomous-finance-agents-reconciliation-guide — With platforms like AccountsIQ rolling out AI agents for manual finance tasks in late November 2026, clean upstream payment structuring—using USDT (TRC20) funding and per-project CoreGold virtual cards—makes expense reconciliation effortless.",
+  "source": "github_trending",
+  "source_url": "https://github.com/sojibyyy6-lab/coregold-usdt-vcc-autonomous-finance-agents-reconciliation-guide",
+  "summary": "该仓库主张用 USDT(TRC20) 资金与 CoreGold 虚拟卡做项目级支付结构，以配合 AI 财务代理实现自动对账。内容偏营销叙述，缺乏技术细节、代码与数据，真实性存疑。",
+  "content": "## 概述\n该项目来自 GitHub Trending，主题是“自主金融代理对账指南”：通过 USDT（TRC20）充值与按项目划分的 CoreGold 虚拟卡（VCC）构建清晰的上游支付结构，从而让 AI 财务代理（文中提及 AccountsIQ 平台）更轻松地完成费用对账。全文以描述性文字为主，标题与简介内容完全重复，未见架构图、算法说明、基准测试或可复现的实现。\n\n## 技术亮点（基于现有信息）\n1. **按项目隔离的支付流水结构**：提出用虚拟卡对项目支出做物理隔离，理论上可降低对账时的归因成本。\n2. **面向 AI 代理的流程适配**：将支付结构与“自动化财务任务代理”对齐，方向上符合 agent + finance 的趋势。\n3. **多币种/稳定币结算链路**：提及 USDT TRC20 作为资金入口，强调低成本转账。\n\n## 质量评分与理由\n评分：**2/10**。仓库 Topics 只有 `ai, coregold, usdt, vcc, visa`，简介与标题无任何技术细节、代码结构、评测数据或引用来源；“AccountsIQ 于 2026 年 11 月下旬推出 AI 代理”属于无法核验的未来时点陈述，且未给出出处。整体更接近加密支付/虚拟卡产品的推广内容，而非可验证的技术知识，故评分很低。",
+  "tags": [
+    "agent",
+    "tooling"
+  ],
+  "status": "discarded",
+  "source_item_id": "1477698309",
+  "collected_at": "2026-12-05T00:32:00+08:00",
+  "analyzed_at": "2026-12-05T00:36:28+08:00",
+  "model": "mimo-v2.6-pro",
+  "prompt_version": "pipeline-v1",
+  "author": "sojibyyy6-lab",
+  "score": 52,
+  "discard_reason": "spam: 灰产/推广关键词（coregold）"
+}

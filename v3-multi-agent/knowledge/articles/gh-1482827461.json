@@ -1,0 +1,23 @@
+{
+  "id": "gh-1482827461",
+  "title": "ForceCarpenterHearth/freellmapi-hub — Community fork of FreeLLMAPI — 10 billion tokens per month across 87 free LLM providers behind one OpenAI-compatible /v1 endpoint, packaged as a portable Windows server and installer.",
+  "source": "github_trending",
+  "source_url": "https://github.com/ForceCarpenterHearth/freellmapi-hub",
+  "summary": "FreeLLMAPI 社区分支，将 87 家免费 LLM 提供商聚合到单一 OpenAI 兼容 /v1 端点，宣称每月 100 亿 token 配额，提供 Windows 便携版服务器与安装包。",
+  "content": "## 概述\n\nfreellmapi-hub 是 FreeLLMAPI 的社区 fork，目标是把 87 个免费 LLM 提供商统一封装到一个 OpenAI 兼容的 `/v1` 端点之后，对外宣称每月可提供约 100 亿 token 的调用额度。项目以 Windows 便携式服务器和安装包形式分发，主打自托管（self-hosted）与即插即用的部署体验，定位为轻量级 LLM API 网关/代理。\n\n## 技术亮点\n\n1. **统一 OpenAI 兼容接口**：通过单一 `/v1` 端点屏蔽多家提供商差异，客户端只需更换 base URL 即可接入，降低多提供商集成成本。\n2. **多提供商聚合与代理**：以 llm-proxy / api-gateway 形式聚合 87 个免费来源，涉及路由、配额与兼容层设计，是典型的多模型编排（orchestration）场景。\n3. **便携式 Windows 交付**：打包为便携服务器与安装器，便于在本地或内网快速部署，无需复杂环境配置。\n\n## 质量评分与理由\n\n**评分：6/10**\n\n项目切入需求明确（免费额度聚合 + OpenAI 兼容），但属于社区 fork，宣称的 100 亿 token 与 87 家提供商数量均来自项目自述，缺乏独立基准测试（benchmark）或评测（evaluation）数据佐证；且免费 API 的稳定性、合规性与长期可维护性存在不确定性，故给出中等偏上评分。",
+  "tags": [
+    "llm",
+    "open-source",
+    "inference",
+    "tooling",
+    "orchestration"
+  ],
+  "status": "analyzed",
+  "source_item_id": "1482827461",
+  "collected_at": "2026-12-05T00:32:00+08:00",
+  "analyzed_at": "2026-12-05T00:32:54+08:00",
+  "model": "mimo-v2.6-pro",
+  "prompt_version": "pipeline-v1",
+  "author": "ForceCarpenterHearth",
+  "score": 213
+}

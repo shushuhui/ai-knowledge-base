@@ -1,0 +1,20 @@
+{
+  "id": "gh-1477490012",
+  "title": "sakifaahmad-gif/coregold-usdt-vcc-defense-sovereign-ai-security-card-discipline-guide — Sakana AI 宣布成立防务业务部门 Sakana Defense，主权与高安全要求 AI 成为新热点——在日常使用数字工具和支付卡时，怎么守住“信息安全与资金边界”？",
+  "source": "github_trending",
+  "source_url": "https://github.com/sakifaahmad-gif/coregold-usdt-vcc-defense-sovereign-ai-security-card-discipline-guide",
+  "summary": "该仓库借 Sakana AI 成立防务部门 Sakana Defense 的新闻切入，泛谈主权 AI、高安全 AI 及数字工具与支付卡的资金安全边界，但未给出任何可验证的技术方案、代码或数据支撑。",
+  "content": "## 概述\n该仓库（sakifaahmad-gif/coregold-usdt-vcc-defense-sovereign-ai-security-card-discipline-guide）出现在 GitHub Trending，热度 63。其标题与简介以 Sakana AI 宣布成立防务业务部门 Sakana Defense 为引子，提出“主权与高安全要求 AI 成为新热点”，并延伸到日常使用数字工具和支付卡时如何守住“信息安全与资金边界”的问题。但从给出的信息看，仓库更像是一篇营销式/引流式的资讯拼贴，而非技术项目：简介与标题内容完全重复，Topics（coregold、ustd、vcc、visa 等）指向支付卡与稳定币推广方向，而非明确的技术主题。\n\n## 技术亮点\n1. **话题时效性**：借用了 Sakana AI 防务业务部门与主权 AI、高安全 AI 这一真实热点议题，具备一定时效性。\n2. **安全视角提及**：涉及信息安全与资金边界的防护意识，方向上可与 safety 主题关联。\n3. **技术实质缺失**：未见任何架构设计、代码实现、评测基准、数据集或实验结果；作为技术内容几乎没有可复现、可验证的技术贡献。\n\n## 质量评分与理由\n**质量评分：2/10**。理由：标题、简介与主题标签显示其本质为资讯/引流型内容，缺乏代码、技术方案与事实性技术细节，且标题与简介高度重复，难以作为技术知识来源。",
+  "tags": [
+    "safety"
+  ],
+  "status": "discarded",
+  "source_item_id": "1477490012",
+  "collected_at": "2026-12-05T00:32:00+08:00",
+  "analyzed_at": "2026-12-05T00:34:53+08:00",
+  "model": "mimo-v2.6-pro",
+  "prompt_version": "pipeline-v1",
+  "author": "sakifaahmad-gif",
+  "score": 63,
+  "discard_reason": "spam: 灰产/推广关键词（coregold）"
+}

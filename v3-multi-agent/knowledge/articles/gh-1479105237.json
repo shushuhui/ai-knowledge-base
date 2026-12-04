@@ -1,0 +1,23 @@
+{
+  "id": "gh-1479105237",
+  "title": "l0K1ngg/how-to-train-your-gpt-zh — How to Train Your GPT 中文版：从零手写一个 GPT（分词、注意力、训练、推理、LoRA/QLoRA/DPO 微调），每行代码都有中文注释",
+  "source": "github_trending",
+  "source_url": "https://github.com/l0K1ngg/how-to-train-your-gpt-zh",
+  "summary": "《How to Train Your GPT》中文版教程，用 Jupyter Notebook 从零手写 GPT，涵盖分词、注意力、训练、推理及 LoRA/QLoRA/DPO 微调，代码逐行中文注释，",
+  "content": "## 概述\n\n该项目是 Andrej Karpathy 风格「从零手写 GPT」教程的中文本地化版本，以 Jupyter Notebook 为载体，循序实现一个完整 GPT：分词器（tokenizer）、Transformer 注意力机制、训练循环、推理流程，并进一步引入 LoRA、QLoRA 与 DPO 微调。每行代码配中文注释，面向中文读者降低了阅读 Karpathy 原版英文代码的门槛。\n\n## 技术亮点\n\n- **完整覆盖训练到微调的全流程**：不仅包含基础的 pretraining（分词、注意力、训练、推理），还扩展到参数高效微调 LoRA/QLoRA 与偏好对齐 DPO，链条完整度高于多数入门教程。\n- **逐行中文注释**：采用 Jupyter Notebook 形式，代码与讲解交织，便于边跑边学，对中文初学者友好。\n- **from-scratch 教学范式**：基于 PyTorch 手写 Transformer，帮助理解 LLM 内部机制而非仅调用高层 API。\n\n## 质量评分与理由\n\n综合热度（367）、主题完整性与教学定位，评分为 7/10。教程内容覆盖面广且本地化用心，但作为翻译/教学类项目，未见原创模型、基准测试或量化实验结果，主要价值在教育传播而非研究贡献。",
+  "tags": [
+    "llm",
+    "fine-tuning",
+    "training",
+    "inference",
+    "open-source"
+  ],
+  "status": "analyzed",
+  "source_item_id": "1479105237",
+  "collected_at": "2026-12-05T00:32:00+08:00",
+  "analyzed_at": "2026-12-05T00:32:23+08:00",
+  "model": "mimo-v2.6-pro",
+  "prompt_version": "pipeline-v1",
+  "author": "l0K1ngg",
+  "score": 367
+}

@@ -1,0 +1,19 @@
+{
+  "id": "hn-50761888",
+  "title": "Software Gardening in the AI Era – Communications of the ACM",
+  "source": "hacker_news",
+  "source_url": "https://cacm.acm.org/blogcacm/software-gardening-in-the-ai-era/",
+  "summary": "该条目来自 Hacker News，标题为《AI 时代的软件园艺》，发表于 Communications of the ACM 博客。目前仅有标题、链接与热度（3 分、0 评论）等元数据，未提供正文内",
+  "content": "## 概述\n\n本文为 Communications of the ACM 博客文章《Software Gardening in the AI Era》，由 Hacker News 用户 rbanffy 提交（链接：https://cacm.acm.org/blogcacm/software-gardening-in-the-ai-era/）。根据可用信息，文章以\"软件园艺（Software Gardening）\"为隐喻讨论 AI 时代（尤其可能与 AI 辅助编程相关的背景）下的软件开发实践。\n\n需要说明的是：现有材料仅包含标题、来源与链接等元数据，未包含正文、摘要、代码、实验或数据，因此以下分析不能推断文章的具体技术主张。\n\n## 技术亮点（基于标题推断，未经正文验证）\n\n1. **软件维护的园艺隐喻**：标题暗示以持续修剪、培育而非一次性\"建造\"的视角看待软件生命周期，这在 AI 大规模生成代码的背景下可能涉及代码质量与长期可维护性问题。\n2. **AI 时代的工程实践视角**：文章来自 ACM 专业媒体，可能讨论 AI 工具对软件工程流程、开发者角色或编码规范的影响。\n3. **概念性/观点性内容**：从 HN 热度 3 分、0 条评论来看，该文更偏向观点评论而非技术成果或基准评测。\n\n## 质量评分与理由\n\n**3/10**。作为技术知识条目，其可分析的信息严重不足：仅凭标题与元数据无法验证任何技术细节、数据或结论，缺少正文、实验与引用支撑，故评分偏低。若后续补充原文内容，可重新评估。",
+  "tags": [
+    "llm"
+  ],
+  "status": "analyzed",
+  "source_item_id": "50761888",
+  "collected_at": "2026-12-05T00:32:00+08:00",
+  "analyzed_at": "2026-12-05T00:39:48+08:00",
+  "model": "mimo-v2.6-pro",
+  "prompt_version": "pipeline-v1",
+  "author": "rbanffy",
+  "score": 3
+}

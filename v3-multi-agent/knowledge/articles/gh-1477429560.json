@@ -1,0 +1,21 @@
+{
+  "id": "gh-1477429560",
+  "title": "adelinecaviezel-blip/coregold-usdt-vcc-idle-compute-heavy-scripts-cost-control-guide — 最近开发者圈热议借助大模型优化计算脚本与榨取机房闲置算力——跑高强度计算或自动化任务时，怎么用 CoreGold 虚拟卡 控制资金上限、防止账单失控？",
+  "source": "github_trending",
+  "source_url": "https://github.com/adelinecaviezel-blip/coregold-usdt-vcc-idle-compute-heavy-scripts-cost-control-guide",
+  "summary": "该项目实为推广 CoreGold 虚拟卡与 USDT 支付的营销内容，借大模型优化计算脚本、闲置算力等热门话题引流，缺乏实质技术方案、代码实现或可验证数据，技术价值低且存在推广风险。",
+  "content": "## 概述\n该仓库标题与简介围绕“用大模型优化计算脚本、榨取机房闲置算力”展开，但核心诉求是介绍如何用 CoreGold 虚拟卡（VCC）设定资金上限、防止高强度计算或自动化任务产生失控账单。从 Topics（ai、coregold、tokrn、usd、usdt、vcc、visa）来看，内容重心在虚拟卡与加密货币支付渠道，而非模型、算法或工程实现。\n\n## 技术亮点\n- **成本控制视角**：确实点出了计算密集型任务与自动化脚本常见的成本失控痛点，将预算上限与支付工具绑定是一种思路。\n- **闲置算力话题**：提到利用闲置算力跑高强度任务，符合当前开发者关注方向。\n- **主题标签疑似拼写异常**：Topics 中出现 “tokrn”（疑似 token 拼写错误），且 ai/usdt/vcc 等标签混杂，说明内容定位不清晰。\n\n## 质量评分与理由\n**评分：2/10**。简介与标题高度重复，未提供任何架构说明、代码、基准数据或实验结果；“借助大模型优化脚本”仅是引流话术，无 Prompt、模型选型或脚本示例；技术名词（CoreGold 虚拟卡、USDT）指向金融支付产品，偏离开源技术项目范畴，存在营销与推广嫌疑，可信度与实用性均偏低。",
+  "tags": [
+    "llm",
+    "tooling"
+  ],
+  "status": "discarded",
+  "source_item_id": "1477429560",
+  "collected_at": "2026-12-05T00:32:00+08:00",
+  "analyzed_at": "2026-12-05T00:34:25+08:00",
+  "model": "mimo-v2.6-pro",
+  "prompt_version": "pipeline-v1",
+  "author": "adelinecaviezel-blip",
+  "score": 67,
+  "discard_reason": "spam: 灰产/推广关键词（coregold）"
+}

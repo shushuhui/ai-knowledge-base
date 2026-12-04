@@ -1,0 +1,23 @@
+{
+  "id": "gh-1482595583",
+  "title": "EL4CTEO/rust-blender-mcp — Blender MCP, in Rust. 20x faster tool calls.",
+  "source": "github_trending",
+  "source_url": "https://github.com/EL4CTEO/rust-blender-mcp",
+  "summary": "EL4CTEO 用 Rust 重写 Blender MCP，实现约 20 倍更快的工具调用，供 AI 智能体控制 Blender 建模，来自 GitHub Trending，热度 77，性能提升为主要",
+  "content": "## 概述\n该项目是 Blender 的 MCP（Model Context Protocol）服务端/桥接实现，用 Rust 语言编写，用于让 LLM 或 AI 智能体（如 Claude、Claude Code）通过 MCP 工具调用来控制 Blender 进行 3D 建模与创作。项目标称工具调用速度比原实现快 20 倍，属于 AI 智能体与创意软件结合的工具类开源项目。\n\n## 技术亮点\n- **Rust 重写带来的性能提升**：宣称工具调用快 20 倍。Rust 的零成本抽象与无 GC 特性适合高频小调用场景，对 MCP 这类大量短请求的通信协议通常有明显优势。\n- **MCP 协议生态接入**：支持被 Claude 等 LLM 客户端作为 MCP 工具加载，使自然语言驱动 Blender 建模、脚本执行成为可能，契合当前 agent 工具链趋势。\n- **领域聚焦**：覆盖 3D 建模、游戏开发（gamedev）等场景，附带 Blender 插件（blender-addon），形成完整的集成方案。\n\n## 质量评分与理由\n评分：6/10。该项目方向契合 MCP 与 AI 智能体热点，性能数据（20x）是明确卖点，但现有信息仅为 GitHub Trending 摘要，缺乏基准测试细节、架构文档、测试覆盖与社区活跃度等可验证依据，实际工程质量与宣称性能均无法在本次分析中核实。",
+  "tags": [
+    "mcp",
+    "agent",
+    "tooling",
+    "llm",
+    "framework"
+  ],
+  "status": "analyzed",
+  "source_item_id": "1482595583",
+  "collected_at": "2026-12-05T00:32:00+08:00",
+  "analyzed_at": "2026-12-05T00:33:50+08:00",
+  "model": "mimo-v2.6-pro",
+  "prompt_version": "pipeline-v1",
+  "author": "EL4CTEO",
+  "score": 77
+}

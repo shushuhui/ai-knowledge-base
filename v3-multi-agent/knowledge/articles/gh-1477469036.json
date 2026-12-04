@@ -1,0 +1,20 @@
+{
+  "id": "gh-1477469036",
+  "title": "sakifaahmad-gif/coregold-usdt-vcc-compute-supply-chain-tools-setup-guide — 英伟达 CEO 黄仁勋将赴美国国会出席 AI 听证会，算力产业链暗盘表现亮眼——关注算力、云服务与 AI 工具生态的开发者和投资者，怎么提前把自己的海外订阅与支付通道理顺？",
+  "source": "github_trending",
+  "source_url": "https://github.com/sakifaahmad-gif/coregold-usdt-vcc-compute-supply-chain-tools-setup-guide",
+  "summary": "该仓库借英伟达 CEO 出席国会 AI 听证会等热点话题，推广 USDT 支付、虚拟信用卡（VCC）等海外订阅与支付通道方案，实质为营销引流内容，缺乏真实技术实现与文档价值。",
+  "content": "## 概述\n该 GitHub 仓库标题冗长，将英伟达 CEO 黄仁勋赴美国国会出席 AI 听证会、算力产业链暗盘表现等财经/行业新闻作为引流噱头，实际内容围绕 coregold、USDT 结账、VCC 虚拟信用卡等海外订阅与支付通道的推广展开。其 Topics（coregold、token、usdt-checkout、vcc、visa）与标题宣称的“算力供应链工具配置指南”严重不符，未见任何算力、云服务或 AI 工具生态相关的代码、配置脚本或技术文档。\n\n## 技术亮点\n- **主题与内容脱节**：以 AI 算力产业链新闻包装支付通道推广，缺乏可验证的技术内容。\n- **无实质工程产出**：未提供开源代码、基准测试、架构设计或可复现的配置步骤，不属于技术项目范畴。\n- **营销属性明显**：依赖热点关键词与标题党式描述吸引点击，可信度与社区价值低。\n\n## 质量评分与理由\n评分 2/10。仓库无技术实现、无文档、主题与内容不符，且带有明显营销引流特征，仅因在 trending 上有一定热度（63）而未给 1 分。",
+  "tags": [
+    "tooling"
+  ],
+  "status": "discarded",
+  "source_item_id": "1477469036",
+  "collected_at": "2026-12-05T00:32:00+08:00",
+  "analyzed_at": "2026-12-05T00:34:36+08:00",
+  "model": "mimo-v2.6-pro",
+  "prompt_version": "pipeline-v1",
+  "author": "sakifaahmad-gif",
+  "score": 63,
+  "discard_reason": "spam: 灰产/推广关键词（coregold）"
+}

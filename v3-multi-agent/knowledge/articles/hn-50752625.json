@@ -1,0 +1,21 @@
+{
+  "id": "hn-50752625",
+  "title": "Honeypots that hack the hacking agent back",
+  "source": "hacker_news",
+  "source_url": "https://github.com/NebuSec/ArtexPot",
+  "summary": "GitHub 上的 ArtexPot 项目，标题为“反向攻击黑客的蜜罐”，旨在对抗自动化入侵的 AI 攻击代理。该项目在 Hacker News 获 138 分、41 条评论。现有材料仅含标题与链接，",
+  "content": "## 概述\n\nArtexPot（NebuSec/ArtexPot）是一个托管于 GitHub 的开源项目，其标题为 *Honeypots that hack the hacking agent back*，即“反向攻击黑客代理的蜜罐”。该项目在 Hacker News 上获得 138 分与 41 条讨论，显示社区对其对抗自动化 AI 攻击代理这一方向有一定关注度。需要说明的是，本次分析仅获得标题、链接与热度数据，仓库源码、README 与技术实现均未提供，以下亮点仅为基于标题与命名的观察性归纳，未经核实。\n\n## 技术亮点（基于标题的观察，未经验证）\n\n1. **面向 AI 攻击代理的蜜罐设计**：传统蜜罐主要欺骗人类攻击者，而该项目明确以“hacking agent”为对象，暗示其防御目标是 LLM 驱动的自动化渗透工具。\n2. **主动反制而非被动记录**：标题中的“hack the hacking agent back”指向一种反向利用思路——蜜罐可能对入侵代理施加反制或反馈，而非仅采集日志。\n3. **开源发布**：项目以 GitHub 仓库形式公开，具备可审计、可复现的潜在价值。\n\n## 质量评分与理由\n\n**5/10**：题材新颖且与当前 AI agent 安全议题相关，社区热度中等偏上；但现有材料缺少任何技术细节、实现说明或评测结果，无法评估其有效性与可靠性，故给出中性评分。",
+  "tags": [
+    "agent",
+    "safety",
+    "open-source"
+  ],
+  "status": "analyzed",
+  "source_item_id": "50752625",
+  "collected_at": "2026-12-05T00:32:00+08:00",
+  "analyzed_at": "2026-12-05T00:36:45+08:00",
+  "model": "mimo-v2.6-pro",
+  "prompt_version": "pipeline-v1",
+  "author": "_____k",
+  "score": 138
+}

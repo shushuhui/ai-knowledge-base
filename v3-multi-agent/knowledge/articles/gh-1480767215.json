@@ -1,0 +1,23 @@
+{
+  "id": "gh-1480767215",
+  "title": "846652073ab-eng/agent-event-hooks — Event middleware for AI coding agents: hooks, guardrails, deferred triggers, refusal folding",
+  "source": "github_trending",
+  "source_url": "https://github.com/846652073ab-eng/agent-event-hooks",
+  "summary": "agent-event-hooks 是一个面向 AI 编码代理的 JavaScript 事件中间件，通过钩子、防护栏、延迟触发与拒答折叠机制，实现对代理执行流程的拦截与安全控制。",
+  "content": "## 概述\n\nagent-event-hooks 是一个 JavaScript 实现的事件中间件项目，定位于 AI 编码代理（如 Claude Code、Cursor 等）的执行流程控制层。它提供事件钩子（hooks）、防护栏（guardrails）、延迟触发（deferred triggers）与拒答折叠（refusal folding）等能力，允许开发者在代理动作执行前后插入自定义逻辑、拦截危险操作，并对代理的拒绝行为进行整合处理。\n\n## 技术亮点\n\n1. **事件钩子与拦截机制**：通过中间件式的事件挂钩，在代理工具调用、消息流转等关键节点插入拦截逻辑，便于审计、过滤与行为扩展。\n2. **防护栏（guardrails）能力**：将安全约束内建到事件流水线中，可对潜在风险操作进行拦截，贴合 AI 代理安全治理需求。\n3. **延迟触发与拒答折叠**：支持推迟执行的触发器以及对多次拒答行为的折叠整合，提升多轮代理交互的可控性与一致性。\n\n## 质量评分与理由\n\n**评分：6/10**\n\n该项目切入 AI 编码代理安全与流程控制这一热点方向，概念设计（钩子、防护栏、延迟触发、拒答折叠）较为完整，且面向 Claude Code、Cursor 等主流编码代理场景。但当前可见信息仅为 GitHub Trending 上的简介与 topics，缺少文档、测试、社区采用度等可验证细节，代码规模与成熟度未知，因此给出中等偏上评分。",
+  "tags": [
+    "agent",
+    "coding-agent",
+    "safety",
+    "tooling",
+    "framework"
+  ],
+  "status": "analyzed",
+  "source_item_id": "1480767215",
+  "collected_at": "2026-12-05T00:32:00+08:00",
+  "analyzed_at": "2026-12-05T00:35:52+08:00",
+  "model": "mimo-v2.6-pro",
+  "prompt_version": "pipeline-v1",
+  "author": "846652073ab-eng",
+  "score": 57
+}

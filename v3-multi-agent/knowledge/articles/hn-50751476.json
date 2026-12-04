@@ -1,0 +1,19 @@
+{
+  "id": "hn-50751476",
+  "title": "Agent Management Science: The New Science of Managing Agents",
+  "source": "hacker_news",
+  "source_url": "https://agent-sciences.org/blog/ams/",
+  "summary": "Hacker News 上一篇题为《Agent Management Science: The New Science of Managing Agents》的文章链接，发布于 agent-scien",
+  "content": "## 概述\n该条目来自 Hacker News，指向 agent-sciences.org 博客上一篇题为《Agent Management Science: The New Science of Managing Agents》的文章（作者 simonpure）。从标题看，文章提出\"Agent 管理科学\"这一概念，主题围绕智能体（agent）的组织与管理方法展开。但当前仅有链接与元数据（2 点、0 条评论），未获取到正文，因此无法核实其具体论点、方法或实验。\n\n## 技术亮点（基于标题的推断，未验证）\n1. **概念定位**：将\"管理 agent\"提升为一门独立\"科学\"，可能涉及多 agent 系统的治理、协调或运维框架。\n2. **主题新颖性**：不同于常见的模型评测或训练话题，聚焦 agent 管理层面的系统性方法。\n\n## 质量评分与理由\n评分 3/10。现有信息仅为标题、来源与热度数据，无正文可验证技术内容，且社区热度低（2 分、0 条评论），缺乏技术细节与反馈，无法评估其实际贡献。",
+  "tags": [
+    "agent"
+  ],
+  "status": "analyzed",
+  "source_item_id": "50751476",
+  "collected_at": "2026-12-05T00:32:00+08:00",
+  "analyzed_at": "2026-12-05T00:40:44+08:00",
+  "model": "mimo-v2.6-pro",
+  "prompt_version": "pipeline-v1",
+  "author": "simonpure",
+  "score": 2
+}

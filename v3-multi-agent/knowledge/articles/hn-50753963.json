@@ -1,0 +1,21 @@
+{
+  "id": "hn-50753963",
+  "title": "Ped-Bench: Best AI agent scores 39% on real engineering design tasks",
+  "source": "hacker_news",
+  "source_url": "https://www.pedbench.com",
+  "summary": "Ped-Bench 发布，用于评测 AI agent 在真实工程设计任务上的表现，最佳 agent 得分仅 39%。目前仅有 Hacker News 提交信息，标题与链接，缺少评测方法、数据集构成及结",
+  "content": "## 概述\n该内容是一条来自 Hacker News 的技术分享，介绍了名为 Ped-Bench 的评测基准，声称在真实工程设计任务上目前表现最好的 AI agent 得分仅为 39%。可见信息仅包含标题、链接（https://www.pedbench.com）、作者 hemanrasam 以及社区热度数据（3 分、2 条评论），并未提供基准的构建方法、任务定义、评估指标或具体模型的得分明细。\n\n## 技术亮点\n- **面向真实工程设计任务**：从标题可知该基准针对工程设计这一较少被覆盖的复杂任务域，而非通用对话或代码补全，具备一定领域差异化。\n- **揭示 agent 能力上限**：最佳 agent 仅 39% 的成绩暗示现有 agent 在长流程工程设计任务上仍存在明显能力缺口，对研究方向有参考价值。\n\n## 质量评分与理由\n当前素材仅为基础的链接提交信息，无方法论、数据或实验结果可供核查，无法验证 39% 这一数字的口径与可靠性，故评分为 3 分。若补充基准设计细节与完整榜单，评分可显著提升。\n\n## 质量评分\n\n3/10 — 内容仅为 HN 提交的标题与链接，缺少基准方法、数据与结果等可验证的技术细节。",
+  "tags": [
+    "benchmark",
+    "agent",
+    "evaluation"
+  ],
+  "status": "analyzed",
+  "source_item_id": "50753963",
+  "collected_at": "2026-12-05T00:32:00+08:00",
+  "analyzed_at": "2026-12-05T00:39:08+08:00",
+  "model": "mimo-v2.6-pro",
+  "prompt_version": "pipeline-v1",
+  "author": "hemanrasam",
+  "score": 3
+}

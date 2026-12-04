@@ -1,0 +1,23 @@
+{
+  "id": "gh-1480006255",
+  "title": "UCSC-VLAA/OpenEmbed — OpenEmbed: frontier multimodal embedding models (0.8B to 9B) with open data, code, and weights",
+  "source": "github_trending",
+  "source_url": "https://github.com/UCSC-VLAA/OpenEmbed",
+  "summary": "UCSC-VLAA 发布 OpenEmbed：一系列前沿多模态嵌入模型（0.8B 至 9B），开放数据、代码与权重，面向文档检索与 RAG 场景，支持 PyTorch/JAX/TPU 生态。",
+  "content": "## 概述\nOpenEmbed 由 UCSC-VLAA 推出，是一组规模从 0.8B 到 9B 的前沿多模态嵌入模型，完整开放数据、代码与模型权重。项目围绕文档检索与 RAG 应用构建，兼容 sentence-transformers、transformers 等主流生态，并列出 document-retrieval、mteb、retrieval 等主题，表明其定位是可复现、可扩展的开放嵌入基线。\n\n## 技术亮点\n- **全链路开源**：与仅开放权重的模型不同，OpenEmbed 同时公开训练数据与代码，便于研究者复现、微调与二次开发，显著提升可审计性。\n- **多尺寸模型族（0.8B–9B）**：提供从轻量到大参数量的多个规格，覆盖资源受限部署到高质量检索的不同需求，为嵌入模型的缩放规律研究提供素材。\n- **多模态与工程生态**：面向多模态嵌入任务，支持 PyTorch 与 JAX/TPU 训练栈，并与 MTEB、sentence-transformers 等检索评测与推理工具链对接。\n\n## 质量评分：8/10\n项目以数据、代码、权重全开放的姿态填补多模态嵌入模型的开源空白，规模跨度大且生态适配良好；但目前信息主要来自仓库简介，具体评测指标、数据集构成与基准结果需查阅仓库细节方可核实。",
+  "tags": [
+    "multimodal",
+    "embedding",
+    "open-source",
+    "rag",
+    "dataset"
+  ],
+  "status": "analyzed",
+  "source_item_id": "1480006255",
+  "collected_at": "2026-12-05T00:32:00+08:00",
+  "analyzed_at": "2026-12-05T00:36:13+08:00",
+  "model": "mimo-v2.6-pro",
+  "prompt_version": "pipeline-v1",
+  "author": "UCSC-VLAA",
+  "score": 53
+}
