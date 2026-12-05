@@ -58,3 +58,15 @@ def test_validate_article_rejects_non_object() -> None:
     """``validate_article`` 收到非对象输入时抛 ``SchemaValidationError``。"""
     with pytest.raises(SchemaValidationError, match="必须是 JSON 对象"):
         validate.validate_article([1, 2])
+
+
+def test_validate_article_accepts_batch_date() -> None:
+    """``batch_date``（采集计划日）为可选合法字段，缺省时也合法。"""
+    validate.validate_article(_valid_article())
+    validate.validate_article({**_valid_article(), "batch_date": "2026-12-04"})
+
+
+def test_validate_article_rejects_bad_batch_date() -> None:
+    """``batch_date`` 非 ``YYYY-MM-DD`` 时应报校验错误。"""
+    with pytest.raises(SchemaValidationError, match="batch_date"):
+        validate.validate_article({**_valid_article(), "batch_date": "2026/12/04"})

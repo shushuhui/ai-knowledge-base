@@ -144,6 +144,21 @@ def _normalize_article(data: dict[str, Any]) -> dict[str, Any]:
     return normalized
 
 
+def _article_day(data: dict[str, Any]) -> str:
+    """返回条目所属批次日期（``YYYY-MM-DD``）。
+
+    优先取 ``batch_date``（采集计划日）；缺失时回退 ``collected_at``
+    前 10 位，兼容没有批次字段的历史条目。
+
+    Args:
+        data: 文章原始字典或归一化后的字典。
+
+    Returns:
+        批次归属日期字符串（可能为空串）。
+    """
+    return str(data.get("batch_date") or data.get("collected_at", ""))[:10]
+
+
 def _to_tags(value: Any) -> list[str]:
     """把 ``tags`` 字段宽松转换为字符串列表。
 
@@ -257,7 +272,7 @@ def _resolve_date(date: str | datetime.date | None) -> str:
 def json_to_markdown(article: dict[str, Any]) -> str:
     """把单篇文章渲染为通用 Markdown。
 
-    包含标题、来源、日期（``collected_at`` 前 10 位）、相关性评分
+    包含标题、来源、日期（批次日期，见 :func:`_article_day`）、相关性评分
     （含 🟢/🟟/🔴 指示）、标签、summary 与原文链接。
 
     Args:
@@ -268,7 +283,7 @@ def json_to_markdown(article: dict[str, Any]) -> str:
     """
     title = str(article.get("title", ""))
     source = str(article.get("source", "未知"))
-    date = str(article.get("collected_at", ""))[:10]
+    date = _article_day(article)
     score = _to_score(article.get("relevance_score"))
     emoji, _ = _score_style(score)
     tags = _format_tags(_to_tags(article.get("tags")))
@@ -342,7 +357,7 @@ def json_to_feishu(article: dict[str, Any]) -> dict[str, Any]:
     """
     title = str(article.get("title", ""))
     source = str(article.get("source", "未知"))
-    date = str(article.get("collected_at", ""))[:10]
+    date = _article_day(article)
     score = _to_score(article.get("relevance_score"))
     emoji, template = _score_style(score)
     tags = _format_tags(_to_tags(article.get("tags")))
@@ -522,7 +537,7 @@ def _digest_feishu(
             score = _to_score(article.get("relevance_score"))
             emoji, _ = _score_style(score)
             source = str(article.get("source", "未知"))
-            date = str(article.get("collected_at", ""))[:10]
+            date = _article_day(article)
             summary = _brief_summary(article)
             content = (
                 f"**[{title}]({url})**\n"
@@ -556,7 +571,8 @@ def load_articles(
 
     扫描 ``knowledge_dir`` 下全部 ``*.json``（跳过 ``index.json`` 与
     ``status=discarded`` 条目），按
-    ``collected_at`` 日期过滤目标日，并经 ``_normalize_article`` 补齐
+    批次日期（``batch_date``，缺省回退 ``collected_at``）过滤目标日，并
+    经 ``_normalize_article`` 补齐
     ``url`` / ``category`` / ``relevance_score`` 派生字段。无法解析的
     文件记录日志后跳过。不排序、不过滤，保持文件名顺序。
 
@@ -583,7 +599,7 @@ def load_articles(
             continue
         if data.get("status") == "discarded":
             continue
-        if str(data.get("collected_at", ""))[:10] != day:
+        if _article_day(data) != day:
             continue
         articles.append(_normalize_article(data))
     return articles
@@ -597,7 +613,7 @@ def generate_daily_digest(
 ) -> dict[str, Any] | str:
     """生成当日知识简报（Markdown / Telegram / 飞书三渠道）。
 
-    扫描 ``knowledge_dir`` 下 ``collected_at`` 为当日的文章，按
+    扫描 ``knowledge_dir`` 下批次日期为当日的文章，按
     ``relevance_score`` 降序、再按 ``category`` 分组取每组前 ``top_n``
     条汇总渲染。摘要优先使用 ``key_insight``（缺失回退 ``summary``）。
     无法解析的文件记录日志后跳过。
@@ -668,7 +684,7 @@ def digest_from_index(
     matched = [
         entry
         for entry in data
-        if isinstance(entry, dict) and str(entry.get("collected_at", ""))[:10] == day
+        if isinstance(entry, dict) and _article_day(entry) == day
     ]
     matched.sort(key=lambda e: _to_score(e.get("relevance_score")), reverse=True)
     return [

@@ -81,6 +81,11 @@
       "type": "string",
       "format": "date-time"
     },
+    "batch_date": {
+      "type": "string",
+      "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$",
+      "description": "批次归属日期（采集计划日，YYYY-MM-DD）；调度延迟跨午夜时按计划日归批。缺省回退 collected_at 日期。"
+    },
     "last_seen_at": {
       "type": "string",
       "format": "date-time",

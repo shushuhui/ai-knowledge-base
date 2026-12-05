@@ -8,6 +8,8 @@ on:
 
 permissions:
   contents: write
+  actions: read
+  actions: read
 
 concurrency:
   group: daily-collect
@@ -36,6 +38,23 @@ jobs:
       - name: Install dependencies
         run: pip install -e .
 
+      - name: Determine batch date
+        id: batch_date
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          # 批次锚定到「采集计划日」（run 创建时刻），防止调度延迟跨午夜把批次翻到第二天
+          CREATED=$(gh api "repos/${GITHUB_REPOSITORY}/actions/runs/${GITHUB_RUN_ID}" --jq .created_at 2>/dev/null || true)
+          if [ -n "$CREATED" ]; then
+            DATE=$(TZ=Asia/Shanghai date -d "$CREATED" +%F)
+          else
+            echo "::warning::无法获取 run 创建时间，回退为当前日期"
+            DATE=$(TZ=Asia/Shanghai date +%F)
+          fi
+          echo "date=$DATE" >> "$GITHUB_OUTPUT"
+          echo "批次日期（采集计划日）: $DATE"
+
       - name: Run collection pipeline
         env:
           LLM_PROVIDER: ${{ vars.LLM_PROVIDER || secrets.LLM_PROVIDER || 'mimo' }}
@@ -44,6 +63,7 @@ jobs:
           QWEN_API_KEY: ${{ secrets.QWEN_API_KEY }}
           OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          COLLECT_BATCH_DATE: ${{ steps.batch_date.outputs.date }}
         run: python pipeline/pipeline.py --sources github,rss --limit 20 --verbose
 
       - name: Validate new articles
@@ -76,7 +96,7 @@ jobs:
           fi
 
           ARTICLE_COUNT=$(git diff --cached --name-only --diff-filter=A -- 'knowledge/articles/*.json' | wc -l | tr -d ' ')
-          DATE=$(TZ=Asia/Shanghai date +%F)
+          DATE="${{ steps.batch_date.outputs.date }}"
 
           git commit -m "chore(data): collect ${ARTICLE_COUNT} new articles (${DATE})"
           git push origin "HEAD:${GITHUB_REF_NAME}"

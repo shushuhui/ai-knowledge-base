@@ -314,6 +314,24 @@ def test_load_articles_normalizes_v3_schema(tmp_path):
     assert articles[0]["relevance_score"] == 0.7
 
 
+def test_load_articles_prefers_batch_date_for_grouping(tmp_path):
+    """批次锚定：``batch_date`` 优先于 ``collected_at`` 归批。
+
+    模拟调度延迟跨午夜：collected_at 落在次日凌晨、batch_date 是采集
+    计划日，应归入计划日批次，且不进入次日批次。
+    """
+    stranded = make_article(
+        id="late-1",
+        collected_at="2026-04-12T00:40:00+08:00",
+        batch_date="2026-04-11",
+    )
+    (tmp_path / "late-1.json").write_text(json.dumps(stranded), encoding="utf-8")
+    assert [
+        a["id"] for a in load_articles(knowledge_dir=tmp_path, date="2026-04-11")
+    ] == ["late-1"]
+    assert load_articles(knowledge_dir=tmp_path, date="2026-04-12") == []
+
+
 def test_rebuild_index_writes_six_fields_sorted(tmp_path):
     """rebuild_index 输出六字段并按 collected_at 降序。"""
     early = make_article(id="a-1", collected_at="2026-04-10T08:00:00+08:00")

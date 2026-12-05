@@ -126,6 +126,7 @@ ai-knowledge-base/
 - `id` = `hn-<item_id>` / `gh-<repo_id>`；`source_item_id`（来源侧稳定数字 ID）须与 `id` 后缀一致，前缀由 `source` 决定（`hacker_news→hn`、`github_trending→gh`）。
 - `status` 枚举：`analyzed` → `reviewed` → `published`，任意阶段可 `discarded`（**无 `raw` 状态**）。
 - 时间戳统一 ISO 8601、`Asia/Shanghai (+08:00)`；`summary` ≤100 字，`content` ≥200 字，`tags` 1–5 个且来自 `knowledge/tags.yaml`。
+- `batch_date`（可选）= 批次归属日期（采集计划日 `YYYY-MM-DD`）；日报按 `batch_date` 归批，缺省回退 `collected_at` 日期。调度延迟跨午夜时由 workflow 注入 `COLLECT_BATCH_DATE` 锚定到计划日，raw 文件名同样按批次日命名。
 
 校验矩阵（validator 强制）：
 
@@ -142,6 +143,7 @@ ai-knowledge-base/
 ### 6.2 原始记录 `knowledge/raw/YYYY-MM-DD_<source>.jsonl`
 
 - **JSONL**，每行一条记录，字段见 `schema/raw.schema.json`。
+- **文件名日期 = 批次归属日**（采集计划日，`COLLECT_BATCH_DATE` 锚定；缺省为落库日）。
 - **只追加**：byte-append + 独占文件锁，绝不覆盖或删除；每次上榜都追加一条快照。
 - 去重只发生在分析阶段：以 `source_item_id` 对照现有 `articles/`。
 - 每条含 `run_id` 与 `collected_at`。

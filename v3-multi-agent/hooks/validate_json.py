@@ -99,6 +99,7 @@ REPO_ALLOWED_FIELDS: frozenset[str] = frozenset(
         "score",
         "source_item_id",
         "collected_at",
+        "batch_date",
         "last_seen_at",
         "analyzed_at",
         "reviewed_at",
@@ -128,6 +129,7 @@ TAG_PATTERN = re.compile(r"^[a-z0-9]+(-[a-z0-9]+)*$")
 DATETIME_PATTERN = re.compile(
     r"^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}(?:\.\d+)?(?:Z|[+-]\d{2}:\d{2})$"
 )
+DATE_PATTERN = re.compile(r"^\d{4}-\d{2}-\d{2}$")
 
 CHANNELS: frozenset[str] = frozenset({"telegram", "feishu"})
 DELIVERY_STATUSES: frozenset[str] = frozenset({"pending", "success", "failed"})
@@ -474,7 +476,10 @@ def _validate_repo_tags(entry: dict[str, Any], errors: list[str]) -> None:
 
 
 def _validate_repo_timestamps(entry: dict[str, Any], errors: list[str]) -> None:
-    """校验所有时间戳字段的类型与 ISO 8601 格式。
+    """校验时间戳与批次日期字段的类型与格式。
+
+    时间戳字段须为 ISO 8601 日期时间；``batch_date`` 为可选的批次归属
+    日期（采集计划日），须为 ``YYYY-MM-DD``。
 
     Args:
         entry: 知识条目。
@@ -490,6 +495,13 @@ def _validate_repo_timestamps(entry: dict[str, Any], errors: list[str]) -> None:
             )
         elif not _is_valid_datetime(value):
             errors.append(f"字段 {field!r} 不是合法的 ISO 8601 时间: {value!r}")
+    batch_value = entry.get("batch_date")
+    if batch_value is not None and (
+        not isinstance(batch_value, str) or DATE_PATTERN.fullmatch(batch_value) is None
+    ):
+        errors.append(
+            f"字段 'batch_date' 不是合法的日期（YYYY-MM-DD）: {batch_value!r}"
+        )
 
 
 def _validate_repo_channels(

@@ -215,6 +215,25 @@ def _today_compact() -> str:
     return datetime.now(_TZ).strftime("%Y%m%d")
 
 
+_BATCH_DATE_PATTERN = re.compile(r"^\d{4}-\d{2}-\d{2}$")
+
+
+def _batch_date() -> str:
+    """返回批次归属日期（采集计划日，``YYYY-MM-DD``）。
+
+    优先读取环境变量 ``COLLECT_BATCH_DATE``（由调度方注入，表示本次采集
+    所属的计划日，防止调度延迟跨午夜把批次翻到第二天）；未设置或格式
+    非法时回退 :func:`_today`。
+
+    Returns:
+        批次归属日期字符串。
+    """
+    raw = os.environ.get("COLLECT_BATCH_DATE", "").strip()
+    if raw and _BATCH_DATE_PATTERN.match(raw):
+        return raw
+    return _today()
+
+
 def _as_mapping(value: Any) -> Mapping[str, Any]:
     """将值安全地视作只读映射。
 
@@ -735,7 +754,7 @@ def _append_raw_items(items: Sequence[CollectedItem]) -> None:
     grouped: dict[str, list[CollectedItem]] = {}
     for item in items:
         grouped.setdefault(item.source, []).append(item)
-    date = _today()
+    date = _batch_date()
     for source, group in grouped.items():
         records: list[dict[str, Any]] = []
         for item in group:
@@ -1139,6 +1158,7 @@ def _build_article(entry: AnalyzedItem) -> dict[str, Any]:
         "status": "analyzed",
         "source_item_id": item.source_item_id,
         "collected_at": item.collected_at,
+        "batch_date": _batch_date(),
         "analyzed_at": entry.analyzed_at,
         "model": entry.model,
         "prompt_version": _PROMPT_VERSION,
