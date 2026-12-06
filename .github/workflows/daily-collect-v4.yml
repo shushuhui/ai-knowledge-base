@@ -63,7 +63,7 @@ jobs:
           OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           COLLECT_BATCH_DATE: ${{ steps.batch_date.outputs.date }}
-        run: python pipeline/pipeline.py --sources github,rss --limit 20 --verbose
+        run: python -m pipeline.pipeline --sources github,rss --limit 20 --verbose
 
       - name: Validate new articles
         shell: bash

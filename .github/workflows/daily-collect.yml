@@ -9,7 +9,6 @@ on:
 permissions:
   contents: write
   actions: read
-  actions: read
 
 concurrency:
   group: daily-collect
