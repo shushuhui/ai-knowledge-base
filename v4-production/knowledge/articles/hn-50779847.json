@@ -1,0 +1,22 @@
+{
+  "id": "hn-50779847",
+  "title": "RAG vs. MCP: Which One Should Your Agent Use",
+  "source": "hacker_news",
+  "source_url": "https://openrouter.ai/blog/insights/rag-vs-mcp/",
+  "summary": "OpenRouter 博客文章对比 RAG 与 MCP 两种技术路线，探讨构建智能体时应如何选择外部知识接入方案。",
+  "content": "## 概述\n\n该内容来自 Hacker News，指向 OpenRouter 博客的一篇文章 RAG vs. MCP: Which One Should Your Agent Use。文章围绕智能体接入外部知识与工具的两种主流方案展开：RAG（检索增强生成）通过向量检索将相关文档注入上下文，而 MCP（Model Context Protocol）则以标准化协议让模型调用外部工具与数据源。文章旨在为开发者在两者之间做技术选型提供决策参考。\n\n## 技术亮点\n\n- 选型视角清晰：将 RAG 与 MCP 置于同一对比框架下，聚焦智能体场景中知识注入与工具调用两条路径的取舍，切中当前 agent 开发的核心决策点。\n- 紧扣生态热点：MCP 作为 Anthropic 推出的开放协议近期关注度较高，与传统 RAG 架构的对比有助于理解两者并非互斥、而可能互补的关系。\n- 面向实践者：从你的智能体该用哪个这一实际问题出发，具有工程落地的指导意义。\n\n## 质量评分与理由\n\n评分：4/10。\n\n当前可获取的仅有标题、来源与链接元信息，Hacker News 上热度仅 5 分、0 条评论，正文细节、代码示例、性能对比数据等均无法核实，因此只能依据标题判断主题价值，内容深度与可靠性信息缺失。",
+  "tags": [
+    "rag",
+    "mcp",
+    "agent"
+  ],
+  "status": "analyzed",
+  "source_item_id": "50779847",
+  "collected_at": "2026-12-06T20:07:47+08:00",
+  "batch_date": "2026-12-06",
+  "analyzed_at": "2026-12-06T20:16:58+08:00",
+  "model": "mimo-v2.6-pro",
+  "prompt_version": "pipeline-v1",
+  "author": "teleforce",
+  "score": 5
+}

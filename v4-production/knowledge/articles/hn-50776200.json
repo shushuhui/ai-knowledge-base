@@ -1,0 +1,21 @@
+{
+  "id": "hn-50776200",
+  "title": "Show HN: Meetwing – meetups your AI agent arranges for you",
+  "source": "hacker_news",
+  "source_url": "https://meetwing.app/",
+  "summary": "Show HN 发布的 Meetwing 项目，宣称可由 AI agent 自动安排线下聚会活动。当前仅有产品链接与 HN 条目，无任何技术细节或文档，信息量极少。",
+  "content": "## 概述\n该条目为 Hacker News 上的 Show HN 帖子，介绍 Meetwing——一个据称由 AI agent 代用户安排 meetup 聚会的产品（meetwing.app）。除标题、链接与基本热度信息（3 分、0 评论）外，内容未提供架构、模型选型、agent 编排方式或数据处理等任何技术说明。\n\n## 技术亮点\n1. **Agent 驱动的活动安排场景**：标题表明其核心卖点是由 AI agent 自主完成聚会的组织与安排，属于 agent 应用层的一个生活服务场景。\n2. **产品已上线可访问**：提供了独立站点 meetwing.app，具备可直接验证的产品入口。\n\n## 质量评分与理由\n**质量评分：2/10**\n\n理由：内容仅为一条 HN 推广帖，缺少技术正文、实现细节、代码仓库或评测数据，且热度低（3 分）、无社区讨论可参考，无法进行有依据的技术分析。\n\n## 补充说明\n若需进一步评估，需查阅站点文档、开源仓库或作者补充的技术说明。",
+  "tags": [
+    "agent",
+    "tooling"
+  ],
+  "status": "analyzed",
+  "source_item_id": "50776200",
+  "collected_at": "2026-12-06T20:07:47+08:00",
+  "batch_date": "2026-12-06",
+  "analyzed_at": "2026-12-06T20:18:37+08:00",
+  "model": "mimo-v2.6-pro",
+  "prompt_version": "pipeline-v1",
+  "author": "windyfly",
+  "score": 3
+}

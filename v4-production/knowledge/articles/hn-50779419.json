@@ -1,0 +1,20 @@
+{
+  "id": "hn-50779419",
+  "title": "The bitter lesson for agent memory",
+  "source": "hacker_news",
+  "source_url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+  "summary": "Hacker News 热门文章《The bitter lesson for agent memory》，借 Sutton 的“苦涩教训”讨论智能体记忆的方向。当前仅有标题、链接与互动数据，正文细节未",
+  "content": "## 概述\n本文来自 hatchery.build 博客（作者 tosh），经 Hacker News 分享，获得 374 点、118 条评论。从标题看，文章将 Rich Sutton 的“苦涩教训”（依赖通用可扩展方法优于依赖人类先验知识）类比到 agent memory（智能体记忆）设计问题。**注：可得信息仅为标题、链接与互动元数据，正文论点与证据未提供，以下分析基于标题语义，不代表文章实际内容。**\n\n## 技术亮点\n1. **议题聚焦**：智能体记忆是 agent 长期任务与上下文管理的关键瓶颈，属当前热门方向。\n2. **视角鲜明**：以“苦涩教训”为框架，暗示应优先通用、可扩展的记忆机制而非手工设计的启发式结构。\n3. **社区反响较好**：374 分、118 条评论，显示话题具较高讨论价值与争议性。\n\n## 质量评分与理由\n**5/10**。可见材料仅含元数据，无法验证论据、实验或实现细节；评分反映话题价值而非文章技术深度，待获取正文后方可评估。",
+  "tags": [
+    "agent"
+  ],
+  "status": "analyzed",
+  "source_item_id": "50779419",
+  "collected_at": "2026-12-06T20:07:47+08:00",
+  "batch_date": "2026-12-06",
+  "analyzed_at": "2026-12-06T20:13:20+08:00",
+  "model": "mimo-v2.6-pro",
+  "prompt_version": "pipeline-v1",
+  "author": "tosh",
+  "score": 374
+}

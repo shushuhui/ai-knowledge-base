@@ -1,0 +1,22 @@
+{
+  "id": "hn-50774578",
+  "title": "Mistral Vibe: The coding agent for chonky codebases",
+  "source": "hacker_news",
+  "source_url": "https://mistral.ai/products/vibe/",
+  "summary": "Mistral 推出名为 Vibe 的编码智能体产品，定位于处理大规模（chonky）代码库。该内容来自 Hacker News，热度过 432、151 条评论，但摘要仅有标题与链接，缺乏技术细节。",
+  "content": "## 概述\n\nMistral 发布产品 **Mistral Vibe**，官方定位为「面向大体量代码库（chonky codebases）的编码智能体」。该条目由 Hacker News 用户 doener 提交，指向 Mistral 官方产品页 https://mistral.ai/products/vibe/，目前已获 432 点热度并产生 151 条讨论。\n\n## 技术亮点（基于标题与元信息推断，未获正文佐证）\n\n1. **大代码库场景定位**：标题明确强调面向「chonky codebases」，即超大规模/臃肿代码库，暗示其在长上下文检索、跨文件导航或仓库级索引方面做了针对性设计，但具体机制（如向量检索、AST 索引或长上下文窗口）在现有信息中未披露。\n2. **编码智能体形态**：产品被定义为 coding agent，理论上应包含代码理解、编辑与工具调用等智能体循环能力，但无法从给定材料确认其架构、底层模型或工具集。\n3. **厂商背景**：由 Mistral 直接发布，具备一线模型厂商产品化能力的背景；但模型规格、开放程度、推理成本等均无信息。\n\n## 质量评分与理由\n\n**质量评分：4/10**\n\n现有材料仅包含标题、链接与 HN 热度指标，缺少正文、技术架构、评测数据或基准结果，无法验证任何具体功能或性能声明；亮点部分只能基于标题措辞推断。HN 的高热度（432 分、151 评论）说明话题受关注，但社区讨论内容亦未提供。若后续补充产品文档或基准测试，评分可显著上调。",
+  "tags": [
+    "coding-agent",
+    "agent",
+    "llm"
+  ],
+  "status": "analyzed",
+  "source_item_id": "50774578",
+  "collected_at": "2026-12-06T20:07:47+08:00",
+  "batch_date": "2026-12-06",
+  "analyzed_at": "2026-12-06T20:13:08+08:00",
+  "model": "mimo-v2.6-pro",
+  "prompt_version": "pipeline-v1",
+  "author": "doener",
+  "score": 432
+}
