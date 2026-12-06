@@ -1,0 +1,22 @@
+{
+  "id": "hn-50765259",
+  "title": "We read an LLM's unsaid thought and found it in the weights – LEAN Proove",
+  "source": "hacker_news",
+  "source_url": "https://github.com/IamLumae/D.R.E.A.M/blob/main/RESULT.md",
+  "summary": "Hacker News 上一则低热度分享，指向 GitHub 上的 D.R.E.M. 项目 RESULT.md，声称在模型权重中发现 LLM 未明说的'思考'并用 Lean 做形式化证明，技术细节有限",
+  "content": "## 概述\n该条目来自 Hacker News，由 LumaeAiResearch 发布，链接至 GitHub 仓库 IamLumae/D.R.E.M. 的 RESULT.md 文件。标题宣称通过某种方式读取了大语言模型\"未言说的思考\"，并将其定位到模型权重之中，同时提及 Lean 形式化证明（\"LEAN Proove\"）。目前提供的素材仅包含标题、链接与社交热度数据（4 分、2 条评论），未包含具体方法论、实验设置或结果数据。\n\n## 技术亮点\n1. **可解释性与权重分析的结合**：若内容属实，将模型内部表示/权重与显式推理过程关联，属于模型可解释性研究方向，探讨 CoT 输出与内部状态是否一致。\n2. **形式化验证意图**：提及 Lean 证明，暗示尝试用形式化方法验证关于模型行为的命题，是较为少见的严谨性取向。\n3. **开源托管**：内容发布在 GitHub 上，理论上可复现与审计。\n\n## 质量评分与理由\n当前仅有标题与元信息，缺乏方法、证据与同行评议；GitHub 链接指向 RESULT.md 单一文件，标题存在拼写问题（\"Proove\"），且 HN 热度极低（4 分、2 评论），社区关注度有限。因此可核实的信息密度很低，评分保守。\n\n## 质量评分\n\n3/10 — 仅有标题与元数据、无方法与结果细节，且社区热度低、来源未经同行评议，可核实信息不足。",
+  "tags": [
+    "llm",
+    "reasoning",
+    "open-source"
+  ],
+  "status": "analyzed",
+  "source_item_id": "50765259",
+  "collected_at": "2026-12-06T19:50:19+08:00",
+  "batch_date": "2026-12-06",
+  "analyzed_at": "2026-12-06T20:03:13+08:00",
+  "model": "mimo-v2.6-pro",
+  "prompt_version": "pipeline-v1",
+  "author": "LumaeAiResearch",
+  "score": 4
+}

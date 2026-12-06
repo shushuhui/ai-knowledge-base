@@ -1,0 +1,22 @@
+{
+  "id": "gh-1484351602",
+  "title": "Oiltheexemplify/ai-crypto-signals — AI crypto signal bot for Windows. Real time entries, take profit and stop loss for BTC, ETH and top altcoins. Works as a desktop app or Telegram bot.",
+  "source": "github_trending",
+  "source_url": "https://github.com/Oiltheexemplify/ai-crypto-signals",
+  "summary": "Windows 平台 AI 加密货币信号机器人，支持 BTC、ETH 及主流山寨币的实时入场、止盈与止损信号，可作为桌面应用或 Telegram 机器人运行，含机器学习与交易信号相关话题。",
+  "content": "## 概述\n该项目是面向 Windows 的加密货币信号机器人，提供 BTC、ETH 及主流山寨币的实时入场点、止盈（take profit）与止损（stop loss）信号，可作为桌面应用或 Telegram 机器人使用。仓库话题涵盖 ai、bitcoin、crypto、ethereum、machine-learning、telegram-bot、trading、trading-signals、windows。\n\n## 技术亮点\n- **双形态部署**：同时提供 Windows 桌面应用与 Telegram Bot 两种交互方式，覆盖本地与移动端使用场景。\n- **实时交易信号输出**：针对 BTC、ETH 及主流山寨币给出入场、止盈、止损三类信号，输出结构直接面向交易执行。\n- **机器学习相关话题标注**：仓库 topics 包含 machine-learning，表明其信号生成可能涉及 ML 方法（具体模型、数据与准确率未在描述中披露）。\n\n## 质量评分与理由\n评分为 5/10。仓库在 GitHub Trending 获得 179 热度，具备可用的双端产品形态；但描述中未提供模型架构、训练数据、回测结果或信号准确率等关键证据，且加密交易信号类项目存在固有风险，技术可信度难以仅凭现有信息评估。",
+  "tags": [
+    "agent",
+    "tooling"
+  ],
+  "status": "discarded",
+  "source_item_id": "1484351602",
+  "collected_at": "2026-12-06T19:50:19+08:00",
+  "batch_date": "2026-12-06",
+  "analyzed_at": "2026-12-06T19:53:10+08:00",
+  "model": "mimo-v2.6-pro",
+  "prompt_version": "pipeline-v1",
+  "author": "Oiltheexemplify",
+  "score": 179,
+  "discard_reason": "spam: 灰产/推广关键词（加密货币）"
+}

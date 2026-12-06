@@ -1,0 +1,22 @@
+{
+  "id": "hn-50774578",
+  "title": "Mistral Vibe: The coding agent for chonky codebases",
+  "source": "hacker_news",
+  "source_url": "https://mistral.ai/products/vibe/",
+  "summary": "Mistral 推出面向大型代码库的编码智能体 Mistral Vibe，产品页在 Hacker News 获 431 分、149 条评论。现有信息仅含标题与热度数据，缺少架构、评测等技术细节，无法做",
+  "content": "## 概述\n根据提供的信息，该条目来自 Hacker News，标题为「Mistral Vibe: The coding agent for chonky codebases」，指向 Mistral 官方产品页（https://mistral.ai/products/vibe/），由用户 doener 发布，获得 431 points 与 149 条评论。内容表明 Mistral Vibe 是 Mistral 官方推出的一款编码智能体（coding agent），其产品定位聚焦于「庞大的代码库（chonky codebases）」这一场景。\n\n需要注意的是，当前输入仅包含标题、链接与热度数据，未提供产品页面正文、技术架构、模型规格、基准测试或定价信息，因此以下亮点仅基于标题与元数据可推断的范围，不代表已验证的产品功能。\n\n## 技术亮点（基于有限信息）\n1. **面向大型代码库的场景定位**：标题明确强调针对「chonky codebases」，暗示该工具在上下文处理、代码检索或仓库级理解上有所侧重，但具体机制（如 RAG、长上下文、索引方案）无从核实。\n2. **由模型厂商直接提供**：Mistral 是 LLM 开发商，Vibe 作为其官方产品，可能与其自研模型深度配合；但具体使用哪一型号、是否支持第三方模型均未在给定信息中出现。\n3. **社区关注度较高**：431 分、149 条评论说明该产品在 Hacker News 引发了较多讨论，可作为行业关注度的参考指标，但热度不等同于技术质量。\n\n## 质量评分与理由\n综合评分 **5/10**。评分基于：产品定位清晰且来源可信（Mistral 官方 + HN 高热度），但可获取的技术细节几乎为空白，缺少架构说明、评测数据与实现细节，无法支撑对技术内容的深度判断。",
+  "tags": [
+    "coding-agent",
+    "agent",
+    "llm"
+  ],
+  "status": "analyzed",
+  "source_item_id": "50774578",
+  "collected_at": "2026-12-06T19:50:19+08:00",
+  "batch_date": "2026-12-06",
+  "analyzed_at": "2026-12-06T19:57:32+08:00",
+  "model": "mimo-v2.6-pro",
+  "prompt_version": "pipeline-v1",
+  "author": "doener",
+  "score": 431
+}

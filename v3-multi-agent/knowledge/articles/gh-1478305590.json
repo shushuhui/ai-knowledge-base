@@ -1,0 +1,22 @@
+{
+  "id": "gh-1478305590",
+  "title": "B3D-Makers/openfang-auto-clip — OpenFang Auto Clip: Visual Media Slicing Streamlined Creative Workflows",
+  "source": "github_trending",
+  "source_url": "https://github.com/B3D-Makers/openfang-auto-clip",
+  "summary": "OpenFang Auto Clip 是 B3D-Makers 发布的视觉媒体切片工具，面向短视频创作流程自动化，支持版权安全的素材裁剪与 Instagram Reels 等内容分发，GitHub 热",
+  "content": "## 概述\n\nOpenFang Auto Clip 是一个托管于 GitHub（B3D-Makers/openfang-auto-clip）的视觉媒体切片项目，目标是简化创作者的剪辑工作流。从其 Topics 标签（ai-video、automated-video-editing、media-pipeline、content-creation、copyright-safe、instagram-reels）可以判断，该项目定位为面向短视频与内容创作场景的自动化视频剪辑流水线，属于 OpenFang 系列工具之一。项目在 GitHub Trending 上获得 120 的热度，表明其获得了一定的社区关注。\n\n## 技术亮点\n\n1. **自动化媒体切片流水线**：项目主题包含 automated-video-editing 与 media-pipeline，说明其核心能力是将长视频素材自动切分为可用于社交平台分发的短片段，减少人工剪辑成本。\n2. **版权安全导向**：专门标注 copyright-safe 主题，暗示其在素材切片过程中考虑了版权合规性，这在内容创作工具中是差异化定位。\n3. **面向社交分发的输出场景**：instagram-reels 标签表明其输出格式或工作流针对竖屏短视频平台进行了适配，贴合当下短视频创作需求。\n\n## 质量评分与理由\n\n**质量评分：5/10**\n\n**评分理由**：给定信息仅包含标题、简介与 Topics 标签，缺少架构说明、API 文档、性能指标、测试结果或使用示例，且主要语言为 HTML，难以评估其技术实现深度与可靠性；但项目定位清晰且有一定社区热度。\n\n## 总体评价\n\n该项目更接近内容创作工具而非典型 AI/LLM 基础设施。若后续能提供架构文档、模型依赖说明（如是否依赖视觉模型做场景切分）以及对比基准，其技术价值将更易评估。",
+  "tags": [
+    "tooling",
+    "open-source",
+    "multimodal"
+  ],
+  "status": "analyzed",
+  "source_item_id": "1478305590",
+  "collected_at": "2026-12-06T19:50:19+08:00",
+  "batch_date": "2026-12-06",
+  "analyzed_at": "2026-12-06T19:55:48+08:00",
+  "model": "mimo-v2.6-pro",
+  "prompt_version": "pipeline-v1",
+  "author": "B3D-Makers",
+  "score": 120
+}

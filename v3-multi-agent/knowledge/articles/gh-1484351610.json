@@ -1,0 +1,23 @@
+{
+  "id": "gh-1484351610",
+  "title": "Onyxoacolander/ai-image-upscaler — Free AI image upscaler for Windows. Upscale photos up to 4x with a local model. No cloud, no upload limits, no account.",
+  "source": "github_trending",
+  "source_url": "https://github.com/Onyxoacolander/ai-image-upscaler",
+  "summary": "Onyxoacolander/ai-image-upscaler 是一款面向 Windows 的免费 AI 图像放大工具，基于 ONNX 本地模型实现最高 4 倍超分辨率，无需云端、无上传限制、无需注",
+  "content": "## 概述\n\nOnyxoacolander/ai-image-upscaler 是一个 GitHub Trending 上的开源项目（热度 178），提供 Windows 平台的免费 AI 图像放大能力。其核心是使用 ONNX 格式的本地模型对照片进行最高 4 倍的超分辨率处理，全流程在本机完成，不依赖云服务、不设上传数量限制，也不要求用户注册账号。\n\n## 技术亮点\n\n1. **本地 ONNX 推理**：项目采用 ONNX 模型格式，意味着模型可在本机推理运行，兼顾可移植性与部署便利性，同时避免图片数据离开用户设备，保护隐私。\n2. **超分辨率能力**：支持最高 4 倍放大，覆盖 image-upscaler、super-resolution 等典型图像增强场景，对照片类素材的清晰度恢复有明确价值。\n3. **零门槛使用体验**：免费、免账号、无上传限制，针对 Windows 桌面用户设计（topics 含 desktop、windows），降低了普通用户使用 AI 放大工具的成本。\n\n## 质量评分与理由\n\n评分：6/10。项目定位清晰、实用价值明确，且 GitHub Trending 热度达 178，说明有实际用户关注；但现有信息仅来自简介与 topics，缺少架构细节、模型来源、性能基准与效果对比等技术深度信息，且模型训练与评测依据不可考。\n\n**quality_score**: 6",
+  "tags": [
+    "open-source",
+    "inference",
+    "tooling",
+    "multimodal"
+  ],
+  "status": "analyzed",
+  "source_item_id": "1484351610",
+  "collected_at": "2026-12-06T19:50:19+08:00",
+  "batch_date": "2026-12-06",
+  "analyzed_at": "2026-12-06T19:53:25+08:00",
+  "model": "mimo-v2.6-pro",
+  "prompt_version": "pipeline-v1",
+  "author": "Onyxoacolander",
+  "score": 178
+}

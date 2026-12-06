@@ -1,0 +1,23 @@
+{
+  "id": "hn-50776146",
+  "title": "Sieve-df: a Rust fuzzer for LLM structured-output engines (llguidance, outlines)",
+  "source": "hacker_news",
+  "source_url": "https://github.com/Flotrpy/sieve-df",
+  "summary": "Sieve-df 是一个用 Rust 编写的模糊测试工具，针对 LLM 结构化输出引擎（如 llguidance、outlines）进行测试。该项目在 Hacker News 上热度为 5，目前公开信",
+  "content": "## 概述\n\nSieve-df 是一个开源项目，据标题描述为基于 Rust 的 fuzzer（模糊测试工具），目标对象是 LLM 结构化输出引擎，具体点名了 llguidance 与 outlines 两个用于约束解码/结构化输出的库。项目由 affanshaik 提交至 Hacker News，热度 5 点、0 条评论，尚未引起社区讨论。\n\n## 技术亮点\n\n- **针对结构化输出引擎的模糊测试**：结构化输出（JSON schema 约束解码）是 LLM 推理环节的可靠性关键路径，对该类引擎做 fuzz 测试有助于发现解析器与语法引导解码中的边界缺陷。\n- **Rust 实现**：Rust 具备内存安全与高性能特性，适合编写高频输入变异的 fuzz 工具，也与 llguidance 的 Rust 生态相契合。\n- **覆盖多个主流库**：标题表明其同时针对 llguidance 和 outlines，具备一定跨实现的测试覆盖面。\n\n## 质量评分与理由\n\n评分为 5 分。现有可分析信息仅限标题与来源元数据，缺少 README、代码细节、测试用例示例、发现的缺陷记录或基准数据，无法验证其实际效果与成熟度；选题方向有一定实用价值但尚无社区反馈佐证。\n\n## 质量评分\n\n5/10 — 选题针对 LLM 结构化输出可靠性有实用价值，但除标题外缺乏文档、测试结果或社区讨论，无法验证实际效果。",
+  "tags": [
+    "tooling",
+    "open-source",
+    "llm",
+    "inference"
+  ],
+  "status": "analyzed",
+  "source_item_id": "50776146",
+  "collected_at": "2026-12-06T19:50:19+08:00",
+  "batch_date": "2026-12-06",
+  "analyzed_at": "2026-12-06T20:02:21+08:00",
+  "model": "mimo-v2.6-pro",
+  "prompt_version": "pipeline-v1",
+  "author": "affanshaik",
+  "score": 5
+}

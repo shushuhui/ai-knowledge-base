@@ -1,0 +1,23 @@
+{
+  "id": "hn-50779847",
+  "title": "RAG vs. MCP: Which One Should Your Agent Use",
+  "source": "hacker_news",
+  "source_url": "https://openrouter.ai/blog/insights/rag-vs-mcp/",
+  "summary": "OpenRouter 博客文章，探讨 Agent 场景下 RAG 与 MCP 两种方案的选择。当前仅有标题与元数据，正文未提供，无法核实具体论点。",
+  "content": "## 概述\n\n本文来自 OpenRouter 博客（hacker_news 分享，作者 teleforce），标题为《RAG vs. MCP: Which One Should Your Agent Use》，主题是对比检索增强生成（RAG）与模型上下文协议（MCP）在智能体（Agent）设计中的定位与取舍。需要说明的是，当前输入仅包含标题、链接与热度元数据（5 分、0 条评论），未提供正文内容，因此以下分析严格基于标题与元信息推断，不代表原文实际论述。\n\n## 技术亮点（基于标题推断）\n\n1. **RAG 与 MCP 的路线对比**：标题暗示文章在知识获取层面比较「预检索嵌入式知识库」与「运行时工具/上下文协议接入」两条路径，这是当前 Agent 架构的典型争议点。\n2. **面向实践的选型视角**：\"Which One Should Your Agent Use\" 表明文章可能给出面向开发者的选择标准，而非纯理论综述。\n3. **厂商视角的技术布道**：出自 OpenRouter（LLM 路由/聚合服务）官方博客，通常倾向于工程落地与集成建议。\n\n## 质量评分与理由\n\n**评分：4/10**\n\n理由：无法获取正文，论点、数据与代码示例均不可验证；且 HN 热度较低（5 分、0 评论），社区讨论反馈几乎为空。若后续提供全文，评分可重新评估。",
+  "tags": [
+    "agent",
+    "rag",
+    "mcp",
+    "llm"
+  ],
+  "status": "analyzed",
+  "source_item_id": "50779847",
+  "collected_at": "2026-12-06T19:50:19+08:00",
+  "batch_date": "2026-12-06",
+  "analyzed_at": "2026-12-06T20:02:38+08:00",
+  "model": "mimo-v2.6-pro",
+  "prompt_version": "pipeline-v1",
+  "author": "teleforce",
+  "score": 5
+}

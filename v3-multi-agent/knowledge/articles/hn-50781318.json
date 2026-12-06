@@ -1,0 +1,23 @@
+{
+  "id": "hn-50781318",
+  "title": "AI mathematics does not rely on brute force",
+  "source": "hacker_news",
+  "source_url": "https://www.seangoedecke.com/ai-mathematics-does-not-rely-on-brute-force/",
+  "summary": "该文探讨 AI 在数学推理中并非依靠穷举暴力搜索，而是借助模式识别与抽象推理能力，质疑将 LLM 数学能力简单等同于搜索与记忆的观点。",
+  "content": "## 概述\n文章来自 Sean Goedecke 的博客，围绕“AI 做数学并不依赖暴力穷举”这一命题展开，回应了将大语言模型数学能力归因于穷举搜索、题库记忆或重排序（best-of-N）等机械过程的常见论调。\n\n## 技术亮点\n- **反穷举论证**：作者指出暴力搜索在数学问题空间中组合爆炸，无法解释 LLM 在新颖问题上的求解表现。\n- **推理 vs 记忆的区分**：文章尝试区分真正的问题分解与抽象推理同训练数据检索之间的界限，触及 LLM 泛化能力的核心问题。\n- **对评测方法论的启示**：若暴力搜索解释不成立，则现有数学 benchmark 的设计需要更关注推理过程而非最终答案。\n\n## 质量评分与理由\n内容为观点型博客文章，观点有启发性，但并未附带实验数据、基准测试或可复现的证据支撑，属于思辨性讨论，故评 6 分。\n\n## 质量评分\n\n6/10 — 观点有启发性但缺少实验数据、基准测试或可复现的实证支撑，属思辨性博文。",
+  "tags": [
+    "reasoning",
+    "evaluation",
+    "llm",
+    "benchmark"
+  ],
+  "status": "analyzed",
+  "source_item_id": "50781318",
+  "collected_at": "2026-12-06T19:50:19+08:00",
+  "batch_date": "2026-12-06",
+  "analyzed_at": "2026-12-06T20:02:49+08:00",
+  "model": "mimo-v2.6-pro",
+  "prompt_version": "pipeline-v1",
+  "author": "eigenBasis",
+  "score": 5
+}

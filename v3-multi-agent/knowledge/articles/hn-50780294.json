@@ -1,0 +1,22 @@
+{
+  "id": "hn-50780294",
+  "title": "Plato's Key-a rotation and a global scale let an LLM use other's representations",
+  "source": "hacker_news",
+  "source_url": "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key",
+  "summary": "斯坦福 Hazy Research 提出“Plato's Key”：仅用一次旋转与全局缩放即可让一个 LLM 使用其他模型的内部表示，实现跨模型表示对齐。",
+  "content": "## 概述\n根据标题与来源信息（Hacker News，作者 tomrod，75 分、19 条评论），该文来自斯坦福 Hazy Research 博客，主题为跨大语言模型的表示复用：通过一次旋转变换与一个全局缩放因子，使某个 LLM 能够直接利用另一个模型的内部表示（hidden representations）。这一思路对应典型的表示对齐（representation alignment）问题，即不同模型的隐空间通常在各自坐标系下无直接可比性，需经变换后才能互操作。\n\n## 技术亮点\n1. **极简对齐变换**：仅使用旋转（可能为正交变换）加全局缩放两个自由度完成对齐，参数量极小，若属实则说明不同 LLM 的表示空间存在近似的线性同构结构。\n2. **跨模型表示复用**：一个模型可直接消费其他模型的表示，潜在价值包括模型拼接、知识迁移与异构模型协作，但文中未给出具体应用细节。\n3. **可验证性强的假设**：旋转变换可用 Procrustes 类方法求解，便于复现与检验，但现有信息未提供实验设置、基线或量化结果。\n\n## 质量评分与理由\n**5/10**。选题新颖且来源可信（Stanford Hazy Research），但当前仅有标题与元数据，缺少方法描述、实验数据、对比基线与代码链接，无法核实其结论的有效性。HN 热度 75 与 19 条评论显示中等关注度，但不足以作为质量证据。",
+  "tags": [
+    "llm",
+    "embedding",
+    "training"
+  ],
+  "status": "analyzed",
+  "source_item_id": "50780294",
+  "collected_at": "2026-12-06T19:50:19+08:00",
+  "batch_date": "2026-12-06",
+  "analyzed_at": "2026-12-06T19:59:09+08:00",
+  "model": "mimo-v2.6-pro",
+  "prompt_version": "pipeline-v1",
+  "author": "tomrod",
+  "score": 75
+}

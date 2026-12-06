@@ -1,0 +1,23 @@
+{
+  "id": "gh-1478284147",
+  "title": "ammarkassabli/ai-site-cloner — AI Site Cloner: Pixel-Accurate Next.js Replication with Spec-Gated AI Builders",
+  "source": "github_trending",
+  "source_url": "https://github.com/ammarkassabli/ai-site-cloner",
+  "summary": "AI Site Cloner 是一个开源项目，利用 AI 构建器将网页截图以像素级精度复刻为 Next.js 项目，结合 Playwright、Tailwind CSS 与“Spec-Gated”规格",
+  "content": "## 概述\n\nAI Site Cloner（ammarkassabli/ai-site-cloner）是一个来自 GitHub Trending 的开源项目（热度 121），主要语言为 HTML。其核心目标是通过 AI 构建器（AI Builders）把现有网站以像素级精度（pixel-accurate / pixel-perfect）复刻为 Next.js 项目，属于 screenshot-to-code 方向的开发工具。\n\n## 技术亮点\n\n1. **Spec-Gated AI Builders**：项目名称与简介强调“Spec-Gated”，即用规格约束来门控 AI 生成过程，而非让模型自由发挥，有助于控制复刻结果与目标页面的一致性。\n2. **截图到代码链路**：Topics 中包含 screenshot-to-code、playwright、tailwindcss、nextjs，表明其工作流可能依赖 Playwright 进行页面截图与对比验证，并用 Tailwind CSS + Next.js 作为输出技术栈。\n3. **面向 AI 编码工具生态**：Topics 标注了 claude、claude-code、cursor、ai-agents，说明项目适配或针对多种 AI 编码助手/Agent 场景，具有一定的工具链整合意图。\n\n## 质量评分与理由\n\n**评分：6/10**\n\n现有信息显示项目概念清晰、技术栈主流且已登上 Trending，具备一定实用价值；但仅凭标题、简介与 Topics 无法验证“像素级精度”的实际效果、Spec-Gated 的具体实现机制与基准测试数据，故评分居中。\n\n> 注：以上分析仅基于提供的元数据（标题、简介、Topics、语言、热度），未包含 README 正文、代码实现或评测结果。",
+  "tags": [
+    "coding-agent",
+    "agent",
+    "tooling",
+    "open-source"
+  ],
+  "status": "analyzed",
+  "source_item_id": "1478284147",
+  "collected_at": "2026-12-06T19:50:19+08:00",
+  "batch_date": "2026-12-06",
+  "analyzed_at": "2026-12-06T19:54:40+08:00",
+  "model": "mimo-v2.6-pro",
+  "prompt_version": "pipeline-v1",
+  "author": "ammarkassabli",
+  "score": 121
+}

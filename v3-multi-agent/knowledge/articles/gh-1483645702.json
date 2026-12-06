@@ -1,0 +1,24 @@
+{
+  "id": "gh-1483645702",
+  "title": "rinbayconra1977/mit-institute-free-ai-api — Massachusetts Institute of Technology - Institute of AI. Free AI API: all top models (Claude, GPT, GLM) via one OpenAI-compatible endpoint. Free forever.",
+  "source": "github_trending",
+  "source_url": "https://github.com/rinbayconra1977/mit-institute-free-ai-api",
+  "summary": "GitHub Trending 上的仓库宣称由 MIT 旗下机构提供免费 AI API，可经单一 OpenAI 兼容端点调用 Claude、GPT、GLM 等顶级模型并永久免费。其官方身份与商业模式缺",
+  "content": "## 概述\n\n该项目（rinbayconra1977/mit-institute-free-ai-api）来自 GitHub Trending，热度约 1342。其宣传口径为“Massachusetts Institute of Technology - Institute of AI”提供的免费 AI API：通过一个 OpenAI 兼容端点统一接入 Claude、GPT、GLM 等主流模型，并声称“Free forever”。Topics 标签包括 ai-api、ai-models、api-gateway、free-ai、free-llm 等。\n\n## 技术亮点（基于声明）\n\n1. **OpenAI 兼容统一端点**：以单一 API 网关聚合多家闭源模型，理论上可让现有依赖 OpenAI SDK 的应用以最小改动切换模型供应商。\n2. **多模型覆盖**：宣称同时覆盖 Claude、GPT、GLM 等不同厂商模型，具备一定聚合编排价值。\n3. **零成本接入**：若属实，可显著降低个人开发者的模型调用门槛。\n\n## 风险与可信度评估\n\n- **身份存疑**：MIT 并无被公开证实的“MIT Institute of AI”提供此类免费商用级 API 的官方项目；命名方式高度疑似借名校品牌背书。\n- **商业逻辑不成立**：Claude、GPT 等模型按 token 计费，第三方“永久免费”转售在无资金来源说明的情况下不可持续，常见于密钥/凭据收集、后续收费或滥用上游账号的套路。\n- **供应链风险**：接入此类网关可能导致 API Key、用户对话内容泄露，或在企业环境中形成影子 AI 通道。\n\n建议仅在隔离环境中以无敏感信息的方式验证，勿提交任何真实凭据。\n\n## 质量评分与理由\n\n评分：2/10。项目宣传内容存在明显的品牌冒用嫌疑与不成立的商业模式，缺乏可验证的技术文档、测试数据或官方背书，实用价值与安全性均无法确认。",
+  "tags": [
+    "llm",
+    "inference",
+    "tooling",
+    "safety"
+  ],
+  "status": "discarded",
+  "source_item_id": "1483645702",
+  "collected_at": "2026-12-06T19:50:19+08:00",
+  "batch_date": "2026-12-06",
+  "analyzed_at": "2026-12-06T19:50:46+08:00",
+  "model": "mimo-v2.6-pro",
+  "prompt_version": "pipeline-v1",
+  "author": "rinbayconra1977",
+  "score": 1342,
+  "discard_reason": "spam: 标题词频堆砌（institute×≥3）"
+}

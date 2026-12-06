@@ -1,0 +1,21 @@
+{
+  "id": "gh-1481145363",
+  "title": "pihedy/laravel-cobol — The COBOL framework for ambitious mainframe applications. AI-first, 1959-ready. Ship confidently. Understand optionally.",
+  "source": "github_trending",
+  "source_url": "https://github.com/pihedy/laravel-cobol",
+  "summary": "laravel-cobol 是一个用 COBOL 编写的恶搞式框架项目，宣称面向大型机、'AI-first、1959-ready'，风格戏谑，属 GitHub Trending 上的趣味/讽刺型开源项",
+  "content": "## 概述\n\n`pihedy/laravel-cobol` 是一个出现在 GitHub Trending（热度 224）上的项目，自我描述为 \"The COBOL framework for ambitious mainframe applications. AI-first, 1959-ready. Ship confidently. Understand optionally.\"，并带有 laravel-multiverse 等话题标签。从名称与文案判断，这是一个把 PHP 生态的 Laravel 命名与 1959 年诞生的 COBOL 语言进行错位拼接的讽刺/玩笑式项目，主要价值在于娱乐性与话题传播，而非严肃的工程实践。其描述本身也以反讽口吻自嘲（\"Understand optionally\"）。\n\n## 技术亮点\n\n- **主题与文案的创意包装**：将 \"AI-first\" 这类现代流行语与 \"1959-ready\" 这种复古定位并置，制造强烈反差，是该项目获得关注（热度 224）的主要原因。\n- **语言选型罕见**：仓库主要语言标注为 COBOL，并关联 gnucobol、mainframe 等话题，在 GitHub 以 JS/Python/Go 为主的趋势榜单中具备辨识度。\n- **生态梗的延续**：属于 laravel-multiverse 系列命名的一部分，体现了社区内部的模因（meme）式命名文化。\n\n## 质量评分与理由\n\n**评分：2/10**。该项目为讽刺性/娱乐性项目，仓库简介与文档均为戏谑文案，未提供任何可验证的架构说明、测试、基准数据或实际技术成果；仅从给定信息看，其话题标签虽含 benchmark，但无任何基准测试结果支撑。",
+  "tags": [
+    "framework",
+    "benchmark"
+  ],
+  "status": "analyzed",
+  "source_item_id": "1481145363",
+  "collected_at": "2026-12-06T19:50:19+08:00",
+  "batch_date": "2026-12-06",
+  "analyzed_at": "2026-12-06T19:51:37+08:00",
+  "model": "mimo-v2.6-pro",
+  "prompt_version": "pipeline-v1",
+  "author": "pihedy",
+  "score": 224
+}

@@ -1,0 +1,22 @@
+{
+  "id": "hn-50765708",
+  "title": "C64 3D first person game written in assembly by an LLM",
+  "source": "hacker_news",
+  "source_url": "https://github.com/needlestack/lest-c64",
+  "summary": "一个名为 lest-c64 的开源项目：由大语言模型编写、运行于 Commodore 64 的 3D 第一人称游戏，以汇编语言实现，在 Hacker News 上获得 128 分热度与 53 条评论。",
+  "content": "## 概述\n本条目来自 Hacker News，介绍 GitHub 仓库 needlestack/lest-c64：一款由大语言模型（LLM）生成、用汇编语言编写的 Commodore 64 平台 3D 第一人称游戏。由于可用信息仅限标题、链接与社区热度数据，以下分析仅基于标题所陈述的事实，不对实现细节做任何推测。\n\n## 技术亮点\n1. **LLM 生成低级语言代码**：项目声称游戏以汇编（assembly）编写，而汇编对指令集、寄存器与内存布局要求严格，容错率低，是 LLM 代码生成中较有挑战性的目标语言。\n2. **受限硬件上的 3D 第一人称实现**：标题表明游戏在 C64 这一 8 位复古平台上实现 3D 第一人称视角，说明生成的代码需要针对有限算力与内存进行优化（具体手法未知，仅为标题蕴含的技术约束）。\n3. **开源可复现**：项目托管于 GitHub（needlestack/lest-c64），代码公开可查证，便于社区验证 LLM 生成汇编代码的实际质量。\n\n## 质量评分与理由\n给 7/10。依据是：标题信息明确、项目具备技术新颖性且开源可验证，但本条目未提供实现细节、提示工程方法、模型信息或量化评测，信息密度主要依赖标题。",
+  "tags": [
+    "llm",
+    "coding-agent",
+    "open-source"
+  ],
+  "status": "analyzed",
+  "source_item_id": "50765708",
+  "collected_at": "2026-12-06T19:50:19+08:00",
+  "batch_date": "2026-12-06",
+  "analyzed_at": "2026-12-06T19:57:54+08:00",
+  "model": "mimo-v2.6-pro",
+  "prompt_version": "pipeline-v1",
+  "author": "cyril-crutches",
+  "score": 128
+}

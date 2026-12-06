@@ -1,0 +1,23 @@
+{
+  "id": "hn-50771946",
+  "title": "An agent governance framework for enterprises",
+  "source": "hacker_news",
+  "source_url": "https://luciobaiocchi.com/blog/agent-governance-security-framework",
+  "summary": "一篇来自个人博客的企业级 AI Agent 治理与安全框架文章，发布于 Hacker News，热度较低、暂无评论，公开信息有限。",
+  "content": "## 概述\n\n本文来自 luciobaiocchi 的个人博客，标题为“An agent governance framework for enterprises”，通过 Hacker News 分享（4 分、0 条评论）。从标题可判断主题聚焦于企业场景下 AI Agent 的治理与安全框架设计。目前仅有标题与链接等元信息，正文细节、具体架构与实现方式未能获取，以下分析仅基于标题所示主题，相关推断需以原文为准。\n\n## 技术亮点（基于主题推断，待原文验证）\n\n1. **企业级治理视角**：标题强调 enterprises，暗示框架面向组织级部署场景，涉及权限、审计与责任归属等治理维度，而非单纯的单体 Agent 开发工具。\n2. **治理与安全结合**：标题同时出现 governance 与 security，表明框架可能将策略管控与安全边界作为同一设计目标处理。\n3. **框架化（framework）定位**：以 framework 自称，说明其可能提供一套结构化的方法论或组件集合，而非单点工具。\n\n## 质量评分与理由\n\n当前可获取的信息仅包含标题、链接与热度数据，正文内容不可见，无法核实其技术深度、案例或数据支撑。Hacker News 热度为 4 分且零评论，社区关注度与讨论验证均较低。因此评分偏低，属于信息不足情况下的保守评估。\n\n## 质量评分\n\n3/10 — 仅可获取标题与元数据，正文细节无法核实，且 HN 热度 4 分、0 评论，缺少社区验证与技术细节支撑。",
+  "tags": [
+    "agent",
+    "framework",
+    "safety",
+    "orchestration"
+  ],
+  "status": "analyzed",
+  "source_item_id": "50771946",
+  "collected_at": "2026-12-06T19:50:19+08:00",
+  "batch_date": "2026-12-06",
+  "analyzed_at": "2026-12-06T20:03:32+08:00",
+  "model": "mimo-v2.6-pro",
+  "prompt_version": "pipeline-v1",
+  "author": "luciobaiocchi",
+  "score": 4
+}

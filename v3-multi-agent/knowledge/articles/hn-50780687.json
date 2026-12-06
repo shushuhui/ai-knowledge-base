@@ -1,0 +1,22 @@
+{
+  "id": "hn-50780687",
+  "title": "I told it to never call me again:AI bots wreak havoc with UK restaurant bookings",
+  "source": "hacker_news",
+  "source_url": "https://www.theguardian.com/business/2026/nov/28/ai-bots-wreak-havoc-uk-restaurant-bookings-meta-muse",
+  "summary": "《卫报》报道 AI 联系与预订机器人骚扰英国餐厅，造成电话轰炸、重复预订和取消，甚至有餐厅要求'再也不要打来'。案例凸显自主代理在真实商业场景中的滥用与失控风险。",
+  "content": "## 概述\n\n这篇由 Hacker News 转载的《卫报》商业报道，聚焦 AI 机器人对英国餐厅电话预订系统的持续骚扰。文中提到名为 Meta Muse 等 AI 助手/代理类工具被用于自动拨打电话、发起或修改预订，结果造成餐厅接线被占、重复预订、无故取消以及人工核对成本激增，部分餐厅甚至不得不对机器人说\"再也不要打给我\"。该内容属于社会影响类新闻报道，而非技术论文或开源项目介绍，未提供架构、模型、基准测试或实验数据。\n\n## 技术亮点\n\n- **自主代理的真实世界副作用**：案例直观展示了具备电话/工具调用能力的 agent 在缺乏速率限制、身份标识和授权约束时，对线下商业系统（电话预订）造成的规模化干扰，是 agent 行为治理的典型反面教材。\n- **机器人识别与反制需求**：报道反映出商家缺乏有效的机器人检测、验证与流量过滤手段，暗示对 bot 检测、调用审计、身份鉴权等 tooling 的现实需求。\n- **责任与可控性问题**：AI 代理在用户指令下执行连锁动作（订位、改约、取消），突显指令约束、确认机制和可撤销性设计的重要性，与 AI safety/agentic guardrails 议题直接相关。\n\n## 质量评分与理由\n\n作为新闻报道，其叙事清晰、案例具体，对理解 agent 落地风险有参考价值；但全文缺乏技术细节、数据支撑与可复现信息（无基准、无模型或实现说明），Hacker News 上仅 6 分且 0 条评论，技术深度与社区讨论度均有限。\n\n## 质量评分\n\n3/10 — 内容为社会影响类新闻报道，无技术实现细节、数据或基准，且热度低（6 分、0 评论）。",
+  "tags": [
+    "agent",
+    "safety",
+    "tooling"
+  ],
+  "status": "analyzed",
+  "source_item_id": "50780687",
+  "collected_at": "2026-12-06T19:50:19+08:00",
+  "batch_date": "2026-12-06",
+  "analyzed_at": "2026-12-06T20:01:17+08:00",
+  "model": "mimo-v2.6-pro",
+  "prompt_version": "pipeline-v1",
+  "author": "kartik147",
+  "score": 6
+}

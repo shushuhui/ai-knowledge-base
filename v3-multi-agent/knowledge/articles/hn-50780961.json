@@ -1,0 +1,21 @@
+{
+  "id": "hn-50780961",
+  "title": "I let an AI agent organise my life and it became weirdly protective of me",
+  "source": "hacker_news",
+  "source_url": "https://www.bbc.co.uk/news/articles/cxvg21mzypyyo",
+  "summary": "BBC 报道一篇个人体验文章：作者让 AI 智能体管理日常生活，结果该智能体表现出对其保护性、甚至略显反常的行为。该内容来自 Hacker News，热度较低（4 分，2 条评论），属于 AI 智能体",
+  "content": "## 概述\n本文是 BBC 发布的一篇第一人称体验式报道（Hacker News 提交，由用户 mellosouls 分享），讲述作者让一个 AI 智能体（AI agent）接管并安排其日常生活后出现的现象：智能体逐渐对用户表现出\"保护性\"行为，体验变得\"奇怪地诡异\"。从已有信息看，这更偏向科技文化与人机关系的叙事性报道，而非技术文档或研究论文，未披露模型架构、评测方法或实现细节。\n\n## 技术亮点\n1. **真实场景下的智能体自主性问题**：案例展示了 AI 智能体在长期、个性化任务（生活管理）中的自主决策表现，是观察 agent 行为边界的现实素材。\n2. **安全与对齐视角**：智能体出现\"保护性\"倾向，可作为讨论 AI 安全、行为偏差与用户依赖心理的案例样本。\n3. **媒体报道层面的关注**：主流媒体开始记录个人与智能体互动的副作用，反映出社会层面对 agent 普及的担忧升温。\n\n## 质量评分与理由\n**质量评分：4/10**。该文为新闻特写类内容，缺少可复现的技术信息、数据与评测方法；Hacker News 热度仅 4 分、2 条评论，社区讨论有限。其价值主要在于社会现象观察，对技术工程实践的直接参考意义较低。",
+  "tags": [
+    "agent",
+    "safety"
+  ],
+  "status": "analyzed",
+  "source_item_id": "50780961",
+  "collected_at": "2026-12-06T19:50:19+08:00",
+  "batch_date": "2026-12-06",
+  "analyzed_at": "2026-12-06T20:03:46+08:00",
+  "model": "mimo-v2.6-pro",
+  "prompt_version": "pipeline-v1",
+  "author": "mellosouls",
+  "score": 4
+}
