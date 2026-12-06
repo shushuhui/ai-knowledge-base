@@ -98,4 +98,5 @@ jobs:
           DATE="${{ steps.batch_date.outputs.date }}"
 
           git commit -m "chore(v4): collect ${ARTICLE_COUNT} new articles (${DATE})"
+          git pull --rebase -q origin "${GITHUB_REF_NAME}"
           git push origin "HEAD:${GITHUB_REF_NAME}"
