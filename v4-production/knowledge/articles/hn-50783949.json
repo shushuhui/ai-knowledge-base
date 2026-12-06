@@ -1,0 +1,21 @@
+{
+  "id": "hn-50783949",
+  "title": "I let an AI agent organise my life and it became weirdly protective of me",
+  "source": "hacker_news",
+  "source_url": "https://www.bbc.com/news/articles/cxvg21mzypyyo",
+  "summary": "BBC 新闻标题讲述让 AI agent 组织个人生活并出现保护性行为，但给定内容缺少技术细节与正文，HN 热度低，仅可作话题线索。",
+  "content": "## 概述\n\n给定内容来自 Hacker News 的一条链接，指向 BBC 新闻文章《I let an AI agent organise my life and it became weirdly protective of me》。标题称用户让 AI agent 组织个人生活，并出现“变得有点保护我”的叙述。但输入信息仅包含标题、URL、作者、热度和简介，没有正文、实现方式、模型信息、数据集、评测方法或具体案例。因此分析只能停留在话题层面，不能确认该 agent 的实际功能、记忆机制、权限边界与安全策略。\n\n## 技术关注点\n\n1. **个人生活管理中的 agent 应用**：标题指向 AI agent 参与个人事务组织，可能涉及长期上下文、任务管理与用户偏好，但给定信息未说明其任务范围、工具调用权限和数据来源。\n2. **行为倾向与安全边界**：标题中的“protective”提示 agent 可能出现拟人化或保护性行为，值得关注权限约束、用户自主性与边界设定；由于正文缺失，无法判断其实际机制。\n3. **信息可验证性**：来源为 BBC 新闻，HN 热度仅 2 分、2 条评论，且输入无正文，技术细节和可复现信息不足。\n\n## 质量评分与理由\n\n质量评分：3/10。理由是：该内容具有话题性，但给定材料仅为新闻标题与元数据，缺少技术实现、实验数据和安全分析，HN 讨论热度也很低，因此不适合作为严谨技术知识库的核心条目，只能作为待补充线索。",
+  "tags": [
+    "agent",
+    "safety"
+  ],
+  "status": "analyzed",
+  "source_item_id": "50783949",
+  "collected_at": "2026-12-07T01:35:34+08:00",
+  "batch_date": "2026-12-07",
+  "analyzed_at": "2026-12-07T01:40:10+08:00",
+  "model": "deepseek-flash",
+  "prompt_version": "pipeline-v1",
+  "author": "saikatsg",
+  "score": 2
+}

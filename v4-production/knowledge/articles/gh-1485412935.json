@@ -1,0 +1,23 @@
+{
+  "id": "gh-1485412935",
+  "title": "HKUDS/Game-Anything — Game-Anything: Play Games. Learn Anything",
+  "source": "github_trending",
+  "source_url": "https://github.com/HKUDS/Game-Anything",
+  "summary": "HKUDS/Game-Anything 是 GitHub 趋势项目，主张“玩游戏、学任何东西”，Topics 覆盖 AI 智能体、浏览器游戏、游戏化学习、游戏生成、LLM 与强化学习环境；具体实现与效",
+  "content": "## 概述\nHKUDS/Game-Anything 出现在 GitHub Trending，作者为 HKUDS，仓库以 JavaScript 为主要语言，热度 336。公开标题与简介为“Game-Anything: Play Games. Learn Anything”，Topics 包括 agentic-ai、ai-agents、browser-games、edtech、game-based-learning、game-development、game-generation、llm、reinforcement-learning、rl-environment。基于现有信息，可将该项目理解为围绕游戏、学习、AI 智能体与强化学习环境展开的探索，但缺少 README、文档、基准结果和代码结构细节，不能确认具体功能、性能与可用性。\n\n## 技术亮点\n- **智能体与游戏场景结合**：Topics 同时出现 agentic-ai、ai-agents 与 browser-games，表明项目关注在浏览器游戏环境中使用或构建 AI 智能体。\n- **学习与游戏生成主题明确**：edtech、game-based-learning、game-development、game-generation 等标签显示其可能涉及游戏化学习与游戏内容生成，但具体教学流程和生成方法未在给定信息中说明。\n- **LLM 与强化学习环境相关**：llm、reinforcement-learning、rl-environment 标签提示项目可能连接大语言模型与 RL 环境；JavaScript 作为主要语言，可能偏向 Web/浏览器侧实现，但此点需代码验证。\n\n## 质量评分与理由\n质量评分：6/10。评分理由：主题标签聚焦、GitHub 趋势热度 336 表明有一定关注度，但当前仅有元数据，缺少文档、基准和实现细节，无法验证功能完整性与实际效果。",
+  "tags": [
+    "agent",
+    "llm",
+    "training"
+  ],
+  "status": "discarded",
+  "source_item_id": "1485412935",
+  "collected_at": "2026-12-07T01:35:34+08:00",
+  "batch_date": "2026-12-07",
+  "analyzed_at": "2026-12-07T01:36:00+08:00",
+  "model": "deepseek-flash",
+  "prompt_version": "pipeline-v1",
+  "author": "HKUDS",
+  "score": 336,
+  "discard_reason": "spam: 标题词频堆砌（anything×≥3）"
+}

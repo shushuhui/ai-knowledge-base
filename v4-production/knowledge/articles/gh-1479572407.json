@@ -1,0 +1,22 @@
+{
+  "id": "gh-1479572407",
+  "title": "bts-io/codehawk — Pull request reviews, scans and browser checks for GitHub, run in your own Actions with your own model key.",
+  "source": "github_trending",
+  "source_url": "https://github.com/bts-io/codehawk",
+  "summary": "CodeHawk 是面向 GitHub 的 AI 代码审查与安全检查工具，可在自有 Actions 中运行，并使用自有模型密钥，覆盖 PR 审查、扫描和浏览器检查。",
+  "content": "## 概述\nCodeHawk 是 bts-io 发布的 TypeScript 项目，定位为 GitHub 的 Pull Request 审查、扫描与浏览器检查工具。其核心卖点是运行在用户自己的 GitHub Actions 中，并使用用户自己的模型密钥，这意味着审查流程和密钥管理更贴近自托管/可控模式。仓库 Topics 覆盖 ai-code-review、code-review、devsecops、github-actions、github-app、gitleaks、browser-testing、cloudflare-workers、anthropic、gemini 等，说明其目标是把 AI 代码审查、安全扫描和浏览器侧检查整合到 GitHub 工作流。\n\n## 技术亮点\n- 自有 Actions + 自有模型密钥：降低对第三方托管审查服务的依赖，便于在组织既有 CI 权限和密钥体系内运行。\n- 多功能合一：不只做 PR 评论，还涉及扫描和浏览器检查；Topics 中的 gitleaks 指向密钥/敏感信息扫描场景，browser-testing 指向浏览器验证场景。\n- 生态集成：围绕 GitHub App/Actions 构建，Topics 还显示与 Anthropic、Gemini 及 Cloudflare Workers 相关，体现多模型和多运行环境的集成取向。\n\n## 质量评分\n6/10。理由：项目定位清晰，功能组合和自托管密钥模式有实用价值，且来自 GitHub Trending 具有一定关注度；但给定信息主要是仓库标题、简介和 Topics，缺少 README 细节、安装配置、基准测试、误报率与安全边界说明，无法验证实际效果和成熟度，因此评为中等偏上。",
+  "tags": [
+    "tooling",
+    "llm",
+    "safety"
+  ],
+  "status": "analyzed",
+  "source_item_id": "1479572407",
+  "collected_at": "2026-12-07T01:35:34+08:00",
+  "batch_date": "2026-12-07",
+  "analyzed_at": "2026-12-07T01:38:00+08:00",
+  "model": "deepseek-flash",
+  "prompt_version": "pipeline-v1",
+  "author": "bts-io",
+  "score": 61
+}

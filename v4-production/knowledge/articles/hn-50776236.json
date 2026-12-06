@@ -1,0 +1,23 @@
+{
+  "id": "hn-50776236",
+  "title": "LLM Serv on CPU-Only K8s:How Prefix-Affinity Routing Cut Time to First Token 15x",
+  "source": "hacker_news",
+  "source_url": "https://medium.com/the-pipeline-ai-ml-and-cloud/llm-serving-on-cpu-only-kubernetes-with-llama-cpp-15x-faster-ttft-0c9800f76706",
+  "summary": "文章介绍在仅CPU的Kubernetes上使用llama.cpp服务LLM，并通过前缀亲和路由将首Token时间降低15倍。",
+  "content": "## 概述\n\n从标题与简介看，该文聚焦于在仅有 CPU 的 Kubernetes 集群上部署 LLM 推理服务，技术栈涉及 llama.cpp 与请求路由策略。文章声称通过“前缀亲和路由”（Prefix-Affinity Routing）将首 Token 时间（TTFT）缩短至原来的约 1/15，即实现 15 倍加速。该主题属于 LLM 推理部署与编排优化，目标是在无 GPU 环境下改善在线服务的交互延迟。\n\n## 技术亮点\n\n1. **CPU-only Kubernetes 上的 LLM 服务**：文章讨论在无 GPU 的 K8s 环境中运行 LLM 推理，使用 llama.cpp 作为推理侧组件，关注降低硬件门槛与部署成本。\n2. **前缀亲和路由优化 TTFT**：核心手段是将具有相同或相似前缀的请求路由到更合适的推理实例，以提升前缀缓存复用、减少重复计算；标题给出的量化收益是 TTFT 降低 15 倍。\n3. **以首 Token 时间衡量交互体验**：TTFT 是在线 LLM 服务的关键延迟指标，文章围绕该指标报告优化效果，但给定信息未披露实验配置、基线设置与复现细节。\n\n## 质量评分与理由\n\n质量评分：6/10。标题明确给出了部署场景、技术手段和量化收益，主题具有工程参考价值；但当前仅有标题、简介和较低热度信息，缺少可核验的实验设置、数据规模与对比细节，因此评分保持中等。",
+  "tags": [
+    "inference",
+    "llm",
+    "orchestration",
+    "framework"
+  ],
+  "status": "analyzed",
+  "source_item_id": "50776236",
+  "collected_at": "2026-12-07T01:35:34+08:00",
+  "batch_date": "2026-12-07",
+  "analyzed_at": "2026-12-07T01:39:42+08:00",
+  "model": "deepseek-flash",
+  "prompt_version": "pipeline-v1",
+  "author": "mtshomsky",
+  "score": 2
+}

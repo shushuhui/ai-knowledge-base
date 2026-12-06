@@ -1,0 +1,20 @@
+{
+  "id": "hn-50784509",
+  "title": "OpenOffice's Volunteers Walked Out When Oracle Took over (AI Voice)",
+  "source": "hacker_news",
+  "source_url": "https://www.youtube.com/watch?v=fD9qUS_RydY",
+  "summary": "一则 Hacker News 链接，指向关于 Oracle 接管 OpenOffice 后志愿者退出的 AI 配音视频，讨论度和技术信息有限。",
+  "content": "## 概述\n该内容来自 Hacker News，标题为“OpenOffice's Volunteers Walked Out When Oracle Took over (AI Voice)”，作者为 initramfs。页面仅提供 YouTube 链接、评论链接以及热度信息：3 分、0 条评论。简介没有给出视频脚本、技术实现或讨论摘要，因此可分析的事实主要限于标题和元数据。\n\n## 技术亮点\n- **开源治理话题**：标题指向 OpenOffice 志愿者在 Oracle 接管后退出的事件，涉及开源项目治理、社区关系与项目可持续性。\n- **AI 配音形式**：标题中的“AI Voice”表明视频可能使用 AI 语音合成进行旁白，但现有信息未说明所用模型、语音管线、数据来源或质量评估。\n- **社区互动有限**：Hacker News 热度仅 3 分且 0 条评论，缺少围绕技术细节、事实核验或治理经验的进一步讨论。\n\n## 质量评分与理由\n质量评分：3/10。理由是当前内容只有标题与链接元数据，未提供可验证的技术细节、视频转录或社区讨论，难以据此评估其技术深度和事实完整性。",
+  "tags": [
+    "open-source"
+  ],
+  "status": "analyzed",
+  "source_item_id": "50784509",
+  "collected_at": "2026-12-07T01:35:34+08:00",
+  "batch_date": "2026-12-07",
+  "analyzed_at": "2026-12-07T01:39:17+08:00",
+  "model": "deepseek-flash",
+  "prompt_version": "pipeline-v1",
+  "author": "initramfs",
+  "score": 3
+}

@@ -1,0 +1,21 @@
+{
+  "id": "hn-50783703",
+  "title": "LLM UI Smells and How to Avoid Them",
+  "source": "hacker_news",
+  "source_url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+  "summary": "该内容讨论 LLM 用户界面中的“坏味道”及规避方法，来自 Hacker News，热度 285、评论 134；提供材料仅有标题与元数据，正文细节未展开。",
+  "content": "## 概述\n给定材料显示，这是一篇来自 Hacker News 的技术文章，标题为《LLM UI Smells and How to Avoid Them》，作者 supermatt，热度 285，评论 134。标题表明文章关注 LLM 应用或产品用户界面中的反模式（“smells”）以及如何避免它们。由于提供的材料只有标题、链接和互动数据，没有正文内容，以下分析仅基于这些元信息，不对具体 UI 反模式清单、代码示例或数据结论作推断。\n\n## 技术亮点\n1. **问题定位明确**：标题直接指向 LLM UI 的常见“坏味道”，说明文章试图把界面设计问题作为可识别、可讨论的对象，而非泛泛谈 LLM 能力。\n2. **实践导向**：标题中的“How to Avoid Them”暗示内容不仅罗列问题，还关注规避方法；但具体方法在给定材料中未展开，需查看原文验证。\n3. **社区关注度较高**：Hacker News 285 分、134 条评论，说明该话题在开发者社区中具有一定讨论热度，可作为了解 LLM 产品交互问题的入口。\n\n## 质量评分与理由\n质量评分：6/10。理由：标题聚焦 LLM UI 反模式，主题与当前 LLM 应用落地相关，且 HN 互动数据表明关注度较高；但提供材料缺少正文、具体案例和技术细节，无法评估论证深度与可操作性，因此评分保持中等。",
+  "tags": [
+    "llm",
+    "tooling"
+  ],
+  "status": "analyzed",
+  "source_item_id": "50783703",
+  "collected_at": "2026-12-07T01:35:34+08:00",
+  "batch_date": "2026-12-07",
+  "analyzed_at": "2026-12-07T01:38:07+08:00",
+  "model": "deepseek-flash",
+  "prompt_version": "pipeline-v1",
+  "author": "supermatt",
+  "score": 285
+}

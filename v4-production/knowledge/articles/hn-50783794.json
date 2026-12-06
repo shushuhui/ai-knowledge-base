@@ -1,0 +1,21 @@
+{
+  "id": "hn-50783794",
+  "title": "AI Is Transforming Sex Dolls into Romantic Companions",
+  "source": "hacker_news",
+  "source_url": "https://www.bloomberg.com/features/2026-ai-companionship-robot-girlfriends/",
+  "summary": "HN 条目仅提供 Bloomberg 关于 AI 将性玩偶变为浪漫伴侣的文章标题与链接，未包含模型、硬件或评测等技术细节，技术信息有限。",
+  "content": "## 概述\n该内容来自 Hacker News，标题为“AI Is Transforming Sex Dolls into Romantic Companions”，链接指向 Bloomberg 专题，热度为 2 分、0 评论。给定信息仅有标题、URL 和简介元数据，没有文章正文，因此无法确认其采用的具体模型、传感器、语音交互、隐私保护或安全机制。文章主题属于 AI 与实体伴侣产品结合的社会技术议题，但可验证的技术信息不足。\n\n## 技术亮点\n1. **AI 陪伴的场景延伸**：标题显示 AI 被用于将性玩偶升级为“浪漫伴侣”，体现对话式或陪伴式 AI 向实体产品渗透的主题；但未提供具体算法或系统架构。\n2. **软硬件结合的产品方向**：从“sex dolls”到“romantic companions”的表述暗示实体设备与 AI 交互能力结合，但给定摘要未说明传感器、语音、运动控制或多模态能力。\n3. **伦理与安全议题的潜在关联**：AI 亲密伴侣通常涉及隐私、依赖、内容安全和社会影响，但本文未提供可核实的技术或评测数据，不能展开为事实结论。\n\n## 质量评分与理由\n质量评分：3/10。理由：信息仅为标题、URL 和低热度元数据，缺少正文技术细节、实验数据或可验证来源；作为技术知识条目价值有限，仅可作为话题线索。",
+  "tags": [
+    "llm",
+    "safety"
+  ],
+  "status": "analyzed",
+  "source_item_id": "50783794",
+  "collected_at": "2026-12-07T01:35:34+08:00",
+  "batch_date": "2026-12-07",
+  "analyzed_at": "2026-12-07T01:40:03+08:00",
+  "model": "deepseek-flash",
+  "prompt_version": "pipeline-v1",
+  "author": "blondie9x",
+  "score": 2
+}

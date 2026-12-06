@@ -1,0 +1,23 @@
+{
+  "id": "gh-1480724426",
+  "title": "mrnote-ai/MRNote — There can be more than Notion, Miro and Microsoft Office. MRNote is a next-gen AI workspace that brings writing, drawing, planning and real Word, Excel, PowerPoint and PDF editing all together. Built on open-source editors, collaborative and ready to use. MRNote grew out of MR Office (5k+ stars on GitHub).",
+  "source": "github_trending",
+  "source_url": "https://github.com/mrnote-ai/MRNote",
+  "summary": "MRNote 是源自 MR Office 的 TypeScript AI 工作空间，整合写作、绘图、规划及 Word/Excel/PPT/PDF 编辑，强调开源编辑器、协作与即用。",
+  "content": "## 概述\nMRNote 是 mrnote-ai 在 GitHub 上发布的项目，定位为“下一代 AI 工作空间”，希望把写作、绘图、规划以及真实的 Word、Excel、PowerPoint 和 PDF 编辑整合到一个应用中。项目使用 TypeScript，描述称其基于开源编辑器构建，具备协作能力并可直接使用，且由 MR Office（GitHub 5k+ stars）发展而来。Topics 中列出 ai、app、crdt、docx、editor、electron、knowledge-base、markdown、mcp、miro 等关键词，显示其关注文档编辑、协作同步、知识库与 AI/MCP 方向。\n\n## 技术亮点\n1. **多场景办公与创作集成**：描述明确覆盖写作、绘图、规划及 Word/Excel/PPT/PDF 编辑，目标是把 Notion、Miro、Microsoft Office 类能力汇入一个工作空间。该定位清晰，但给定信息未展示具体编辑能力、格式兼容程度或交互细节。\n2. **协作与同步关键词**：Topics 包含 CRDT、Electron、editor、markdown、docx 等，暗示项目可能涉及本地桌面应用、文档格式与协作数据同步。由于仅有元数据，无法确认 CRDT 的具体实现、协作冲突处理机制或 Electron 架构细节。\n3. **AI、MCP 与知识库方向**：Topics 中出现 ai、mcp、knowledge-base，项目简介也强调 AI workspace。可判断其定位包含 AI 辅助与知识库/MCP 集成方向，但给定内容未提供模型接入方式、MCP 协议实现、数据安全策略或实际 AI 功能演示。\n\n## 质量评分与理由\n**质量评分：6/10**。理由：项目定位明确，集成范围有吸引力，且注明源自 5k+ stars 的 MR Office，并采用 TypeScript；Topics 也提供了协作、文档、AI/MCP 等线索。但当前信息主要是 GitHub 描述与元数据，缺少可验证的代码结构、功能截图、Benchmark、性能数据、许可协议和部署文档，因此不宜给出更高分；若后续文档与实现能支撑描述，评分有提升空间。",
+  "tags": [
+    "tooling",
+    "mcp",
+    "open-source"
+  ],
+  "status": "discarded",
+  "source_item_id": "1480724426",
+  "collected_at": "2026-12-07T01:35:34+08:00",
+  "batch_date": "2026-12-07",
+  "analyzed_at": "2026-12-07T01:37:15+08:00",
+  "model": "deepseek-flash",
+  "prompt_version": "pipeline-v1",
+  "author": "mrnote-ai",
+  "score": 116,
+  "discard_reason": "spam: 标题词频堆砌（mrnote×≥3）"
+}
