@@ -94,6 +94,22 @@ docker compose run --rm digest python daily_digest.py --date $(date -d yesterday
 旧镜像不 `docker image prune` 即可随时回切。`knowledge/` 挂载宿主机，
 回滚只回代码不回数据。
 
+## 变更记录
+
+- **2026-12-06 镜像重建 `v4-ca44d52`**：旧镜像（`v4-e966594`）缺批次锚定
+  formatter（a51c816），日报仍按 `collected_at` 归批——采集延迟跨午夜落库
+  会漏批（12-05 漏推的根因之一）。更新代码配方：
+  `git -C /opt/ai-kb pull` 后把 `daily_digest.py`、`requirements.txt`、
+  `Dockerfile`、`distribution/`、`bot/` 复制进 `/srv/ai-knowledge-base/`，
+  再 `docker build -t ai-knowledge-base:v4-<短哈希> -t ai-knowledge-base:latest .`。
+  冒烟验证用**空日期**（如 `--date 2099-01-01`，应「加载 0 篇→跳过推送」），
+  切勿用已有批次日期冒烟，会重复推送。
+- **2026-12-06 采集器连环修复**（GitHub Actions 侧，详见当日提交）：
+  ①`daily-collect.yml` permissions 重复键致 YAML 非法、调度停摆（`9607236`）；
+  ②v4 流水线须 `python -m pipeline.pipeline`，`python pipeline/pipeline.py`
+  撞包名（`9607236`）；③v4 校验 hook 补 `batch_date` 白名单（`c693daf`）；
+  ④并发 push 竞态丢数据，push 前 `git pull --rebase`（`ca44d52`）。
+
 ## 上线验收清单
 
 - [x] `daily_digest.py` 手动跑通，Telegram 收到（2026-12-03，message_id=47）
