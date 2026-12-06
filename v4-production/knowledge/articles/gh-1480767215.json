@@ -1,0 +1,24 @@
+{
+  "id": "gh-1480767215",
+  "title": "846652073ab-eng/agent-event-hooks — Event middleware for AI coding agents: hooks, guardrails, deferred triggers, refusal folding",
+  "source": "github_trending",
+  "source_url": "https://github.com/846652073ab-eng/agent-event-hooks",
+  "summary": "agent-event-hooks 是一个面向 AI 编程智能体的事件中间件，提供 hooks、护栏、延迟触发与拒绝折叠等拦截机制，基于 JavaScript 实现，可与 Claude Code、Cu",
+  "content": "## 概述\n\nagent-event-hooks 是一个面向 AI 编程智能体（coding agent）的事件中间件项目，来自 GitHub Trending。它在智能体执行流程中插入事件钩子层，支持 hooks 拦截、guardrails（护栏）策略、延迟触发（deferred triggers）以及拒绝折叠（refusal folding）等能力，目标是在 Claude Code、Cursor 等编程智能体工具链中提供统一的事件拦截与控制机制。\n\n## 技术亮点\n\n- **事件钩子与拦截层**：通过 hooks 在智能体事件流中插入中间件逻辑，可在动作执行前后进行拦截、改写或阻断，实现对智能体行为的细粒度控制。\n- **护栏与安全机制**：内置 guardrails 概念，结合 topics 中的 ai-security 标签，可对危险操作进行限制；拒绝折叠（refusal folding）是对拒绝类响应的特殊处理机制，属于较新颖的设计点。\n- **延迟触发机制**：deferred triggers 允许将某些事件的响应推迟到特定条件满足时执行，为复杂工作流编排提供支持。\n\n## 质量评分与理由\n\n质量评分为 6 分。项目思路明确、功能描述具体，且命中智能体安全与事件拦截这一活跃方向；但现有信息仅为仓库简介，缺少文档、代码结构、测试覆盖、示例等细节，无法验证实现质量与成熟度，JavaScript 实现的具体架构也不明确。\n\n## 质量评分\n\n6/10 — 概念清晰且方向契合智能体安全热点，但仅有仓库简介，缺少文档、测试和实现细节佐证。",
+  "tags": [
+    "agent",
+    "coding-agent",
+    "framework",
+    "safety",
+    "tooling"
+  ],
+  "status": "analyzed",
+  "source_item_id": "1480767215",
+  "collected_at": "2026-12-06T19:32:54+08:00",
+  "batch_date": "2026-12-06",
+  "analyzed_at": "2026-12-06T19:38:12+08:00",
+  "model": "mimo-v2.6-pro",
+  "prompt_version": "pipeline-v1",
+  "author": "846652073ab-eng",
+  "score": 85
+}

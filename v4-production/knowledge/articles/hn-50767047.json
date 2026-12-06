@@ -1,0 +1,22 @@
+{
+  "id": "hn-50767047",
+  "title": "Show HN: Made an LLM Resistant Captcha",
+  "source": "hacker_news",
+  "source_url": "https://actgreen.org/support",
+  "summary": "Show HN 展示一个号称可抵抗 LLM 自动化解题的验证码方案，鼓励他人自由取用修改；帖子热度低（2 分、0 评论），未提供技术细节与效果数据。",
+  "content": "## 概述\n该内容来自 Hacker News 的 Show HN 帖子（作者 dioptre），标题为“Made an LLM Resistant Captcha”，即一种面向抵抗大语言模型自动化破解的验证码设计，作者表示欢迎他人自由改编取用，链接指向 actgreen.org/support 页面。帖子仅有 2 分、0 条评论，正文未包含架构说明、实现方式或实验结果。\n\n## 技术亮点（基于标题的推断，细节待验证）\n1. **对抗 LLM 驱动的自动化攻击**：核心目标是使验证码任务对当前多模态/文本 LLM 代理具有抗性，针对机器人滥用这一现实安全问题。\n2. **开放复用**：作者明确鼓励社区自行取用与修改，具备一定开放性，但未声明具体开源许可证。\n3. **落地导向**：托管于实际支持页面而非仅概念描述，可能已有实际部署场景。\n\n## 质量评分与理由\n**3/10**。帖子信息量极少：无技术原理、无基准测试、无破解率数据、无代码仓库说明，热度和讨论度也很低，无法评估其“LLM 抗性”声明的真实性与有效性。",
+  "tags": [
+    "llm",
+    "safety",
+    "tooling"
+  ],
+  "status": "analyzed",
+  "source_item_id": "50767047",
+  "collected_at": "2026-12-06T19:32:54+08:00",
+  "batch_date": "2026-12-06",
+  "analyzed_at": "2026-12-06T19:43:54+08:00",
+  "model": "mimo-v2.6-pro",
+  "prompt_version": "pipeline-v1",
+  "author": "dioptre",
+  "score": 2
+}

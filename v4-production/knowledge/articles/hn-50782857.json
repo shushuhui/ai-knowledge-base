@@ -1,0 +1,21 @@
+{
+  "id": "hn-50782857",
+  "title": "Show HN: Rili – Practice speaking English by calling an AI tutor",
+  "source": "hacker_news",
+  "source_url": "https://yofluent.com",
+  "summary": "Show HN 项目 Rili（yofluent.com）主打通过与 AI 导师对话练习英语口语，但条目仅含标题与链接，无任何技术细节、架构或评测数据，信息量极低。",
+  "content": "## 概述\n本条目来自 Hacker News 的 Show HN 板块，介绍名为 Rili 的产品（yofluent.com），定位是让用户通过给一位 AI 导师打电话的方式练习英语口语。然而提供的内容仅包含标题、链接、作者（hichamtikonote）与热度数据（3 points，0 条评论），既没有技术博客正文，也没有关于语音识别、对话生成、语音合成、纠错反馈机制等实现层面的说明。\n\n## 技术亮点\n1. **应用场景**：以电话式语音交互形式做口语陪练，属于语音 + LLM 的多模态对话应用方向。\n2. **交互形式**：强调实时口语对话而非文本聊天，隐含对语音识别（ASR）与语音合成（TTS）流水线的需求，但原文未给出任何实现细节。\n\n## 质量评分与理由\n内容本质上只是一条产品发布链接，缺少架构说明、模型选择、延迟指标、效果评测或数据集信息，无法进行实质性的技术分析。因此给分偏低。\n\n## 质量评分\n\n3/10 — 条目仅含标题与链接，无任何架构、模型或评测数据，可验证的技术信息几乎为零。",
+  "tags": [
+    "llm",
+    "agent"
+  ],
+  "status": "analyzed",
+  "source_item_id": "50782857",
+  "collected_at": "2026-12-06T19:32:54+08:00",
+  "batch_date": "2026-12-06",
+  "analyzed_at": "2026-12-06T19:43:43+08:00",
+  "model": "mimo-v2.6-pro",
+  "prompt_version": "pipeline-v1",
+  "author": "hichamtikonote",
+  "score": 3
+}

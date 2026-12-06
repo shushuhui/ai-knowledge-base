@@ -1,0 +1,24 @@
+{
+  "id": "gh-1479105237",
+  "title": "l0K1ngg/how-to-train-your-gpt-zh — How to Train Your GPT 中文版：从零手写一个 GPT（分词、注意力、训练、推理、LoRA/QLoRA/DPO 微调），每行代码都有中文注释",
+  "source": "github_trending",
+  "source_url": "https://github.com/l0K1ngg/how-to-train-your-gpt-zh",
+  "summary": "《How to Train Your GPT》中文教程仓库，用 PyTorch 从零手写 GPT，覆盖分词、注意力、训练、推理及 LoRA/QLoRA/DPO 微调，逐行中文注释，适合中文学习者入门大",
+  "content": "## 概述\n\n该项目是 *How to Train Your GPT* 的中文版教程（Jupyter Notebook 形式），以从零实现的方式手写一个 GPT：涵盖分词、注意力机制、模型训练与推理，以及 LoRA、QLoRA、DPO 等主流微调方法。其核心特色是每行代码配有中文注释，降低了中文读者理解 Transformer 与 LLM 内部机制的门槛。\n\n## 技术亮点\n\n1. **从零手写实现**：不依赖高层封装库，逐层构建 Transformer/GPT 结构，有助于透彻理解注意力与生成流程。\n2. **微调方法覆盖全面**：在基础训练之外加入 LoRA、QLoRA 与 DPO，涵盖参数高效微调与偏好对齐两条主流技术路线。\n3. **本地化教学设计**：全中文逐行注释，配合 Jupyter Notebook 交互式学习，贴合中文社区的入门需求。\n\n## 质量评分与理由\n\n作为教学型项目，主题完整、结构清晰、注释详尽，热度 448 表明有一定社区关注度；但其定位为教程而非原创研究成果，缺少独立基准测试或实验数据支撑，故给予 7 分。\n\n（注：以上分析仅基于提供的仓库元信息，未验证代码实际质量与运行效果。）\n\n## 质量评分\n\n7/10 — 教程主题完整且中文注释详尽并有一定热度，但属教学项目、缺少基准与实验验证。",
+  "tags": [
+    "llm",
+    "training",
+    "fine-tuning",
+    "framework",
+    "open-source"
+  ],
+  "status": "analyzed",
+  "source_item_id": "1479105237",
+  "collected_at": "2026-12-06T19:32:54+08:00",
+  "batch_date": "2026-12-06",
+  "analyzed_at": "2026-12-06T19:33:52+08:00",
+  "model": "mimo-v2.6-pro",
+  "prompt_version": "pipeline-v1",
+  "author": "l0K1ngg",
+  "score": 448
+}

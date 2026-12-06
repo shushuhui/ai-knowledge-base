@@ -1,0 +1,23 @@
+{
+  "id": "hn-50769274",
+  "title": "Verified LLM-Based Query Rewriting for Microsoft SQL Server",
+  "source": "hacker_news",
+  "source_url": "https://al.radbox.org/doi/10.14778/3827998.3828074",
+  "summary": "一篇来自 Hacker News 的论文链接，提出面向 Microsoft SQL Server 的可验证 LLM 查询重写方法。当前仅提供标题、DOI 链接与 2 点热度等元数据，无摘要、实验或结论",
+  "content": "## 概述\n该条目来自 Hacker News，指向论文《Verified LLM-Based Query Rewriting for Microsoft SQL Server》，由用户 matt_d 提交，热度 2、评论 0。从标题可推断其主题为：利用大语言模型对 SQL 查询进行重写，并在 Microsoft SQL Server 环境下引入某种可验证（verified）机制，以保证重写结果的正确性或语义等价性。但受给出的信息限制，原文并未提供摘要、方法细节、实验设置与结果数据，因此以下分析仅基于标题与元数据。\n\n## 技术亮点（基于标题推断）\n1. **LLM 驱动的 SQL 查询重写**：将大语言模型应用于 SQL 查询改写，可能用于查询优化、模式适配或自然语言到 SQL 的转换场景。\n2. **形式化验证方向**：标题中的 Verified 暗示对 LLM 生成的重写结果进行了正确性校验（如语义等价性检查），这在数据库系统中是降低 LLM 幻觉风险的关键。\n3. **面向工业级数据库（SQL Server）**：工作聚焦于具体的商用数据库系统，具有较强的实际部署指向性。\n\n## 质量评分与理由\n评分：4/10。条目本身只有标题、链接与基础热度元数据，缺少摘要、技术细节与实验证据，无法验证其结论可靠性；Hacker News 上热度为 2、评论为 0，社区关注度低。作为线索有价值，但作为技术资料信息严重不足。",
+  "tags": [
+    "llm",
+    "prompt-engineering",
+    "reasoning",
+    "evaluation"
+  ],
+  "status": "analyzed",
+  "source_item_id": "50769274",
+  "collected_at": "2026-12-06T19:32:54+08:00",
+  "batch_date": "2026-12-06",
+  "analyzed_at": "2026-12-06T19:44:11+08:00",
+  "model": "mimo-v2.6-pro",
+  "prompt_version": "pipeline-v1",
+  "author": "matt_d",
+  "score": 2
+}

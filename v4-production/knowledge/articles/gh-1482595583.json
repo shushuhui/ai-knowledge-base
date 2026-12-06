@@ -1,0 +1,23 @@
+{
+  "id": "gh-1482595583",
+  "title": "EL4CTEO/rust-blender-mcp — Blender MCP, in Rust. 20x faster tool calls.",
+  "source": "github_trending",
+  "source_url": "https://github.com/EL4CTEO/rust-blender-mcp",
+  "summary": "rust-blender-mcp 是用 Rust 实现的 Blender MCP 服务器，据称工具调用速度提升 20 倍，面向 LLM/Agent 对 Blender 3D 建模的自动化控制，支持 C",
+  "content": "## 概述\n\nrust-blender-mcp（作者 EL4CTEO，来源 GitHub Trending，热度 120）是 Blender 的 MCP（Model Context Protocol）实现，使用 Rust 编写。项目定位是让 LLM 与 AI Agent 通过 MCP 协议调用 Blender 的 3D 建模与游戏开发（gamedev）能力，主题标签涵盖 3d-modeling、blender-addon、claude、claude-code、llm、mcp 等，说明其面向 Claude Code 等客户端的 Agent 工作流集成。\n\n## 技术亮点\n\n1. **Rust 重写带来性能优势**：官方宣称工具调用速度比既有实现快 20 倍。MCP 场景下每次工具调用都涉及协议往返与进程间通信，延迟直接影响 Agent 的交互体验，Rust 的低开销并发与内存控制对此类桥接层有明显收益。\n\n2. **MCP 标准化接入**：基于 MCP 协议意味着可被支持该协议的 LLM 客户端直接接入，降低了 Agent 控制 Blender 的集成成本，符合当前 AI Agent 工具调用生态的主流方向。\n\n3. **Blender + LLM 的场景落地**：面向 3D 建模、blender-addon 与游戏开发等具体场景，将自然语言驱动的创作流程与专业 3D 软件打通，具有明确的实用价值。\n\n## 质量评分与理由\n\n评分：6/10。项目方向清晰、性能卖点明确且处于 Trending 榜单（热度 120），但公开信息仅有简短的单句简介，缺少基准测试细节、文档、架构说明与实际使用数据，20 倍性能提升的说法暂无佐证材料，故无法给出更高评价。",
+  "tags": [
+    "mcp",
+    "agent",
+    "tooling",
+    "llm"
+  ],
+  "status": "analyzed",
+  "source_item_id": "1482595583",
+  "collected_at": "2026-12-06T19:32:54+08:00",
+  "batch_date": "2026-12-06",
+  "analyzed_at": "2026-12-06T19:37:51+08:00",
+  "model": "mimo-v2.6-pro",
+  "prompt_version": "pipeline-v1",
+  "author": "EL4CTEO",
+  "score": 120
+}

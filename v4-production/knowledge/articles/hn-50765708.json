@@ -1,0 +1,23 @@
+{
+  "id": "hn-50765708",
+  "title": "C64 3D first person game written in assembly by an LLM",
+  "source": "hacker_news",
+  "source_url": "https://github.com/needlestack/lest-c64",
+  "summary": "一个由 LLM 生成的 Commodore 64 汇编语言第一人称 3D 游戏项目（lest-c64），在 Hacker News 获 128 分、53 条讨论，展示 LLM 编写底层汇编代码的能力。",
+  "content": "## 概述\n\n该项目（`needlestack/lest-c64`）是一个运行在 Commodore 64 平台上的第一人称 3D 游戏，其核心代码以 6502 汇编语言编写，且据标题说明由大语言模型（LLM）生成。C64 的 6510 CPU 主频约 1 MHz、内存仅 64 KB，在此约束下实现第一人称 3D 视角需要高度优化的定点数运算、软件渲染与内存布局技巧，通常被视为底层编程的高难度题材。项目以 GitHub 仓库形式公开，Hacker News 上获得 128 分与 53 条评论，说明社区对其“LLM 编写汇编”的实践价值讨论度较高。\n\n## 技术亮点\n\n- **LLM 生成底层汇编**：与常见的 Python/JS 代码生成不同，6502 汇编缺少现代训练语料的丰富度，且对寄存器、内存地址、周期数要求严格，模型能够产出可运行的游戏级汇编代码，是代码生成能力边界的一个有趣案例。\n- **受限硬件上的软件 3D 渲染**：C64 缺乏 3D 加速，第一人称视角需通过软件光栅化、光线投射或墙体裁剪等技巧实现，对性能与内存的权衡要求极高。\n- **可复现的开源仓库**：项目以公开仓库形式提供，便于社区审查生成代码质量、复现构建并验证 LLM 输出的真实性与可维护性。\n\n## 质量评分与理由\n\n**7/10**。该项目选题新颖、技术难度高且社区关注度良好（128 分、53 条评论），具有展示 LLM 编程能力上限的参考价值；但当前仅有标题、链接与热度元数据，缺少生成流程、提示词、模型选择、代码规模与运行截图等关键细节，无法评估生成代码质量与复现成本，因此评分偏保守。",
+  "tags": [
+    "llm",
+    "coding-agent",
+    "open-source",
+    "tooling"
+  ],
+  "status": "analyzed",
+  "source_item_id": "50765708",
+  "collected_at": "2026-12-06T19:32:54+08:00",
+  "batch_date": "2026-12-06",
+  "analyzed_at": "2026-12-06T19:38:55+08:00",
+  "model": "mimo-v2.6-pro",
+  "prompt_version": "pipeline-v1",
+  "author": "cyril-crutches",
+  "score": 128
+}

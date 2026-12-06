@@ -1,0 +1,21 @@
+{
+  "id": "hn-50765842",
+  "title": "LLM on an Amiga 1200",
+  "source": "hacker_news",
+  "source_url": "https://blog.alb42.de/2026/12/03/llm-on-an-amiga-1200/",
+  "summary": "一篇来自个人博客的趣闻：在 Amiga 1200 这种 1992 年发布的经典 16 位家用电脑上运行 LLM。Hacker News 上热度仅 3 点、0 评论，正文未提供，仅有链接与元信息。",
+  "content": "## 概述\n\n该内容为 Hacker News 的一则链接分享，指向个人博客文章《LLM on an Amiga 1200》，作者发布账号为 layer8。Amiga 1200 是 1990 年代早期的家用计算机，硬件规格极为有限（Motorola 68020 级 CPU、数 MB 内存）。在这样的设备上运行现代大语言模型是一个极端的硬件约束场景，主题上属于 LLM 推理部署的边界案例。\n\n## 技术亮点（基于标题推断，正文缺失）\n\n1. 极限推理环境：在内存以 MB 计、CPU 主频不足 30 MHz 的复古平台上执行 LLM 推理，对模型体积压缩与内存管理提出极端要求。\n2. 模型量化与裁剪的可能性：此类场景通常需要极低位宽量化（如 1-bit/2-bit）或极小参数量模型，但具体方案未在给定材料中说明。\n3. 怀旧计算与现代 AI 的交叉：体现了社区对「AI 无处不在」这一命题的趣味验证。\n\n## 质量评分与理由\n\n评分：3/10。给定材料仅包含标题、URL 与 Hacker News 元数据（3 点、0 条评论），正文内容完全缺失，无法核实技术实现细节（如模型架构、量化方法、推理速度、内存占用等），因此不具备技术分析与验证价值，仅能作为一条待补充的信息线索。",
+  "tags": [
+    "llm",
+    "inference"
+  ],
+  "status": "analyzed",
+  "source_item_id": "50765842",
+  "collected_at": "2026-12-06T19:32:54+08:00",
+  "batch_date": "2026-12-06",
+  "analyzed_at": "2026-12-06T19:42:45+08:00",
+  "model": "mimo-v2.6-pro",
+  "prompt_version": "pipeline-v1",
+  "author": "layer8",
+  "score": 3
+}

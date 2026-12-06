@@ -1,0 +1,22 @@
+{
+  "id": "gh-1477421284",
+  "title": "tamim2vv-creator/coregold-usdt-vcc-royal-society-ai-math-lean-billing-guide — 英国皇家学会紧急召集千余名数学家探讨 AI 冲击、Lean 辅助证明与高强度科研工具链持续升温——重度开发者和研究者在订阅海外模型与计算工具时，怎么用 CoreGold 虚拟卡 避免莫名其妙的拒付和账单混乱？",
+  "source": "github_trending",
+  "source_url": "https://github.com/tamim2vv-creator/coregold-usdt-vcc-royal-society-ai-math-lean-billing-guide",
+  "summary": "该仓库并非真实技术项目，而是借英国皇家学会AI数学会议、Lean证明等话题引流的CoreGold虚拟卡支付推广文案，内容为营销软文，缺少代码、数据与技术实现，技术价值极低。",
+  "content": "## 概述\n该项目标题与简介高度重复，围绕“英国皇家学会召集数学家讨论 AI 冲击、Lean 辅助证明”等热点话题展开，但正文实际聚焦于推荐使用 CoreGold 虚拟卡订阅海外模型与计算工具、规避拒付和账单混乱。Topics 标注为 `coregold`、`usdt-checkout`、`vcc`、`visa`，均为支付渠道关键词，与常规开源技术仓库主题不符，属典型 SEO 引流/营销内容。\n\n## 技术亮点\n- **无实质技术内容**：未提供代码、架构说明、数据集、实验结果或可复现方法，无法评估工程质量。\n- **话题嫁接**：将 Lean 辅助证明、AI 对数学研究的冲击等真实研究议题与虚拟卡支付广告捆绑，议题本身无可验证的技术论述。\n- **无技术资产**：无 README 技术说明、依赖、许可或文档，仅一句营销式提问反复出现。\n\n## 质量评分与理由\n评分：**2/10**。标题与简介中的技术议题（AI 冲击数学、Lean 证明）确有现实背景，故不评 1 分；但仓库本体是支付服务推广软文，缺少任何可分析的技术内容、代码或数据，且大量文本重复，与来源标注的“github_trending 技术项目”定位严重不符，作为技术知识库条目价值极低，且存在误导性。",
+  "tags": [
+    "llm",
+    "tooling"
+  ],
+  "status": "discarded",
+  "source_item_id": "1477421284",
+  "collected_at": "2026-12-06T19:32:54+08:00",
+  "batch_date": "2026-12-06",
+  "analyzed_at": "2026-12-06T19:38:26+08:00",
+  "model": "mimo-v2.6-pro",
+  "prompt_version": "pipeline-v1",
+  "author": "tamim2vv-creator",
+  "score": 68,
+  "discard_reason": "spam: 灰产/推广关键词（coregold）"
+}

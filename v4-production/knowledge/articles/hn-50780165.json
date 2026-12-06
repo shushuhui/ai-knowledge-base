@@ -1,0 +1,23 @@
+{
+  "id": "hn-50780165",
+  "title": "How to properly measure local LLM speed",
+  "source": "hacker_news",
+  "source_url": "https://blog.thepixelary.com/post/835211620290609152/how-to-properly-measure-llm-speed-finale",
+  "summary": "该内容来自 Hacker News，介绍一篇关于如何正确测量本地 LLM 推理速度的文章，热度仅 3 分、1 条评论，提供的摘要信息有限，仅有标题、链接与讨论入口，具体测量方法细节未知。",
+  "content": "## 概述\n\n该条目来自 Hacker News，标题为“How to properly measure local LLM speed”，作者 mikepan，指向 thepixelary.com 上的一篇博客文章（链接标注为 finale，推测为系列文章的收尾篇）。主题聚焦于本地部署大语言模型时的推理速度测量方法，属于 LLM 推理性能评估这一常见话题。当前热度为 3 分、1 条评论，社区关注度较低。\n\n## 技术亮点（基于标题与元信息推断）\n\n1. **本地推理速度测量**：文章针对本地运行 LLM 的速度测试方法展开，这在本地模型部署日益流行的背景下具有实用价值。\n2. **系列文章的总结篇**：URL 中包含“finale”，表明作者此前可能已发布多篇相关文章，本篇为方法论的总结或最终版本。\n3. **聚焦测量规范性**：标题强调“properly”，暗示作者指出常见速度测试中的误区或不严谨做法，但具体内容无法从现有信息确认。\n\n## 质量评分与理由\n\n**质量评分：4/10**\n\n现有材料仅包含标题、URL 和 Hacker News 元数据，未提供文章正文、测试方法、基准数据或结论，无法验证其技术深度与准确性；同时社区热度（3 分、1 评论）表明影响力有限，故评分偏低。",
+  "tags": [
+    "llm",
+    "inference",
+    "benchmark",
+    "evaluation"
+  ],
+  "status": "analyzed",
+  "source_item_id": "50780165",
+  "collected_at": "2026-12-06T19:32:54+08:00",
+  "batch_date": "2026-12-06",
+  "analyzed_at": "2026-12-06T19:43:22+08:00",
+  "model": "mimo-v2.6-pro",
+  "prompt_version": "pipeline-v1",
+  "author": "mikepan",
+  "score": 3
+}

@@ -1,0 +1,22 @@
+{
+  "id": "gh-1478288287",
+  "title": "moveroot7-code/ai-video-editor-api — AI Video Editor API: Code-First Cloud Editing, Automated Trimming, Subtitles, Scalable Processing",
+  "source": "github_trending",
+  "source_url": "https://github.com/moveroot7-code/ai-video-editor-api",
+  "summary": "该仓库提供代码优先的云端 AI 视频编辑 API，支持自动剪辑、字幕生成与可扩展视频处理，主打 SDK 化的编辑流水线集成，热度 120，但公开技术细节有限。",
+  "content": "## 概述\n\n`moveroot7-code/ai-video-editor-api` 是一个在 GitHub Trending 上获得 120 热度的视频编辑相关项目，主打“Code-First”的云端视频编辑方式，通过 API/SDK 形式提供自动化剪辑、字幕生成与可扩展的视频处理能力。从 Topics（ai-video-editing、editor-sdk、video-crop 等）看，其定位是面向开发者的视频编辑基础设施，将传统 GUI 编辑器能力转化为可编程接口。\n\n## 技术亮点\n\n1. **代码优先的编辑流水线**：以 API/SDK 为核心，允许开发者用代码描述剪辑、裁剪等操作，便于嵌入自动化内容生产流程。\n2. **自动化剪辑与字幕**：内置自动裁剪（automated trimming）与字幕（subtitles）能力，减少了人工后期处理环节。\n3. **可扩展的云端处理**：强调 Scalable Processing，表明其面向批量、云端的视频处理场景设计。\n\n## 质量评分与理由\n\n**评分：5/10**。项目标题与简介清晰描述了功能定位，热度尚可；但给定信息中缺少架构文档、性能数据、基准对比、许可证与使用示例，且仓库语言标记为 HTML，实际代码实现与技术成熟度无法从现有材料中验证。\n\n## 说明\n\n以上分析仅基于提供的标题、简介、Topics 与热度信息，未引用仓库内部代码或外部资料。",
+  "tags": [
+    "multimodal",
+    "tooling",
+    "framework"
+  ],
+  "status": "analyzed",
+  "source_item_id": "1478288287",
+  "collected_at": "2026-12-06T19:32:54+08:00",
+  "batch_date": "2026-12-06",
+  "analyzed_at": "2026-12-06T19:37:23+08:00",
+  "model": "mimo-v2.6-pro",
+  "prompt_version": "pipeline-v1",
+  "author": "moveroot7-code",
+  "score": 120
+}

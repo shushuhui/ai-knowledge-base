@@ -1,0 +1,24 @@
+{
+  "id": "gh-1482624131",
+  "title": "jwuthri-cloud/QuireAi — An AI-native notebook IDE for Jupyter. Claude, Codex or opencode read your live kernel state, edit and run cells, and try approaches in parallel. Plus a step debugger, variables explorer, Git with diffs, terminal, rich outputs, widgets, find and replace, and export. Local, plain .ipynb.",
+  "source": "github_trending",
+  "source_url": "https://github.com/jwuthri-cloud/QuireAi",
+  "summary": "QuireAi 是面向 Jupyter 的 AI 原生 notebook IDE，支持 Claude、Codex、opencode 等模型读取内核实时状态、编辑并运行单元格、并行尝试多种方案，内置调试",
+  "content": "## 概述\n\nQuireAi（jwuthri-cloud/QuireAi，Python 实现）定位为 AI 原生的 Jupyter notebook IDE，主打让 Claude、Codex 或 opencode 等编码智能体直接读取实时内核（kernel）状态、编辑并执行单元格，并可并行探索多种实现方案。项目强调本地运行、数据不出本机，并保持与标准 .ipynb 文件的完全兼容，避免被锁定在专有格式中。\n\n## 技术亮点\n\n- **内核状态感知的智能体交互**：区别于只读取静态文件的助手，QuireAi 让 LLM 能读取 live kernel state，从而基于变量、执行结果等运行时上下文生成与修正代码，属于面向 notebook 场景的 coding-agent 工具集成。\n- **并行方案尝试**：支持多种实现路径并行运行对比，为实验性数据科学工作流提供探索式开发能力，具有一定的 orchestration 特征。\n- **完整的 IDE 能力套件**：集成了 step debugger、变量浏览器、Git diff、终端、富输出与 widgets、查找替换和导出功能，覆盖从开发到版本管理的本地化工作流。\n\n## 质量评分与理由\n\n**8/10**。项目功能描述具体、定位清晰、热度较高（92），且由 GitHub Trending 来源佐证关注度；但未提供基准测试、评测数据或实际使用示例，实际效果无法仅凭简介验证，故不给满分。",
+  "tags": [
+    "agent",
+    "coding-agent",
+    "llm",
+    "tooling",
+    "orchestration"
+  ],
+  "status": "analyzed",
+  "source_item_id": "1482624131",
+  "collected_at": "2026-12-06T19:32:54+08:00",
+  "batch_date": "2026-12-06",
+  "analyzed_at": "2026-12-06T19:38:02+08:00",
+  "model": "mimo-v2.6-pro",
+  "prompt_version": "pipeline-v1",
+  "author": "jwuthri-cloud",
+  "score": 92
+}

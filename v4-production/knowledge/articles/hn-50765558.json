@@ -1,0 +1,21 @@
+{
+  "id": "hn-50765558",
+  "title": "An LLM running directly on an Amiga 1200 [video]",
+  "source": "hacker_news",
+  "source_url": "https://www.youtube.com/watch?v=ZDnmq7Y6Juk",
+  "summary": "一段视频展示 LLM 在 Commodore Amiga 1200 这一 1990 年代早期个人电脑上直接运行，属极端受限硬件上的推理实验，Hacker News 热度 6，评论仅 2 条，技术细节有",
+  "content": "## 概述\n该内容来自 Hacker News，主体是一段 YouTube 视频，演示一个大语言模型（LLM）直接在 Commodore Amiga 1200 上运行。Amiga 1200 搭载摩托罗拉 68020 级别的 CPU 与数 MB 级内存，与现代 LLM 推理所需算力存在数个数量级的差距，因此这类演示通常意味着模型被极度压缩、量化，或采用了极小规模的自定义模型/精简词表与简化的生成流程。发布后获得 6 点、2 条评论，讨论热度较低。\n\n## 技术亮点\n1. **极端硬件受限推理**：在 32 位早期家用电脑上跑通 LLM 流程，展示了模型量化与精简在极限场景下的可行性。\n2. **跨代硬件兼容性**：将现代机器学习技术移植到 1992 年发布的平台，对底层内存管理与实现优化提出了很高要求。\n3. **性能取舍的可视化演示**：视频形式直观呈现了推理速度、内存限制等实际约束，相比纯文字更易传达实验效果。\n\n## 质量评分与理由\n**评分：4/10**\n\n给出的材料仅为视频链接与 Hacker News 元数据，缺少模型规格、量化方案、推理框架、上下文长度、生成速度等关键实验细节，也无代码或复现说明；标题与演示题材有趣，但可验证的技术信息严重不足。",
+  "tags": [
+    "llm",
+    "inference"
+  ],
+  "status": "analyzed",
+  "source_item_id": "50765558",
+  "collected_at": "2026-12-06T19:32:54+08:00",
+  "batch_date": "2026-12-06",
+  "analyzed_at": "2026-12-06T19:41:05+08:00",
+  "model": "mimo-v2.6-pro",
+  "prompt_version": "pipeline-v1",
+  "author": "doener",
+  "score": 6
+}

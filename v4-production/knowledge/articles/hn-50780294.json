@@ -1,0 +1,22 @@
+{
+  "id": "hn-50780294",
+  "title": "Plato's Key-a rotation and a global scale let an LLM use other's representations",
+  "source": "hacker_news",
+  "source_url": "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key",
+  "summary": "Hazy Research 提出 Plato's Key：通过一次旋转与一个全局缩放，使 LLM 能够使用其他模型的表征。该文发布于 Stanford 研究博客，Hacker News 热度 74、1",
+  "content": "## 概述\n\n这篇来自 Hacker News 转载的 Stanford Hazy Research 博客文章题为《Plato's Key: a rotation and a global scale let an LLM use other's representations》。从标题所给出的信息看，其核心主张是：仅用一次旋转变换（rotation）和一个全局缩放系数（global scale），就足以让一个大语言模型使用另一个模型的内部表征。这类工作通常指向不同模型之间表征空间的对齐与互操作问题。\n\n## 技术亮点\n\n1. **极简的对齐变换**：标题明确指出对齐所需的全部参数仅为一个旋转矩阵与一个全局标量缩放，这与常见的逐层、逐维映射或小型投影网络相比参数量极低，说明不同模型的表征在几何结构上高度相似。\n2. **跨模型表征复用**：允许一个 LLM 直接使用其他模型的表示，意味着表征可作为可移植资产，为模型插件化、缓存复用与跨模型迁移提供了可能方向。\n3. **发布渠道与社区反馈**：文章来自 Hazy Research（Stanford）研究博客，在 Hacker News 获得 74 点与 18 条讨论，具备一定的技术社区关注度。\n\n## 质量评分与理由\n\n质量评分为 6/10。选题涉及表征对齐这一基础性问题且形式简洁，来源为高校研究博客，具备一定可信度；但当前仅有标题、链接与热度信息，缺少方法细节、实验数据、基线对比与定量结果，无法验证其结论的有效性与泛化性。",
+  "tags": [
+    "llm",
+    "embedding",
+    "inference"
+  ],
+  "status": "analyzed",
+  "source_item_id": "50780294",
+  "collected_at": "2026-12-06T19:32:54+08:00",
+  "batch_date": "2026-12-06",
+  "analyzed_at": "2026-12-06T19:39:13+08:00",
+  "model": "mimo-v2.6-pro",
+  "prompt_version": "pipeline-v1",
+  "author": "tomrod",
+  "score": 74
+}

@@ -1,0 +1,25 @@
+{
+  "id": "gh-1483664307",
+  "title": "okimesem1983/blender-ai-mcp-addon — AI assistant and MCP server for Blender: visual chat, scene tools, multi-agent workflows. Works with ChatGPT/GPT, Claude, Gemini, Ollama, OpenCode. Blender AI addon, copilot for 3D, bpy Python scripting, MCP integration.",
+  "source": "github_trending",
+  "source_url": "https://github.com/okimesem1983/blender-ai-mcp-addon",
+  "summary": "面向 Blender 的 AI 助手与 MCP 服务器插件，支持可视化聊天、场景操作工具与多智能体工作流，可对接 ChatGPT、Claude、Gemini、Ollama 等模型，通过 bpy 脚本实",
+  "content": "## 概述\nokimesem1983/blender-ai-mcp-addon 是一个运行在 Blender 内部的 AI 插件，同时充当 MCP（Model Context Protocol）服务器，将 3D 建模/场景编辑能力暴露为工具接口，供外部大模型调用。项目定位为 3D 创作的 AI 副驾驶，支持可视化聊天界面与 bpy Python 脚本执行，可对接 ChatGPT/GPT、Claude、Gemini、Ollama、OpenCode 等多种模型来源。仓库位于 GitHub Trending，热度值 1310，Topics 覆盖 ai-agents、blender-mcp、blender-scripting 等。\n\n## 技术亮点\n1. **MCP 协议集成**：以 MCP 服务器形式暴露 Blender 场景工具，使任意兼容 MCP 的模型客户端（Claude、OpenCode 等）都能直接操控 3D 场景，降低 AI 与 DCC 软件的集成成本。\n2. **多智能体工作流**：提供 multi-agent workflows 能力，可将建模、脚本、场景管理等任务拆分到不同 agent 协同完成，超越单一问答式交互。\n3. **多模型后端兼容**：同时支持云端（ChatGPT、Claude、Gemini）与本地（Ollama）模型，便于在不同算力与合规条件下部署。\n\n## 质量评分与理由\n综合来看，项目选题明确、功能描述具体（含 visual chat、scene tools、bpy scripting），且热度较高，体现一定社区关注度。但所给资料仅为仓库标题与简介，缺少架构文档、测试、许可证、版本发布等可验证的技术细节，无法确认代码质量与长期维护情况，因此评分为 7。\n\n## 质量评分\n\n7/10 — 功能描述具体且热度达 1310，但仅凭简介缺乏文档、测试与维护记录等可验证信息。",
+  "tags": [
+    "mcp",
+    "agent",
+    "tooling",
+    "multimodal",
+    "open-source"
+  ],
+  "status": "discarded",
+  "source_item_id": "1483664307",
+  "collected_at": "2026-12-06T19:32:54+08:00",
+  "batch_date": "2026-12-06",
+  "analyzed_at": "2026-12-06T19:33:43+08:00",
+  "model": "mimo-v2.6-pro",
+  "prompt_version": "pipeline-v1",
+  "author": "okimesem1983",
+  "score": 1310,
+  "discard_reason": "spam: 标题词频堆砌（blender×≥3）"
+}

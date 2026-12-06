@@ -1,0 +1,24 @@
+{
+  "id": "hn-50776146",
+  "title": "Sieve-df: a Rust fuzzer for LLM structured-output engines (llguidance, outlines)",
+  "source": "hacker_news",
+  "source_url": "https://github.com/Flotrpy/sieve-df",
+  "summary": "Sieve-df 是一个用 Rust 编写的针对 LLM 结构化输出引擎（如 llguidance、outlines）的模糊测试工具，用于发现语法/约束引导解码实现中的潜在缺陷与鲁棒性问题。",
+  "content": "## 概述\n\nSieve-df 是一个托管于 GitHub 的开源项目（来源 Hacker News），用 Rust 实现，专门对 LLM 结构化输出引擎（structured-output engines）进行模糊测试（fuzzing），其目标对象包括 llguidance 和 outlines 等在约束引导解码（constrained decoding / guided generation）中常用的库。这类引擎负责根据 JSON Schema、正则表达式或上下文无关文法约束模型输出，其正确性直接影响生成结果的合法性。\n\n## 技术亮点\n\n1. **面向约束解码的专用模糊测试**：与通用 fuzzer 不同，Sieve-df 针对结构化输出引擎的语法与约束处理逻辑设计，可系统性地暴露解析器、文法编译与 token 层面约束（token masking）实现中的边界问题。\n2. **Rust 实现**：Rust 在 fuzzing 生态（如 cargo-fuzz/libFuzzer）上较成熟，性能与内存安全特性适合作为高吞吐模糊测试的基础。\n3. **覆盖多个主流引擎**：同时针对 llguidance 与 outlines 两类实现，便于交叉验证不同约束引导方案的一致性和健壮性。\n\n## 质量评分与理由\n\n**质量评分：5/10**\n\n选题方向（约束解码的正确性验证）有价值且较为少见，技术路径合理；但现有信息仅来自 HN 提交，热度 5、0 条评论，缺少基准数据、bug 发现结果、测试覆盖统计与使用文档等实证细节，难以评估其实效与工程完成度。",
+  "tags": [
+    "tooling",
+    "safety",
+    "evaluation",
+    "llm",
+    "open-source"
+  ],
+  "status": "analyzed",
+  "source_item_id": "50776146",
+  "collected_at": "2026-12-06T19:32:54+08:00",
+  "batch_date": "2026-12-06",
+  "analyzed_at": "2026-12-06T19:41:40+08:00",
+  "model": "mimo-v2.6-pro",
+  "prompt_version": "pipeline-v1",
+  "author": "affanshaik",
+  "score": 5
+}

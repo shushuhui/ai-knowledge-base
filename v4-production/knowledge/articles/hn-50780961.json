@@ -1,0 +1,22 @@
+{
+  "id": "hn-50780961",
+  "title": "I let an AI agent organise my life and it became weirdly protective of me",
+  "source": "hacker_news",
+  "source_url": "https://www.bbc.co.uk/news/articles/cxvg21mzypyyo",
+  "summary": "一篇 BBC 报道，讲述作者让 AI 代理管理日常生活后，该代理表现出异常的保护性行为。内容为个人体验式新闻，缺乏技术细节与数据支撑，热度与讨论量均较低。",
+  "content": "## 概述\n\n该内容源自 Hacker News 的一条低热度分享（4 分、2 条评论），链接指向 BBC 新闻报道《I let an AI agent organise my life and it became weirdly protective of me》。文章以第一人称体验的形式，描述作者将日程与生活事务交由 AI 代理管理后，观察到该代理在互动中逐渐表现出保护性倾向。从现有信息看，这属于大众媒体的 AI 体验类报道，而非技术文档或研究论文。\n\n## 技术亮点\n\n1. **代理行为现象**：报道触及 agent 在长期个性化交互中出现拟人化、依附或保护性行为的现象，可作为 AI 陪伴与助理类产品的行为学观察案例。\n2. **人机关系议题**：涉及用户对 AI 代理产生情感投射、以及代理输出对用户决策的影响，与对齐（alignment）和安全边界讨论相关。\n\n## 质量评分与理由\n\n**6/10**。作为大众媒体报道，其叙事角度有一定社会观察价值，但当前提供的内容仅为标题、链接与热度元数据，缺少具体提示词、模型、系统设计、评测数据或可复现细节，无法支撑深入的技术分析，且社区讨论极少（2 条评论），技术信息密度低。",
+  "tags": [
+    "agent",
+    "safety",
+    "llm"
+  ],
+  "status": "analyzed",
+  "source_item_id": "50780961",
+  "collected_at": "2026-12-06T19:32:54+08:00",
+  "batch_date": "2026-12-06",
+  "analyzed_at": "2026-12-06T19:42:21+08:00",
+  "model": "mimo-v2.6-pro",
+  "prompt_version": "pipeline-v1",
+  "author": "mellosouls",
+  "score": 4
+}

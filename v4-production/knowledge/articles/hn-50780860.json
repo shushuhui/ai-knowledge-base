@@ -1,0 +1,22 @@
+{
+  "id": "hn-50780860",
+  "title": "Ask HN: Are PRs still the right way to review AI written code?",
+  "source": "hacker_news",
+  "source_url": "https://news.ycombinator.com/item?id=50780860",
+  "summary": "HN 讨论帖提出：传统 Pull Request 流程假设作者理解自己提交的代码，但在 AI 生成代码普及后该前提失效。作者征询社区如何调整代码评审方式，帖子热度 17、14 条评论，属观点征集而非技",
+  "content": "## 概述\n这是一篇 Hacker News 的「Ask HN」讨论帖（作者 davidest），核心议题是：Pull Request（PR）评审机制诞生于 AI 编程之前，默认提交者完全理解所写代码；而当代码由 coding agent 或 LLM 生成时，这一前提不再成立，PR 流程是否需要演进。帖子提供了作者在 X 上的联系方式，邀请社区交流实践经验。\n\n## 技术亮点\n1. **指出评审模型的隐含假设失效**：PR 的审查信任模型建立在「作者即编写者」之上，AI 生成代码引入了作者不一定能逐行解释的提交，动摇了 code review 的有效性根基。\n2. **提出流程适配问题**：讨论触及是否需要为 AI 生成代码引入新的评审形态（如按生成意图、测试覆盖、行为差异而非逐行 diff 审查），属于工程流程与 tooling 层面的探索方向。\n3. **聚焦真实工程痛点**：随着 coding-agent 在开发流程中的渗透，如何验收 AI 产出的代码是当前软件工程实践中普遍面临的问题，具有现实讨论价值。\n\n## 质量评分与理由\n**5/10**：议题具有现实意义且切中 AI 编程时代的工作流痛点，但内容仅为提问与观点征集，无技术方案、数据、实验或代码支撑，且热度较低（17 分、14 条评论），信息密度和深度有限。",
+  "tags": [
+    "coding-agent",
+    "tooling",
+    "evaluation"
+  ],
+  "status": "analyzed",
+  "source_item_id": "50780860",
+  "collected_at": "2026-12-06T19:32:54+08:00",
+  "batch_date": "2026-12-06",
+  "analyzed_at": "2026-12-06T19:39:34+08:00",
+  "model": "mimo-v2.6-pro",
+  "prompt_version": "pipeline-v1",
+  "author": "davidest",
+  "score": 17
+}
