@@ -64,7 +64,7 @@ permission:
   "source_item_id": "123456789",
   "collected_at": "2026-11-25T10:00:00+08:00",
   "analyzed_at": "2026-11-25T10:05:00+08:00",
-  "model": "deepseek-chat",
+  "model": "deepseek-flash",
   "prompt_version": "v1"
 }
 ```

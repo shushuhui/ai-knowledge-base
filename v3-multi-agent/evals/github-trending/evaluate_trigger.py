@@ -220,7 +220,7 @@ def make_llm_judge() -> Judge:
     if not api_key:
         raise RuntimeError("使用 --judge llm 需设置环境变量 LLM_API_KEY")
     base_url = os.environ.get("LLM_BASE_URL", "https://api.deepseek.com")
-    model = os.environ.get("LLM_MODEL", "deepseek-chat")
+    model = os.environ.get("LLM_MODEL", "deepseek-flash")
     endpoint = f"{base_url.rstrip('/')}/chat/completions"
 
     def judge(description: str, prompt: str) -> bool:

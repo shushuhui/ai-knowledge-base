@@ -56,11 +56,9 @@ jobs:
 
       - name: Run collection pipeline
         env:
-          LLM_PROVIDER: ${{ vars.LLM_PROVIDER || secrets.LLM_PROVIDER || 'mimo' }}
-          MIMO_API_KEY: ${{ secrets.MIMO_API_KEY }}
+          LLM_PROVIDER: deepseek
+          LLM_MODEL: deepseek-flash
           DEEPSEEK_API_KEY: ${{ secrets.DEEPSEEK_API_KEY }}
-          QWEN_API_KEY: ${{ secrets.QWEN_API_KEY }}
-          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           COLLECT_BATCH_DATE: ${{ steps.batch_date.outputs.date }}
         run: python -m pipeline.pipeline --sources github,rss --limit 20 --verbose

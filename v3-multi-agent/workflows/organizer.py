@@ -175,7 +175,7 @@ def _to_article(record: Mapping[str, Any], *, reviewed: bool) -> dict[str, Any]:
         "source_item_id": source_item_id,
         "collected_at": str(record.get("collected_at") or _now_iso()),
         "analyzed_at": str(record.get("analyzed_at") or _now_iso()),
-        "model": str(record.get("model") or os.getenv("LLM_MODEL") or "deepseek-chat"),
+        "model": str(record.get("model") or os.getenv("LLM_MODEL") or "deepseek-flash"),
         "prompt_version": str(record.get("prompt_version") or _PROMPT_VERSION),
     }
     if reviewed:

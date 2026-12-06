@@ -139,7 +139,7 @@ _PROVIDER_CONFIGS: dict[str, ProviderConfig] = {
     "deepseek": ProviderConfig(
         name="deepseek",
         base_url="https://api.deepseek.com/v1",
-        default_model="deepseek-chat",
+        default_model="deepseek-flash",
         api_key_envs=("DEEPSEEK_API_KEY", "LLM_API_KEY"),
     ),
     "qwen": ProviderConfig(

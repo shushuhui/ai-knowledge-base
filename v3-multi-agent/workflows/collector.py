@@ -19,6 +19,16 @@ from datetime import datetime, timedelta
 from pathlib import Path
 from typing import Any
 
+try:
+    # 本机 Windows：hosts 可能把 GitHub 域名指向本地加速器（如 Steam++），
+    # 其 TLS 根证书只装在 Windows 证书库、不在 certifi。truststore 让
+    # urllib 改用系统证书库，避免 GitHub 采集报 CERTIFICATE_VERIFY_FAILED。
+    import truststore
+except ImportError:  # 可选依赖：未安装时保持 Python 默认 CA 行为
+    pass
+else:
+    truststore.inject_into_ssl()
+
 _SCRIPT_DIR = Path(__file__).resolve().parent
 _REPO_ROOT = _SCRIPT_DIR.parent
 for _search_path in (_SCRIPT_DIR, _REPO_ROOT):

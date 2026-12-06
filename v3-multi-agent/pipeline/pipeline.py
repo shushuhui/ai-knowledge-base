@@ -16,6 +16,7 @@ import json
 import logging
 import os
 import re
+import ssl
 import sys
 import tempfile
 import time
@@ -71,10 +72,28 @@ _DEFAULT_LIMIT = 20
 _DEFAULT_LOOKBACK_DAYS = 7
 _DEFAULT_TEMPERATURE = 0.2
 _DEFAULT_MAX_RETRIES = 3
-_ANALYSIS_MAX_TOKENS = 1400
+# deepseek-flash 等推理模型先产出 reasoning_content 再写正文，上限需给推理留余量。
+_ANALYSIS_MAX_TOKENS = 4000
 _HTTP_TIMEOUT_SECONDS = 30.0
 _PROMPT_VERSION = "pipeline-v1"
 _USER_AGENT = "ai-knowledge-base-pipeline/0.1"
+
+
+def _client_verify() -> ssl.SSLContext | bool:
+    """返回 ``httpx.Client`` 的 TLS 校验配置。
+
+    本机 Windows 的 hosts 可能把 GitHub 域名指向本地加速器（如 Steam++），
+    其根证书只装在 Windows 证书库、不在 certifi。安装了 ``truststore`` 时
+    改用系统证书库；否则回退 httpx 默认（certifi）。
+
+    Returns:
+        truststore 的 SSLContext；未安装 truststore 时返回 ``True``。
+    """
+    try:
+        import truststore
+    except ImportError:  # 可选依赖：未安装时保持 httpx 默认 CA 行为
+        return True
+    return truststore.SSLContext(ssl.PROTOCOL_TLS_CLIENT)
 
 _SOURCE_PREFIX = {"github_trending": "gh", "hacker_news": "hn"}
 _SYSTEM_PROMPT = (
@@ -1246,6 +1265,7 @@ def run_pipeline(
         timeout=_HTTP_TIMEOUT_SECONDS,
         follow_redirects=True,
         headers={"User-Agent": _USER_AGENT},
+        verify=_client_verify(),
     ) as client:
         if "github" in sources:
             items.extend(_collect_github(client, limit, run_id, collected_at, settings))

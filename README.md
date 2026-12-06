@@ -67,7 +67,7 @@ docker compose up -d
 | --- | --- |
 | 开发 Copilot | OpenCode（agents 定角色与权限，skills 定可复用流程） |
 | 运行时编排 | LangGraph（条件路由 + 审核循环，**唯一**运行时编排者） |
-| 大模型 | DeepSeek（`deepseek-chat`，主）/ Qwen（`qwen-plus`，备） |
+| 大模型 | DeepSeek（`deepseek-flash`） |
 | 容器与部署 | Docker + docker compose（腾讯云 CVM，见 DEPLOY.md） |
 | 分发 | Telegram Bot API（`python-telegram-bot`）· 飞书（`lark-oapi`） |
 | 采集 | GitHub Search API · Hacker News Firebase API |
@@ -95,7 +95,7 @@ docker compose up -d
 | **合计** | | **约 ¥60 – 90** |
 
 - Telegram / 飞书 Bot API 免费；代理与域名费用未计入。
-- 实际金额以 DeepSeek 官方单价与用量为准；Qwen 兜底、多渠道重试会小幅上浮。
+- 实际金额以 DeepSeek 官方单价与用量为准；多渠道重试会小幅上浮。
 
 ## 7. License
 

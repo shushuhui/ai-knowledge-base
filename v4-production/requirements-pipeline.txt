@@ -5,3 +5,5 @@ httpx==0.28.1
 pyyaml==6.0.4
 jsonschema==4.26.0
 python-dotenv==1.2.4
+# 采集器可选使用：Windows 本机走系统证书库（GitHub 被 hosts 指向本地加速器时需要）
+truststore==0.10.5

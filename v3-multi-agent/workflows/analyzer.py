@@ -120,7 +120,7 @@ def _build_analysis(
         "quality_score": round(quality_score, 3),
         "collected_at": str(item.get("collected_at") or _now_iso()),
         "analyzed_at": _now_iso(),
-        "model": os.getenv("LLM_MODEL") or "deepseek-chat",
+        "model": os.getenv("LLM_MODEL") or "deepseek-flash",
         "prompt_version": _PROMPT_VERSION,
     }
     if isinstance(item.get("author"), str) and item["author"]:

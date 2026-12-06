@@ -27,8 +27,8 @@ feeds = [
 ]
 
 [llm]
-primary_model = "deepseek-chat"   # DeepSeek 主模型，可被 LLM_MODEL 覆盖
-fallback_model = "qwen-plus"      # 主模型失败时降级
+primary_model = "deepseek-flash"  # DeepSeek 主模型，可被 LLM_MODEL 覆盖
+fallback_model = "deepseek-flash" # 降级仍走 DeepSeek
 temperature = 0.2
 max_retries = 3
 

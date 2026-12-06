@@ -31,7 +31,7 @@ raw (JSONL) │ collector │ ───▶ │ analyzer  │ ───▶ │  g
 | 运行时 | Python 3.12 |
 | 编排 | LangGraph（唯一运行时编排者） |
 | 开发辅助 | OpenCode（仅编码期） |
-| 模型 | 主 DeepSeek，备 Qwen |
+| 模型 | DeepSeek（`deepseek-flash`） |
 | 分发 | `python-telegram-bot`、飞书 `lark-oapi` |
 | 采集 | GitHub Search API、Hacker News Firebase API |
 | 存储 | JSON 文件为真相源 + SQLite 可重建索引 |
@@ -97,7 +97,7 @@ ai-knowledge-base/
 
 ## 7. 分析
 
-- 模型主 `deepseek-chat`、备 `qwen-plus`（`LLM_MODEL` 可覆盖主模型）；`temperature` 固定 0.2。
+- 模型统一 `deepseek-flash`（`LLM_MODEL` 可覆盖）；`temperature` 固定 0.2。
 - 每次产出写入 `model` 与 `prompt_version`，保证可复现与可计费。
 - 失败重试 3 次后标记失败并跳过，写入日志与 dead-letter。
 - 标签只能取自 `knowledge/tags.yaml` 受控词表。
