@@ -1,0 +1,22 @@
+{
+  "id": "hn-50799755",
+  "title": "Pioupiou JEPA v1.7: free local AI, no graphics card needed",
+  "source": "hacker_news",
+  "source_url": "https://github.com/ricuicui/ricuicui/blob/main/articles/ricuicui-pioupiou-1.7.md",
+  "summary": "该内容为 Hacker News 上的 Pioupiou JEPA v1.7 条目，标题称其免费、本地运行且无需显卡；但提供信息仅含链接与低热度元数据，缺少可验证细节。",
+  "content": "## 概述\n\n该条目来自 Hacker News，标题为“Pioupiou JEPA v1.7: free local AI, no graphics card needed”，链接指向 GitHub 上的一篇 Markdown 文章。当前提供的信息只有标题、URL、作者、热度与简介，未包含文章正文、代码、基准测试或安装说明。因此，只能基于标题和元数据做有限判断，不能确认其具体实现、模型规模、性能表现或适用场景。\n\n## 技术亮点\n\n1. **本地与免费定位**：标题明确强调“free local AI”，说明该项目或文章主打本地运行与免费使用，但实际许可、依赖和部署方式无法从现有信息核实。\n2. **无需显卡**：标题声称“no graphics card needed”，若属实，可能面向仅使用 CPU 的本地推理场景；不过缺少硬件要求、速度和内存占用等验证数据。\n3. **版本化迭代**：标题中的“v1.7”表明项目存在版本更新，但当前材料未提供变更日志、功能对比或发布说明。\n\n## 质量评分与理由\n\n质量评分：3/10。理由：提供的材料仅为标题和 Hacker News 元数据，缺少正文细节、可复现实验、基准数据和社区讨论内容，且热度较低（4 points、1 comment），难以支撑深入技术评估。",
+  "tags": [
+    "inference",
+    "open-source",
+    "tooling"
+  ],
+  "status": "analyzed",
+  "source_item_id": "50799755",
+  "collected_at": "2026-12-08T05:32:18+08:00",
+  "batch_date": "2026-12-08",
+  "analyzed_at": "2026-12-08T05:37:06+08:00",
+  "model": "deepseek-flash",
+  "prompt_version": "pipeline-v1",
+  "author": "contextetech",
+  "score": 4
+}

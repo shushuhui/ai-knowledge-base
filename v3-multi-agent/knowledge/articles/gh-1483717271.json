@@ -1,0 +1,23 @@
+{
+  "id": "gh-1483717271",
+  "title": "NVlabs/nanolize — Nanolize any repository into a nano one. Half the code, and preserve all (selected) behaviors. Discord: https://discord.com/invite/dfVuTAB4GD",
+  "source": "github_trending",
+  "source_url": "https://github.com/NVlabs/nanolize",
+  "summary": "NVlabs 开源的 Python 工具 nanolize，宣称可将任意代码仓库精简为约一半代码量，同时保留选定行为，Topics 聚焦 coding agent、MCP 与 token 效率，目前仅",
+  "content": "## 概述\n\nnanolize 是 NVlabs 在 GitHub 上开源的一个 Python 项目，标题与简介一致表述为“Nanolize any repository into a nano one. Half the code, and preserve all (selected) behaviors.”，即把一个仓库“纳米化”：代码规模压到大约一半，同时保留所有（经过选定的）行为。项目 Topics 覆盖 ai-agents、claude-code、codex、coding-agents、llm、mcp、token-efficiency，说明其目标场景并非通用重构，而是服务于 AI 编码代理的仓库瘦身与上下文成本控制。当前热度为 175，处于早期曝光阶段。\n\n## 技术亮点\n\n1. **以“行为保留”为约束的代码精简**：简介明确限定为“selected behaviors”，即不是无差别删减，而是围绕一组被选定的行为做定向裁剪。这暗示流程中需要行为确认或验证环节，但公开信息尚未披露具体验证手段与压缩率实测数据。\n\n2. **面向 agent 工作流的 token 效率**：token-efficiency 与 coding-agents 两个 Topic 指向其核心价值——减小仓库体积可降低代理读取、索引与检索代码时的上下文开销，这对长上下文推理与多轮工具调用尤为关键。\n\n3. **贴近主流代理工具链**：Topics 中出现 mcp、claude-code、codex，表明项目有意作为工具接入 Model Context Protocol 及现有编码代理生态，具备被编排进自动化流程的潜力。\n\n## 质量评分与理由\n\n**评分：6/10**。方向明确且切中编码代理的实际痛点（上下文与 token 成本），作者为 NVIDIA 研究团队（NVlabs），可信度有基础保障。但可核验的信息非常有限：仅有标题、一句简介与 Topics，缺少 README 细节、算法说明、评测基准与对比数据，无法判断“half the code”是否有量化支撑、行为保留如何验证、对多语言仓库的适用性如何。175 的热度也说明社区验证尚不充分。因此评为中等偏上：概念有价值，成熟度待观察。\n\n> 说明：以上分析仅基于给定的标题、简介、Topics 与语言信息，未对其未公开的功能做任何推断性确认。",
+  "tags": [
+    "coding-agent",
+    "llm",
+    "mcp",
+    "tooling"
+  ],
+  "status": "analyzed",
+  "source_item_id": "1483717271",
+  "collected_at": "2026-12-08T05:32:18+08:00",
+  "batch_date": "2026-12-08",
+  "analyzed_at": "2026-12-08T05:34:37+08:00",
+  "model": "deepseek-flash",
+  "prompt_version": "pipeline-v1",
+  "author": "NVlabs",
+  "score": 175
+}

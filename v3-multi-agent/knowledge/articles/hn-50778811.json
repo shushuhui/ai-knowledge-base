@@ -1,0 +1,21 @@
+{
+  "id": "hn-50778811",
+  "title": "What We Learned Running an LLM Honeypot Network",
+  "source": "hacker_news",
+  "source_url": "https://vectoral.com/blog/llm-honeypot-network",
+  "summary": "该内容为 Hacker News 上关于运行 LLM 蜜罐网络经验的文章条目，仅提供标题、链接和少量元数据，未包含可核验的技术细节与结论。",
+  "content": "## 概述\n\n该条目来自 Hacker News，标题为《What We Learned Running an LLM Honeypot Network》，作者为 mlenhard，热度 3、评论 0。给定信息仅包含标题、URL 和少量元数据，没有正文、实验设置、样本数据或具体结论。因此只能进行元数据层面的分析，不能确认该蜜罐网络的具体实现、捕获的攻击类型、LLM 在其中的实际作用，以及文章给出的经验是否具有可复现性。\n\n## 技术亮点\n\n1. **LLM 与安全蜜罐结合**：标题指向“LLM honeypot network”，主题涉及将大语言模型用于蜜罐或蜜罐网络场景，但具体架构与部署方式无法从给定信息核实。\n\n2. **运行经验型内容**：标题中的“What We Learned Running”表明文章定位为运行后的经验总结，而非纯理论介绍；不过缺少可核验的指标、案例和复盘细节。\n\n3. **网络化观测视角**：honeypot network 暗示多节点或网络级部署，可能关注攻击交互数据收集与观测，但这一判断需以原文为准。\n\n## 质量评分与理由\n\n质量评分：5/10。标题与来源明确，主题相关性清晰，且“LLM 蜜罐网络”具有安全实践关注价值；但给定信息缺少正文、方法、数据和结论，热度仅 3 且暂无评论，无法验证技术深度与证据质量。若需准确评估，应获取并审阅全文后再评分。",
+  "tags": [
+    "llm",
+    "safety"
+  ],
+  "status": "analyzed",
+  "source_item_id": "50778811",
+  "collected_at": "2026-12-08T05:32:18+08:00",
+  "batch_date": "2026-12-08",
+  "analyzed_at": "2026-12-08T05:37:15+08:00",
+  "model": "deepseek-flash",
+  "prompt_version": "pipeline-v1",
+  "author": "mlenhard",
+  "score": 3
+}

@@ -1,0 +1,23 @@
+{
+  "id": "gh-1485232139",
+  "title": "Phasekruwrath/Dify-Ai-Webui-Portable — Dify Ai Webui provides a portable Windows x64 package with local configuration, an optional overlay, and remappable hotkeys.",
+  "source": "github_trending",
+  "source_url": "https://github.com/Phasekruwrath/Dify-Ai-Webui-Portable",
+  "summary": "该项目提供 Dify AI WebUI 的 Windows x64 便携包，支持本地配置、可选叠加层和可重映射热键，便于本地部署与使用。",
+  "content": "## 概述\n根据给定信息，Phasekruwrath/Dify-Ai-Webui-Portable 是一个面向 Dify AI WebUI 的 Windows x64 便携包项目。其核心定位是降低本地使用门槛：通过便携化打包、本地配置、可选叠加层和可重映射热键，让用户在不依赖复杂安装流程的情况下运行和管理 Dify AI WebUI。Topics 中还出现 backup、cuda、module-loader 等关键词，但给定内容未展开这些能力的具体实现。\n\n## 技术亮点\n1. **Windows x64 便携包**：项目以便携包形式分发，适合需要快速部署或迁移本地环境的用户。\n2. **本地配置与可选叠加层**：支持本地配置，并提供可选叠加层，说明项目关注配置灵活性和使用时的可定制性。\n3. **可重映射热键**：允许用户调整热键映射，有助于改善 WebUI 的操作效率与个性化体验。\n\n## 质量评分与理由\n质量评分：5/10。理由：给定信息仅覆盖项目定位和功能概要，缺少安装方式、配置文件结构、叠加层机制、热键实现、兼容性说明及测试数据，因此难以进一步评估其工程质量、稳定性和实际可用性。当前信息适合作为项目速览，但不足以支撑深入技术判断。",
+  "tags": [
+    "llm",
+    "tooling",
+    "open-source"
+  ],
+  "status": "discarded",
+  "source_item_id": "1485232139",
+  "collected_at": "2026-12-08T05:32:18+08:00",
+  "batch_date": "2026-12-08",
+  "analyzed_at": "2026-12-08T05:35:18+08:00",
+  "model": "deepseek-flash",
+  "prompt_version": "pipeline-v1",
+  "author": "Phasekruwrath",
+  "score": 112,
+  "discard_reason": "spam: 软件下载 SEO 堆砌（Windows x64）"
+}

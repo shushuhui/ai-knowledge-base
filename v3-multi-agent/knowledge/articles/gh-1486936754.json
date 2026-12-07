@@ -1,0 +1,21 @@
+{
+  "id": "gh-1486936754",
+  "title": "onuncapca1973/patchmind-free-api-for-blender — Free AI for Blender that edits only what you select: draw a region, pick faces or click an object to retexture, restyle, sculpt or swap it. No API key needed.",
+  "source": "github_trending",
+  "source_url": "https://github.com/onuncapca1973/patchmind-free-api-for-blender",
+  "summary": "一个面向 Blender 的免费 AI 插件/扩展，可按选区或对象进行重贴图、风格化、雕刻与替换，宣称无需 API Key。",
+  "content": "## 概述\n\n该仓库来自 GitHub Trending，定位为 Blender 的免费 AI 插件/扩展。根据标题与简介，它强调“只编辑你选中的部分”：用户可以绘制区域、选择面片或点击对象，然后对目标执行重贴图、风格化、雕刻或替换。项目同时宣称无需 API Key，目标是降低 Blender 用户使用 AI 编辑能力的门槛。\n\n## 技术亮点\n\n- **选区级编辑工作流**：支持绘制区域、选择面片或点击对象三种定位方式，将 AI 编辑范围限制在用户指定对象或局部区域，比整图/整模型处理更符合 3D 编辑习惯。\n- **多类型 3D 编辑任务**：简介覆盖 retexture、restyle、sculpt、swap 等操作，面向材质、风格、雕刻和对象替换等 Blender 常见创作环节。\n- **免 API Key 的低门槛集成**：宣称无需 API Key 即可使用，若实现与描述一致，可减少配置成本；但模型来源、调用方式、隐私与合规性仍需进一步核实。\n\n## 质量评分与理由\n\n质量评分：5/10。项目应用场景明确，交互方式具体，且切中 Blender 局部 AI 编辑需求；但当前仅有标题、简介和 Topics 等元数据，缺少架构说明、安装文档、代码质量、基准测试、许可证与可复现性证据，无法验证其实际效果和“无需 API Key”的实现方式，因此给予中等评分。",
+  "tags": [
+    "tooling",
+    "multimodal"
+  ],
+  "status": "analyzed",
+  "source_item_id": "1486936754",
+  "collected_at": "2026-12-08T05:32:18+08:00",
+  "batch_date": "2026-12-08",
+  "analyzed_at": "2026-12-08T05:34:59+08:00",
+  "model": "deepseek-flash",
+  "prompt_version": "pipeline-v1",
+  "author": "onuncapca1973",
+  "score": 163
+}

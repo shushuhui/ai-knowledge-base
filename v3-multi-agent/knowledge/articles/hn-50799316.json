@@ -1,0 +1,22 @@
+{
+  "id": "hn-50799316",
+  "title": "Ask HN: What won't be eaten by AI?",
+  "source": "hacker_news",
+  "source_url": "https://news.ycombinator.com/item?id=50799316",
+  "summary": "HN 讨论 AI 是否会覆盖编程、数学、生物等系统与信息领域，并追问哪些领域难以被 AI 触及；所给内容仅含提问与元数据。",
+  "content": "## 概述\n该内容来自 Hacker News 的 Ask HN 帖子，作者 atleastoptimal 提出一个开放性问题：编程、数学，甚至生物学都可能被 AI 推进到超人水平，那么未来是否一切都会成为 AI 项目，哪些领域不会被 AI 触及。帖子热度为 4 分、11 条评论，但提供文本未包含评论正文，因此无法验证讨论中提出的具体论据、案例或结论。\n\n## 技术亮点\n1. **能力边界问题**：将编程、数学与生物学并列，讨论 AI 在“系统与信息”类领域中的通用能力上限，属于对 AI 能力边界的宏观追问。\n2. **可计算性假设**：问题隐含“凡建立在系统与信息之上的领域都可能被 AI 触及”的前提，但未给出形式化定义或反例分析。\n3. **开放讨论而非技术论证**：帖子以提问形式征集观点，缺少方法、数据、实验或可复现分析，技术信息密度较低。\n\n## 质量评分与理由\n质量评分：3/10。理由：内容为简短开放提问，缺少技术细节、数据、方法或可验证结论；互动量低，且未提供评论内容，难以形成严谨的技术分析。",
+  "tags": [
+    "llm",
+    "reasoning",
+    "evaluation"
+  ],
+  "status": "analyzed",
+  "source_item_id": "50799316",
+  "collected_at": "2026-12-08T05:32:18+08:00",
+  "batch_date": "2026-12-08",
+  "analyzed_at": "2026-12-08T05:36:55+08:00",
+  "model": "deepseek-flash",
+  "prompt_version": "pipeline-v1",
+  "author": "atleastoptimal",
+  "score": 4
+}

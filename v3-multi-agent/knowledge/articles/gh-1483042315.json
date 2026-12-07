@@ -1,0 +1,22 @@
+{
+  "id": "gh-1483042315",
+  "title": "aporiafox/AI-Xue — 《AI学》普通高中人工智能通识课程实验教科书（上、下两册 Typst 源码与高清 PDF，CC BY-NC-SA 4.0）",
+  "source": "github_trending",
+  "source_url": "https://github.com/aporiafox/AI-Xue",
+  "summary": "《AI学》是面向普通高中的人工智能通识实验教科书，提供上下两册 Typst 源码与高清 PDF，采用 CC BY-NC-SA 4.0 许可，GitHub 热度 378。",
+  "content": "## 概述\n该资源是 aporiafox 发布的《AI学》普通高中人工智能通识课程实验教科书，包含上、下两册的 Typst 源码与高清 PDF，采用 CC BY-NC-SA 4.0 许可。来源为 GitHub Trending，热度 378，Topics 标注 ai、chinese、education、high-school、llm、textbook、typst，语言为 Typst。给定信息未展示具体章节、实验内容或代码实现。\n\n## 技术亮点\n1. **开放教材与双格式交付**：同时提供 Typst 源码和高清 PDF，并以 CC BY-NC-SA 4.0 许可发布，便于阅读、分发和在教学场景中复用。\n2. **源码化排版便于二次改编**：使用 Typst 作为排版语言，相比仅提供 PDF，更利于教师或开发者调整版式、修订内容并生成新版本。\n3. **面向高中 AI 通识的定位**：Topics 包含 education、high-school、llm、textbook，说明该资源聚焦高中阶段人工智能通识教育，并与 LLM 主题相关；但给定信息未披露具体教学设计和实验项目。\n\n## 质量评分与理由\n评分：7/10。该资源作为开放教材具有明确的交付物和许可信息，GitHub 热度与主题标签也提供了基本可信度；但给定信息未包含目录、实验设计、教学评估数据或代码实现细节，无法进一步判断内容深度与教学效果，因此给予中等偏上评分。",
+  "tags": [
+    "llm",
+    "open-source",
+    "tooling"
+  ],
+  "status": "analyzed",
+  "source_item_id": "1483042315",
+  "collected_at": "2026-12-08T05:32:18+08:00",
+  "batch_date": "2026-12-08",
+  "analyzed_at": "2026-12-08T05:33:14+08:00",
+  "model": "deepseek-flash",
+  "prompt_version": "pipeline-v1",
+  "author": "aporiafox",
+  "score": 378
+}

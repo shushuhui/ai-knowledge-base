@@ -1,0 +1,22 @@
+{
+  "id": "gh-1481929255",
+  "title": "iamvista/awesome-academic-map-tw — 臺灣學術研究資源地圖：給研究生與研究者的十站研究路線，每站整理可用的 AI 工具與使用界線（繁中／简中／English／日本語）",
+  "source": "github_trending",
+  "source_url": "https://github.com/iamvista/awesome-academic-map-tw",
+  "summary": "该仓库是一份面向研究生与研究者的臺灣學術研究資源地圖，以十站路線整理 AI 工具與使用界線，支援繁中、简中、English、日本語。",
+  "content": "## 概述\n\n该内容来自 GitHub Trending，仓库为 `iamvista/awesome-academic-map-tw`，定位是“臺灣學術研究資源地圖”。根据给定简介，它面向研究生與研究者，以“十站研究路線”组织学术研究相关资源，并在每一站整理可用的 AI 工具與使用界線。仓库支持繁體中文、简体中文、English 與日本語，Topics 涵盖 academic-writing、ai、ai-ethics、awesome-list、generative-ai、graduate-school、literature-review 等，语言标注为 JavaScript。\n\n## 技术亮点\n\n1. **路线化资源组织**：以“十站研究路線”作为组织框架，将分散的学术研究资源转化为可循序使用的路线，降低研究生与研究者的检索与筛选成本。\n2. **AI 工具与使用边界并置**：简介明确提到每站整理“可用的 AI 工具與使用界線”，结合 ai-ethics 标签，体现出对工具应用与学术伦理边界的关注。\n3. **多语言与跨地区可读性**：提供繁中、简中、English、日本語四种语言版本，有利于不同语言背景的研究者访问同一资源地图；同时 Topics 覆盖学术写作、文献综述与生成式 AI 等主题。\n\n## 质量评分与理由\n\n质量评分：6/10。给定元数据表明该项目具有明确受众、多语言支持与较聚焦的主题标签，GitHub 热度为 92，说明具备一定关注度；但当前输入未提供十站的具体内容、工具清单、维护频率、许可证或实际使用反馈，难以进一步判断资源深度、时效性与可复用性，因此给予中等偏上的评分。",
+  "tags": [
+    "tooling",
+    "safety",
+    "llm"
+  ],
+  "status": "analyzed",
+  "source_item_id": "1481929255",
+  "collected_at": "2026-12-08T05:32:18+08:00",
+  "batch_date": "2026-12-08",
+  "analyzed_at": "2026-12-08T05:35:41+08:00",
+  "model": "deepseek-flash",
+  "prompt_version": "pipeline-v1",
+  "author": "iamvista",
+  "score": 92
+}

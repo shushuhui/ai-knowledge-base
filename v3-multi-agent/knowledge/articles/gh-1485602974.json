@@ -1,0 +1,24 @@
+{
+  "id": "gh-1485602974",
+  "title": "Eas00000n/persona-loop — 把 AI 角色人设调到「像人在说话」的 skill：生成几百条样本 → agent 盲审 → 改人设 → 循环。Tune an AI character's persona until it sounds human.",
+  "source": "github_trending",
+  "source_url": "https://github.com/Eas00000n/persona-loop",
+  "summary": "该项目用“生成数百条样本→agent 盲审→修改人设→循环”的闭环，调优 AI 角色人设，使其表达更像真人；以 Python 实现，涉及 agent、评估与提示工程。",
+  "content": "## 概述\n该仓库聚焦 AI 角色人设调优，核心流程为“生成几百条样本 → agent 盲审 → 修改人设 → 循环”。目标不是单纯改写提示词，而是通过多轮评估让人设表达更接近真人。项目语言为 Python，Topics 覆盖 agent-skills、ai-character、claude-code、claude-skills、codex、evals、llm、persona、prompt-engineering 等，说明其定位在 agent 技能、角色聊天与提示工程交叉场景。\n\n## 技术亮点\n- 闭环迭代：将样本生成、盲审反馈和人设修改串成可重复循环，便于持续逼近目标表达风格。\n- 评估驱动：用 agent 盲审替代一次性主观判断，使“像人在说话”这一模糊目标获得阶段性评审信号。\n- 场景适配：从 Topics 看，项目面向 Claude Code、Codex 等 agent skill 使用场景，并以 Python 实现，具备一定的工具化落地指向。\n\n## 质量评分与理由\n质量评分：6/10。给定信息显示项目思路清晰、流程闭环明确，且与 agent、评估、提示工程主题高度相关；但热度为 131，提供的信息未包含量化效果、对比基准或完整文档细节，因此暂评为中等偏上，需更多实证材料支撑。",
+  "tags": [
+    "agent",
+    "evaluation",
+    "prompt-engineering",
+    "llm",
+    "tooling"
+  ],
+  "status": "analyzed",
+  "source_item_id": "1485602974",
+  "collected_at": "2026-12-08T05:32:18+08:00",
+  "batch_date": "2026-12-08",
+  "analyzed_at": "2026-12-08T05:35:08+08:00",
+  "model": "deepseek-flash",
+  "prompt_version": "pipeline-v1",
+  "author": "Eas00000n",
+  "score": 131
+}

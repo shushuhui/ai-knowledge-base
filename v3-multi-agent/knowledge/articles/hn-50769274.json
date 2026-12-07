@@ -1,0 +1,22 @@
+{
+  "id": "hn-50769274",
+  "title": "Verified LLM-Based Query Rewriting for Microsoft SQL Server",
+  "source": "hacker_news",
+  "source_url": "https://al.radbox.org/doi/10.14778/3827998.3828074",
+  "summary": "该条目仅提供论文标题与 DOI 链接，标题指向面向 Microsoft SQL Server 的经形式化验证的 LLM 查询重写方法；缺少摘要、方法与实验信息，HN 热度仅 2 分且无评论，可评估内容",
+  "content": "## 概述\n\n该内容来自 Hacker News，标题为《Verified LLM-Based Query Rewriting for Microsoft SQL Server》，由用户 matt_d 提交，指向 al.radbox.org 上的 DOI 链接（10.14778/3827998.3828074），DOI 前缀显示其可能出自 VLDB 系列期刊/会议论文集。当前条目只包含标题、链接、作者、2 点热度和 0 条评论，没有摘要、方法描述、实验数据或社区讨论，因此以下分析仅基于标题本身可推断的信息。\n\n## 技术亮点\n\n1. **将 LLM 引入 SQL 查询重写**：标题表明工作聚焦于用大语言模型对 Microsoft SQL Server 的 SQL 语句进行重写，属于把 LLM 应用于数据库查询优化的方向，潜在目标是改善执行计划或等价改写。\n2. **强调“已验证”（Verified）**：标题中的 Verified 暗示作者重视重写结果的正确性保障，可能涉及等价性校验或形式化验证机制，这与纯黑盒 LLM 改写相比更关注可靠性。\n3. **面向具体商用数据库**：明确限定 Microsoft SQL Server，而非通用 SQL 方言，说明工作可能针对其语法特性、优化器行为和方言约束做了工程化适配。\n\n## 质量评分与理由\n\n质量评分：3/10。理由：条目仅为标题加链接，缺少摘要、技术细节、基准数据与讨论，无法判断方法新颖性、验证手段与实验结论；标题本身指向一个有实际意义的交叉方向（LLM + 数据库查询优化 + 正确性验证），因此给出偏低的及格以下分数而非最低分。建议补充论文摘要、验证方式（如等价性检查或测试集通过率）和性能数据后再做深入评估。",
+  "tags": [
+    "llm",
+    "tooling",
+    "safety"
+  ],
+  "status": "analyzed",
+  "source_item_id": "50769274",
+  "collected_at": "2026-12-08T05:32:18+08:00",
+  "batch_date": "2026-12-08",
+  "analyzed_at": "2026-12-08T05:38:15+08:00",
+  "model": "deepseek-flash",
+  "prompt_version": "pipeline-v1",
+  "author": "matt_d",
+  "score": 2
+}

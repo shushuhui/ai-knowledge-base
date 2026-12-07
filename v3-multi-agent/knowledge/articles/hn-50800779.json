@@ -1,0 +1,21 @@
+{
+  "id": "hn-50800779",
+  "title": "OneAlert, an open-source AI blue team for OT/ICS networks",
+  "source": "hacker_news",
+  "source_url": "https://github.com/mangod12/OneAlert",
+  "summary": "Hacker News 条目介绍 GitHub 开源项目 OneAlert，标题称其是面向 OT/ICS 网络的 AI 蓝队；现有信息仅有链接和基础元数据，缺少技术细节与验证。",
+  "content": "## 概述\n该内容来自 Hacker News，标题为“OneAlert, an open-source AI blue team for OT/ICS networks”，指向 GitHub 仓库 https://github.com/mangod12/OneAlert。提供的信息仅包括标题、URL、作者 mangod12、3 分热度和 0 条评论；简介字段没有项目功能、架构、部署方式、数据或评测结果。因此可确认的是，该项目在标题中被描述为开源，并面向 OT/ICS 网络的“AI 蓝队”场景，但无法基于现有材料验证其具体能力。\n\n## 技术亮点\n1. 场景定位：标题明确指向 OT/ICS 网络与蓝队防御，说明目标领域是工业控制系统/运营技术安全，而非通用 IT 安全。\n2. 开源形态：提供 GitHub 仓库链接，便于查看代码、文档和问题记录；但当前内容未摘录 README 或实现细节。\n3. AI 元素：标题包含 AI，但未说明所用模型、检测方法、数据来源或与蓝队流程的结合方式，不能进一步推断。\n\n## 质量评分与理由\n质量评分：3/10。理由是信息量极低，仅有标题和链接元数据；缺少可验证的技术描述、架构、评测、许可证和维护状态，HN 热度仅 3 分且无评论。作为知识条目，只能确认项目定位，无法支撑深入分析。",
+  "tags": [
+    "open-source",
+    "safety"
+  ],
+  "status": "analyzed",
+  "source_item_id": "50800779",
+  "collected_at": "2026-12-08T05:32:18+08:00",
+  "batch_date": "2026-12-08",
+  "analyzed_at": "2026-12-08T05:38:11+08:00",
+  "model": "deepseek-flash",
+  "prompt_version": "pipeline-v1",
+  "author": "mangod12",
+  "score": 3
+}

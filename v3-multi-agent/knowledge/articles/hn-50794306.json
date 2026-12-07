@@ -1,0 +1,22 @@
+{
+  "id": "hn-50794306",
+  "title": "One click on a Perplexity link ran its cloud agent with your Gmail access",
+  "source": "hacker_news",
+  "source_url": "https://apiiro.com/blog/perplexity-computer-one-click-link",
+  "summary": "HN 帖子称，点击 Perplexity 链接会以其 Gmail 权限运行云代理，提示代理权限与链接触发机制存在安全风险。",
+  "content": "## 概述\n给定内容来自 Hacker News，标题为“One click on a Perplexity link ran its cloud agent with your Gmail access”，URL 指向 apiiro.com 的博客文章，作者为 shmulc，热度 4、评论 0。标题显示：点击 Perplexity 链接会以用户的 Gmail 访问权限运行其云端代理。该描述指向 agent 在链接触发、云端执行与第三方账号授权结合时的安全边界问题。由于未提供原文正文，以下分析仅基于标题与元数据，不扩展漏洞利用细节。\n\n## 技术亮点\n1. **一键链接触发云代理**：标题中的“One click”表明风险链路可能涉及从用户点击链接到云端代理执行的自动化过程，强调用户交互与代理执行之间的边界控制。\n2. **Gmail 访问权限暴露**：标题提到“with your Gmail access”，说明云代理可能继承或使用用户邮箱授权；若缺少明确确认与最小权限控制，会放大账号权限风险。\n3. **代理权限隔离需求**：此类问题提示 agent 与外部服务集成时，需要区分读取与发送权限、执行前确认、来源校验与审计日志。原文若含 PoC，仍需进一步核实。\n\n## 质量评分与理由\n质量评分：5/10。理由：主题涉及 agent 安全与账号权限，具有现实意义；但给定信息仅有标题和 HN 元数据，缺少文章正文、复现步骤、影响范围与厂商响应，证据充分性不足。HN 热度 4、评论 0 也说明社区讨论有限。",
+  "tags": [
+    "safety",
+    "agent",
+    "llm"
+  ],
+  "status": "analyzed",
+  "source_item_id": "50794306",
+  "collected_at": "2026-12-08T05:32:18+08:00",
+  "batch_date": "2026-12-08",
+  "analyzed_at": "2026-12-08T05:36:44+08:00",
+  "model": "deepseek-flash",
+  "prompt_version": "pipeline-v1",
+  "author": "shmulc",
+  "score": 4
+}

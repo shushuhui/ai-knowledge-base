@@ -1,0 +1,22 @@
+{
+  "id": "hn-50785694",
+  "title": "Making guns in Blender with LLM agents",
+  "source": "hacker_news",
+  "source_url": "https://tomaytotomato.com/making-guns-in-blender/",
+  "summary": "该内容为 Hacker News 链接帖，标题涉及用 LLM 智能体在 Blender 中制作枪械，但仅提供标题、链接与热度信息，缺少方法、结果和复现细节，难以深入评估。",
+  "content": "## 概述\n该条目来自 Hacker News，标题为“Making guns in Blender with LLM agents”，作者 tomaytotomato，链接指向个人博客；热度信息为 3 points、0 comments。给定信息仅包含标题、URL、作者和热度，没有正文摘要、代码、实验结果或讨论内容。因此只能确认其主题可能涉及 LLM 智能体与 Blender 3D 建模流程，无法核实具体实现方式、所用模型、工具调用机制或产出质量。\n\n## 可识别的技术关注点\n1. **LLM 智能体与 3D 内容创作**：标题将 LLM agents 与 Blender 放在同一场景中，提示可能讨论智能体在 3D 建模软件中的任务执行，但给定材料未说明是脚本生成、界面操作还是工具调用。\n2. **工具集成与自动化边界**：若文章确实围绕 Blender 展开，关键问题会包括智能体如何调用 Blender API/脚本、如何校验几何结果以及如何处理失败；这些均需正文佐证，当前无法确认。\n3. **证据与可复现性不足**：条目未提供代码仓库、提示词、模型版本、评测指标或示例输出，HN 讨论也为 0 条，难以判断方法有效性与可复用性。\n\n## 质量评分与理由\n质量评分：2/10。理由：现有材料只有标题和链接元数据，缺少可分析的技术正文与实验证据；虽然主题有潜在趣味性，但无法据此评估其技术深度、正确性或可复现性。",
+  "tags": [
+    "agent",
+    "llm",
+    "tooling"
+  ],
+  "status": "analyzed",
+  "source_item_id": "50785694",
+  "collected_at": "2026-12-08T05:32:18+08:00",
+  "batch_date": "2026-12-08",
+  "analyzed_at": "2026-12-08T05:37:42+08:00",
+  "model": "deepseek-flash",
+  "prompt_version": "pipeline-v1",
+  "author": "tomaytotomato",
+  "score": 3
+}

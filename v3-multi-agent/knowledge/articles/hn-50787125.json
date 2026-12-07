@@ -1,0 +1,22 @@
+{
+  "id": "hn-50787125",
+  "title": "Learnings from running an LLM honeypot network",
+  "source": "hacker_news",
+  "source_url": "https://vectoral.com/blog/llm-honeypot-network",
+  "summary": "文章标题显示其总结运行 LLM 蜜罐网络的实践经验；给定信息仅有元数据与 HN 热度，未包含具体方法、数据或结论，无法核验技术细节。",
+  "content": "## 概述\n所给材料仅包含来源、标题、URL、作者、热度与 HN 简介。标题《Learnings from running an LLM honeypot network》表明主题是运行 LLM 蜜罐网络的经验总结，指向 LLM 安全观测与攻击面研究；但正文未提供，无法确认其部署方式、样本规模、攻击类型、检测指标或结论。HN 115 points / 21 comments 仅反映社区关注度，不等同技术质量。\n\n## 技术亮点\n- 主题相关性：LLM 蜜罐网络属于 LLM 安全与运行观测交叉方向，若正文包含数据，可提供真实攻击交互视角；当前仅有标题，无法验证。\n- 社区信号：115 points 和 21 comments 说明该话题在 HN 有一定讨论热度，可作为进一步阅读线索。\n- 信息缺口：缺少方法、数据集、指标、复现材料与局限说明，无法评估其工程严谨性或结论可靠性。\n\n## 质量评分与理由\n评分 4/10。标题与来源具备相关性且有社区热度，但输入内容仅元数据，缺少可供事实核查的技术细节，因此不能给更高分。",
+  "tags": [
+    "llm",
+    "safety",
+    "tooling"
+  ],
+  "status": "analyzed",
+  "source_item_id": "50787125",
+  "collected_at": "2026-12-08T05:32:18+08:00",
+  "batch_date": "2026-12-08",
+  "analyzed_at": "2026-12-08T05:36:00+08:00",
+  "model": "deepseek-flash",
+  "prompt_version": "pipeline-v1",
+  "author": "konnora",
+  "score": 115
+}

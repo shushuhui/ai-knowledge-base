@@ -1,0 +1,24 @@
+{
+  "id": "hn-50797080",
+  "title": "Show HN: I turned Qwen into an interactive voice agent",
+  "source": "hacker_news",
+  "source_url": "https://github.com/speakrail/speakrail",
+  "summary": "介绍本地交互式语音智能体 SpeakRail：Qwen4-35B-A3B 通过单字决策协调听说与任务，并行运行编码智能体，并给出单张 RTX 4090 上的延迟与显存数据。",
+  "content": "## 概述\nSpeakRail 是一个面向本地部署的交互式语音智能体项目。作者将 Qwen4-35B-A3B UD-Q4_K_XL 与语音识别、语音合成模型组合，在单张 RTX 4090（24 GB）上运行，并使用 Strata 作为运行环境。项目重点不是提升模型本身的编码能力，而是让同一个模型在语音对话中具备可打断、异步工具调用和持续任务执行的能力。作者明确说明模型未做微调，编码表现与相同提示和设置下的原始 Q4_K_XL 模型一致。\n\n## 技术亮点\n1. **用单字决策实现交互控制**：模型在每个话轮结束时被提示输出 Speak、Listen 或 Task 之一。这个单词级决策让语音代理可以自由打断、执行异步工具调用，并在用户说“mm-hmm”等反馈时不中断后台工作。\n2. **语音交互与编码任务并行**：同一个 Qwen4 模型同时运行编码/思考代理，该代理通过 Qwen Code harness 执行，不使用语音专用提示；语音侧则使用作者调优的 Voxtral Realtime 加快响应并输出话轮结束信号，Pocket TTS 负责发声。\n3. **端侧性能数据较具体**：在 RTX 4090、Ryzen 9 5950X、128 GB RAM 上，峰值显存 23.1 GB，整机内存占用 52 GB；从用户最后一个词结束到听到语音，中位延迟 756 ms、p90 为 1.48 s；带网页搜索或工具调用的普通对话轮次中位延迟 1.6 s、p90 2.9 s；代理解码速度在 8K 上下文为 157 tok/s，在 252K 上下文为 125 tok/s。\n\n## 质量评分\n**6/10**。理由：该内容给出了清晰的架构思路和可量化的端侧延迟、显存与吞吐数据，对本地语音代理实现有参考价值；但帖子篇幅较短，未展开代码级实现、语音模型调优细节与可复现实验设置，且 HN 热度仅 3 分，技术验证仍偏早期。",
+  "tags": [
+    "agent",
+    "llm",
+    "inference",
+    "orchestration",
+    "open-source"
+  ],
+  "status": "analyzed",
+  "source_item_id": "50797080",
+  "collected_at": "2026-12-08T05:32:18+08:00",
+  "batch_date": "2026-12-08",
+  "analyzed_at": "2026-12-08T05:37:57+08:00",
+  "model": "deepseek-flash",
+  "prompt_version": "pipeline-v1",
+  "author": "RND_RandoM",
+  "score": 3
+}

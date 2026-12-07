@@ -1,0 +1,23 @@
+{
+  "id": "gh-1485651011",
+  "title": "d3xvn/pawn — A 0.94M-parameter chess transformer that plays without search: 74.6% on DeepMind's puzzle benchmark",
+  "source": "github_trending",
+  "source_url": "https://github.com/d3xvn/pawn",
+  "summary": "介绍一个仅 0.94M 参数的国际象棋 Transformer，不依赖搜索，在 DeepMind 谜题基准上取得 74.6% 成绩。",
+  "content": "### 概述\n根据给定 GitHub Trending 元数据，pawn 是一个用 Python 实现、面向国际象棋的 Transformer 项目。其核心主张是模型仅有 0.94M 参数，并且在国际象棋推理时不依赖搜索，在 DeepMind 的谜题基准上达到 74.6% 的成绩。项目 Topics 包括 ai、chess、chess-engine、llm、transformers，热度为 281。\n\n### 技术亮点\n1. **极小参数规模**：0.94M 参数远小于常见大模型，若成绩可复现，说明棋类任务可用紧凑 Transformer 建模。\n2. **无搜索推理**：标题强调 plays without search，意味着不依赖传统棋类引擎的搜索流程，更接近直接策略或推理输出。\n3. **明确基准结果**：给出 DeepMind 谜题基准 74.6% 这一量化指标，便于后续对比，但给定信息未提供评测细节。\n\n### 质量评分与理由\n质量评分：6/10。理由是项目具备清晰的技术定位和量化基准，仓库主题与参数规模信息明确；但当前仅有标题、简介和 Topics 等元数据，缺少模型结构、训练数据、评测协议、代码文档与复现结果等可验证细节，因此不宜给出更高评分。",
+  "tags": [
+    "llm",
+    "reasoning",
+    "benchmark",
+    "inference"
+  ],
+  "status": "analyzed",
+  "source_item_id": "1485651011",
+  "collected_at": "2026-12-08T05:32:18+08:00",
+  "batch_date": "2026-12-08",
+  "analyzed_at": "2026-12-08T05:33:39+08:00",
+  "model": "deepseek-flash",
+  "prompt_version": "pipeline-v1",
+  "author": "d3xvn",
+  "score": 281
+}
