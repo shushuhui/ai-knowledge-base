@@ -1,0 +1,22 @@
+{
+  "id": "hn-50800779",
+  "title": "OneAlert, an open-source AI blue team for OT/ICS networks",
+  "source": "hacker_news",
+  "source_url": "https://github.com/mangod12/OneAlert",
+  "summary": "OneAlert 是面向 OT/ICS 网络的开源 AI 蓝队项目；当前仅有标题、仓库链接和少量 HN 互动信息，缺乏架构、检测能力与实测数据，技术细节有限。",
+  "content": "## 概述\n\n给定内容显示，OneAlert 是一个托管在 GitHub 上的开源项目，定位为面向 OT/ICS 网络的“AI 蓝队”。OT/ICS 通常指运营技术与工业控制系统，安全防护涉及生产网络、控制设备与工业协议等特殊场景。不过，当前输入仅包含标题、仓库链接、作者和 Hacker News 的少量互动数据，没有 README 摘要、系统架构、模型方案、检测规则、部署方式或评测结果，因此无法对其技术深度与实际效果做进一步判断。\n\n## 技术亮点\n\n- **开源与蓝队定位**：项目以开源形式提供，目标指向防御侧（蓝队），但在给定信息中未说明具体检测、响应或编排能力。\n- **聚焦 OT/ICS 场景**：标题明确面向运营技术与工业控制网络，这一领域对安全监测和异常发现具有专门需求，但现有材料未给出协议覆盖或工业环境适配细节。\n- **AI 元素待核实**：标题提到 AI，但未说明使用大模型、机器学习、规则引擎还是其他方法，无法评估其技术路线。\n\n## 质量评分与理由\n\n质量评分：3/10。理由：信息仅能确认项目名称、开源属性与 OT/ICS 安全定位，缺少可验证的架构说明、检测能力、数据集、基准测试和生产部署信息；Hacker News 热度为 3 分且无评论，社区反馈也有限。因此当前内容可作为项目线索，但不足以支撑深入技术评价。",
+  "tags": [
+    "open-source",
+    "safety",
+    "tooling"
+  ],
+  "status": "analyzed",
+  "source_item_id": "50800779",
+  "collected_at": "2026-12-08T06:20:02+08:00",
+  "batch_date": "2026-12-08",
+  "analyzed_at": "2026-12-08T06:24:20+08:00",
+  "model": "deepseek-flash",
+  "prompt_version": "pipeline-v1",
+  "author": "mangod12",
+  "score": 3
+}

@@ -1,0 +1,24 @@
+{
+  "id": "gh-1483717271",
+  "title": "NVlabs/nanolize — Nanolize any repository into a nano one. Half the code, and preserve all (selected) behaviors. Discord: https://discord.com/invite/dfVuTAB4GD",
+  "source": "github_trending",
+  "source_url": "https://github.com/NVlabs/nanolize",
+  "summary": "NVlabs 的 Python 项目，宣称可将任意代码仓库压缩为约一半代码，并保留选定行为，面向编码智能体与 token 效率场景。",
+  "content": "## 概述\n该仓库来自 GitHub Trending，作者为 NVlabs，语言为 Python，热度为 182。标题与简介称其可“Nanolize any repository into a nano one”，目标是将任意仓库压缩为约一半代码，并保留所有（选定的）行为。Topics 包括 ai-agents、claude-code、codex、coding-agents、llm、mcp、token-efficiency，表明其定位与编码智能体、LLM、MCP 及 token 效率相关。当前给定信息未包含 README 细节、安装方式、测试结果或基准数据，因此无法验证“代码减半”和“行为保留”的实际效果。\n\n## 技术亮点\n- 核心主张明确：以“代码量减半”和“保留选定行为”为卖点，强调在压缩仓库时对行为进行选择性保留，而非承诺全量等价。\n- 场景指向清晰：Topics 覆盖 coding-agents、llm、mcp 与 token-efficiency，说明项目面向编码智能体与 LLM 工作流中的仓库上下文及 token 效率问题。\n- 工程与社区信号：使用 Python 实现，来自 NVlabs，并提供 Discord 入口；GitHub Trending 热度为 182，具备一定关注度。\n\n## 质量评分与理由\n质量评分：6/10。评分理由：元数据较完整、方向与目标清晰，且主题与当前编码智能体及 token 效率需求相关；但缺少 README 细节、测试、基准和可复现实验，当前只能依据标题、简介与 Topics 做有限判断，因此不宜给更高分。",
+  "tags": [
+    "agent",
+    "coding-agent",
+    "llm",
+    "mcp",
+    "tooling"
+  ],
+  "status": "analyzed",
+  "source_item_id": "1483717271",
+  "collected_at": "2026-12-08T06:20:02+08:00",
+  "batch_date": "2026-12-08",
+  "analyzed_at": "2026-12-08T06:21:42+08:00",
+  "model": "deepseek-flash",
+  "prompt_version": "pipeline-v1",
+  "author": "NVlabs",
+  "score": 182
+}

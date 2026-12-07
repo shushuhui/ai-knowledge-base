@@ -1,0 +1,24 @@
+{
+  "id": "hn-50784916",
+  "title": "Title: Show HN: Werkbank – 57 tool-using tasks to compare self-hosted LLM setups",
+  "source": "hacker_news",
+  "source_url": "https://github.com/aisyndicate-ch/victors-werkbank",
+  "summary": "Werkbank 是 Show HN 项目，提供 57 个工具使用任务，用于比较自托管 LLM 配置；当前仅有仓库链接和少量元数据，未展示任务设计、评分方法或实验结果。",
+  "content": "## 概述\n\nWerkbank 来自 Hacker News 的 Show HN 条目，标题说明其提供 57 个“工具使用”任务，目标是比较不同的自托管 LLM 配置。条目给出的主要信息包括 GitHub 仓库链接、作者 Schampuswerner，以及 HN 热度 2 分、0 条评论。由于待分析内容仅包含标题、URL 和简短元数据，尚无法确认任务的具体类型、评测指标、运行方式、模型接入范围或已有实验结果。\n\n## 技术亮点\n\n1. **面向工具使用任务的评测集**：标题明确提到 57 个 tool-using tasks，说明项目关注 LLM 在调用工具、完成多步骤任务方面的能力，而不是单纯文本问答。\n2. **面向自托管 LLM 配置比较**：项目定位为比较 self-hosted LLM setups，可能服务于本地部署、私有化模型选型和配置对比场景。\n3. **公开仓库形态**：以 GitHub 仓库承载，具备公开复用和复现潜力，但任务设计、评分脚本和实验结论仍需以仓库内文档为准。\n\n## 质量评分与理由\n\n质量评分：4/10。理由：当前信息仅能确认项目主题和基本定位，缺少任务示例、评测方法、指标定义、实验数据和社区讨论；HN 热度仅 2 分且 0 评论，外部验证信号较弱。因此可作为工具使用评测方向的线索，但不足以判断其技术完整性和评测有效性。",
+  "tags": [
+    "benchmark",
+    "evaluation",
+    "tooling",
+    "llm",
+    "open-source"
+  ],
+  "status": "analyzed",
+  "source_item_id": "50784916",
+  "collected_at": "2026-12-08T06:20:02+08:00",
+  "batch_date": "2026-12-08",
+  "analyzed_at": "2026-12-08T06:24:56+08:00",
+  "model": "deepseek-flash",
+  "prompt_version": "pipeline-v1",
+  "author": "Schampuswerner",
+  "score": 2
+}

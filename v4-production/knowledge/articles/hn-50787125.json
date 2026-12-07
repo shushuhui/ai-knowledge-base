@@ -1,0 +1,21 @@
+{
+  "id": "hn-50787125",
+  "title": "Learnings from running an LLM honeypot network",
+  "source": "hacker_news",
+  "source_url": "https://vectoral.com/blog/llm-honeypot-network",
+  "summary": "Hacker News 热帖（116 分、21 条评论），链接到 vectoral.com 一篇关于运营 LLM 蜜罐网络的实战复盘文章；当前仅有标题与热度元数据，缺少正文与数据细节。",
+  "content": "## 概述\n\n本条内容来自 Hacker News，标题为《Learnings from running an LLM honeypot network》，指向 vectoral.com 的博客文章，提交者 konnora，热度 116 分、21 条评论。\n\n需要说明的是，当前可获取的材料只有标题、URL 与热度元数据，**不包含正文摘要、部署架构、攻击样本统计或具体结论**。因此下面的分析只能围绕标题所透露的主题展开，属于待核实的方向性判断，不对原文中的数据与结论作任何断言。\n\n## 技术亮点（基于标题的推断，需以原文核实）\n\n1. **LLM 与蜜罐结合的安全观测思路**：标题把「LLM」与「honeypot network」并列，暗示将大模型作为诱饵交互面，用于捕获针对 LLM 应用的自动化探测、异常调用或提示注入类尝试。这属于把传统蜜罐方法论迁移到 LLM 应用层的方向。\n2. **网络化、多节点的观测视角**：标题中的「network」表明这可能不是单点部署，而是多节点采集，进而可以汇总攻击来源分布、手法聚类与时间趋势，而非仅记录单次会话。\n3. **偏实战运营复盘**：「Learnings」一词指向运营经验总结，通常涉及成本、误报、诱饵设计取舍等工程细节，与学术论文式实验的叙述方式不同。\n\n## 质量评分与理由\n\n**评分：3/10**。理由：标题主题具有现实安全价值，HN 热度（116 分、21 条评论）说明社区关注度尚可；但本次输入缺失正文内容，无法核验其方法严谨性、样本规模、数据可用性与结论可靠性，也无法判断是否开源或可复现。\n\n## 局限与建议\n\n若要做出实质评估，需要补充原文正文，重点确认：蜜罐的具体形态（API 代理、聊天界面还是提示层诱饵）、采集周期与请求量级、攻击类型分类依据、隐私与合规处理方式，以及是否提供样本或代码。在拿到这些信息前，本条目只宜作为线索记录，不宜作为技术结论引用。",
+  "tags": [
+    "llm",
+    "safety"
+  ],
+  "status": "analyzed",
+  "source_item_id": "50787125",
+  "collected_at": "2026-12-08T06:20:02+08:00",
+  "batch_date": "2026-12-08",
+  "analyzed_at": "2026-12-08T06:22:58+08:00",
+  "model": "deepseek-flash",
+  "prompt_version": "pipeline-v1",
+  "author": "konnora",
+  "score": 116
+}

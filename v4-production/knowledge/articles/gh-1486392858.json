@@ -1,0 +1,22 @@
+{
+  "id": "gh-1486392858",
+  "title": "liebridunin1973/meshmuse — AI assistant and MCP bridge for Blender: chat with a local or cloud model that builds objects, materials and lights in your scene, and let external AI clients connect.",
+  "source": "github_trending",
+  "source_url": "https://github.com/liebridunin1973/meshmuse",
+  "summary": "面向 Blender 的 AI 助手与 MCP 桥接项目，可通过对话调用本地或云端模型在场景中创建物体、材质和灯光，并允许外部 AI 客户端连接。",
+  "content": "## 概述\n该项目是面向 Blender 的 AI 助手与 MCP 桥接工具。根据给定信息，用户可通过对话与本地或云端模型交互，让模型在 Blender 场景中构建物体、材质和灯光；同时项目作为 MCP 桥接，允许外部 AI 客户端连接。Topics 显示其涉及 3D 建模、Blender 插件/扩展、自动化、灯光与 LLM 等方向。\n\n## 技术亮点\n1. **对话式 3D 场景构建**：将自然语言对话与 Blender 场景操作连接，目标覆盖物体、材质和灯光创建。\n2. **本地/云端模型兼容**：简介明确支持本地或云端模型聊天，为不同部署偏好提供选择。\n3. **MCP 桥接与外部客户端接入**：项目不仅是 Blender 内助手，还提供 MCP bridge，使外部 AI 客户端可连接并参与工作流。\n\n## 质量评分与理由\n质量评分：6/10。理由：项目定位和核心能力在简介中较清晰，且登上 GitHub trending、热度为 348，说明有一定关注度；但当前仅提供元数据，缺少 README、实现细节、文档、测试或评测信息，无法验证稳定性、兼容性和实际效果，因此评分保持中等。",
+  "tags": [
+    "mcp",
+    "llm",
+    "tooling"
+  ],
+  "status": "analyzed",
+  "source_item_id": "1486392858",
+  "collected_at": "2026-12-08T06:20:02+08:00",
+  "batch_date": "2026-12-08",
+  "analyzed_at": "2026-12-08T06:20:38+08:00",
+  "model": "deepseek-flash",
+  "prompt_version": "pipeline-v1",
+  "author": "liebridunin1973",
+  "score": 348
+}
