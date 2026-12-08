@@ -1,9 +1,6 @@
 name: Daily Collect
 
 on:
-  schedule:
-    # UTC 08:00 = Asia/Shanghai 16:00
-    - cron: "0 8 * * *"
   workflow_dispatch:
 
 permissions:

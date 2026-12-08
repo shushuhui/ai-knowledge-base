@@ -1,9 +1,6 @@
 name: Daily Collect V4
 
 on:
-  schedule:
-    # UTC 09:00 = Asia/Shanghai 17:00（与 v3 的 daily-collect 错开 1 小时）
-    - cron: "0 9 * * *"
   workflow_dispatch:
 
 permissions:
